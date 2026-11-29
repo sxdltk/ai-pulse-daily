@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-11-29 09:45:20",
+  "updatedAt": "2026-11-29 21:34:29",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -690,7 +690,13 @@ window.AI_NEWS_DATA = {
     "544f4bbf24b32740",
     "da353b2b8d0387a7",
     "76da42603010852a",
-    "e8625025f440e0f3"
+    "e8625025f440e0f3",
+    "f3cac72677e58286",
+    "261451e9b9d6adf5",
+    "c2ba4ead5768cf8b",
+    "c60adb56fe4e5e79",
+    "dea85a1a657e6373",
+    "507be8fe2d98137c"
   ],
   "lastRun": {
     "okSources": 14,
@@ -698,13 +704,13 @@ window.AI_NEWS_DATA = {
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 12,
+    "newItems": 6,
     "skipped": {
       "old": 0,
-      "non_ai": 141,
-      "dup": 40
+      "non_ai": 143,
+      "dup": 43
     },
-    "durationSec": 23.0
+    "durationSec": 6.0
   },
   "days": [
     {
@@ -821,6 +827,60 @@ window.AI_NEWS_DATA = {
           "source": "36氪",
           "url": "https://36kr.com/newsflashes/4090159095298436?f=rss",
           "time": "09:40",
+          "origin": "auto"
+        },
+        {
+          "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+          "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8221633.html",
+          "time": "12:09",
+          "origin": "auto"
+        },
+        {
+          "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+          "summary": "阿里计划在北美吸纳数百名AI研究员。",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8220872.html",
+          "time": "12:09",
+          "origin": "auto"
+        },
+        {
+          "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+          "summary": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。 自2024年成立以来，「影微创新」已累计融资金额超30亿元，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4090559552748169?f=rss",
+          "time": "16:13",
+          "origin": "auto"
+        },
+        {
+          "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+          "summary": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。 修正案的核心内容是对开发和运营高性能 AI 的企业， 强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则 ，此举旨在应对 AI 出现偏离预期的失控等威胁。 IT之家获悉， 处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业 。…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/152.htm",
+          "time": "16:19",
+          "origin": "auto"
+        },
+        {
+          "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+          "summary": "IT之家 11 月 29 日消息，据科技媒体 Wccftech 今天报道，随着台积电因芯片订单激增不堪重负，三星正成为亚马逊和谷歌下一代 ARM 服务器 CPU 的潜在供应商。 据报道，三星、谷歌都在为自家服务器定制处理器寻求供应链多元化。三星希望凭借自家的 2nm 工艺，争取 Graviton 6 和 Axion 3 两款芯片的代工订单。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/195.htm",
+          "time": "18:21",
+          "origin": "auto"
+        },
+        {
+          "title": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
+          "summary": "IT之家 11 月 29 日消息，据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · 奥布莱恩（James Earl O’Brien）发布的帖文显示，第九届年度雅达利自制游戏奖（Atari Homebrew Awards）今年因人工智能制作的游戏泛滥而宣布取消，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/215.htm",
+          "time": "20:48",
           "origin": "auto"
         }
       ]
