@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-11-29 21:34:29",
+  "updatedAt": "2026-11-30 09:52:36",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -696,7 +696,22 @@ window.AI_NEWS_DATA = {
     "c2ba4ead5768cf8b",
     "c60adb56fe4e5e79",
     "dea85a1a657e6373",
-    "507be8fe2d98137c"
+    "507be8fe2d98137c",
+    "4afe3c23862f0912",
+    "4382082cd3cc12ae",
+    "abb74efc10379637",
+    "bc065b99c3a69a88",
+    "30faa9550b1d0d6e",
+    "78908a343fbf42ba",
+    "0be6861e1a75701e",
+    "63c461b99f7c61e7",
+    "b05cc1e7d77ae0a3",
+    "41d3bb80a8d70f21",
+    "3f4f717f3b4d70b8",
+    "05da2b2ba8a99b49",
+    "048f96f53ea470ed",
+    "7d0eef8a5e2e496e",
+    "f21d2773112263b8"
   ],
   "lastRun": {
     "okSources": 14,
@@ -704,15 +719,160 @@ window.AI_NEWS_DATA = {
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 6,
+    "newItems": 15,
     "skipped": {
       "old": 0,
-      "non_ai": 143,
-      "dup": 43
+      "non_ai": 136,
+      "dup": 39
     },
-    "durationSec": 6.0
+    "durationSec": 8.1
   },
   "days": [
+    {
+      "date": "2026-11-30",
+      "highlights": [
+        "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+        "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+        "斗战者锋 7000 锐龙版整机上市：9700X + NVIDIA 显卡，到手 8329.15 元起"
+      ],
+      "items": [
+        {
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "time": "05:29",
+          "origin": "auto"
+        },
+        {
+          "title": "IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛科技加入华为鸿图计划；张朝阳庆幸搜狐没做大模型；酷态科 10 号 Ultra 充电器补偿方案落地...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 30 日星期一，今天的重要科技资讯有： 1. iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新 苹果对 iPhone Duo 内屏开裂的售后策略已改变，现在优先维修而非直接换机。维修配件已可订购，涉及内屏、铰链总成及电池。购买 AppleCare+ 的用户仍可付费 99 美元申请快速更换。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/258.htm",
+          "time": "07:21",
+          "origin": "auto"
+        },
+        {
+          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+          "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+          "category": "行业动态",
+          "source": "少数派",
+          "url": "https://sspai.com/post/119766",
+          "time": "07:29",
+          "origin": "auto"
+        },
+        {
+          "title": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+          "summary": "IT之家 11 月 30 日消息，知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认为，只用书面数据训练系统，永远不可能产生达到人类水平的智能。在近日的一次访谈中，杨立昆用一个简单的计算说明文本数据集相比人类感官经验有多么有限，并称最大的 AI 模型只相当于一个幼儿的视觉输入量。 “一个典型的大语言模型，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/261.htm",
+          "time": "07:33",
+          "origin": "auto"
+        },
+        {
+          "title": "挑战英伟达，亚马逊拟向其他企业出售自研 AI 芯片",
+          "summary": "IT之家 11 月 30 日消息，据彭博社今天（30 日）早间报道，上个月，亚马逊财报电话会议开始仅约 10 分钟，CEO 安迪 · 贾西就把一件此前管理层一直含蓄透露的事情挑明了：亚马逊准备 大举进军自研 AI 芯片销售市场，向其他企业出售自家芯片 ，打造一项规模达数十亿美元的业务。 亚马逊创始人杰夫 · 贝索斯对这项业务寄予厚望，认为它很可能成为亚马逊的第四大支柱，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/264.htm",
+          "time": "07:41",
+          "origin": "auto"
+        },
+        {
+          "title": "Claude 拒绝协助，开发者转用本地 AI 继续《GTA 6》PC 移植工作",
+          "summary": "IT之家 11 月 30 日消息，近期《GTA 6》的 Xbox 版本安装包泄露之后，不少粉丝都盼着能通过非官方移植在 PC 上玩到这款游戏，尤其是在有报道显示泄露版本确实已经跑起来之后。 不过，对于那些希望这些项目继续推进的人来说，有个坏消息。 据称，正在做《GTA 6》非官方 PC 移植的开发者，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/265.htm",
+          "time": "07:45",
+          "origin": "auto"
+        },
+        {
+          "title": "斗战者锋 7000 锐龙版整机上市：9700X + NVIDIA 显卡，到手 8329.15 元起",
+          "summary": "IT之家 11 月 30 日消息，联想 (Lenovo) 来酷 (Lecoo) 斗战者 (BELLATOR) 台式整机新品锋 7000 锐龙版即将于今日 09:00 上市。 其采用 AMD 锐龙 7 9700X 处理器，首发配置搭载 NVIDIA 独立显卡， 提供三档可选 ： GeForce RTX 5060 + 24GB + 1TB：首发 + 国补到手价 8,329.…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/271.htm",
+          "time": "07:59",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+          "summary": "今日热点导览 月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相 马斯克：SpaceX未来市值将达128000000000000000000美元 董明珠曾坦言骂员工并无恶意，是因为觉得他笨 愤怒的小鸟重新上架AppStore，并开启全平台预约 品胜召回近1.2万个充电宝，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4091496292416134?f=rss",
+          "time": "08:07",
+          "origin": "auto"
+        },
+        {
+          "title": "存储芯片2026：暴利时代下的博弈、重构与反噬",
+          "summary": "2026，最好和最坏同时围绕存储芯片发生。对一些人来说，这是历史上从未有过的最好的时代：存储产品价格一年翻数倍，利润连续创纪录，客户带着现金上门排队签长约；对另一些人来说，这是最坏的时代：下游智能终端出货量创下有记录以来的最大跌幅，杠杆资金被腰斩再腰斩，市场一边看着报表上创纪录的利润，一边眼看股价跌去七成。这一年，存储产业二十年来的\"甲乙方\"秩序就此被彻底改写，…",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8221807.html",
+          "time": "08:26",
+          "origin": "auto"
+        },
+        {
+          "title": "菲尔兹奖得主James Maynard：AI攻克黎曼猜想之后，人类最稀缺的能力变成了什么？",
+          "summary": "AI创造知识的速度，正在逼近甚至超越人类理解知识的速度。",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8221989.html",
+          "time": "08:37",
+          "origin": "auto"
+        },
+        {
+          "title": "韩国已故“法考满分考生”涉嫌 AI 作弊案新进展：警方将开展数字取证",
+          "summary": "IT之家 11 月 30 日消息，据韩联社报 29 日报道，韩国警方调查韩国法学资格考试的已故满分考生李真祐（音译）涉嫌考试作弊一案时，查扣了他生前使用的智能手机。 首尔警察厅广域搜查团金融犯罪搜查队近日搜查了李真祐生前的住所及其家属住所，并在搜查过程中取得了他的智能手机，而手机接下来将接受数字取证分析。 警方希望通过数字取证，查明手机中 是否留有 AI 使用痕迹 ，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/283.htm",
+          "time": "08:56",
+          "origin": "auto"
+        },
+        {
+          "title": "芯片制造商 Microchip 宣布有意将数据中心解决方案业务单元拆分上市",
+          "summary": "IT之家 11 月 30 日消息，美国芯片制造商 Microchip（微芯科技）当地时间昨日宣布， 计划将旗下数据中心解决方案业务部 (DCS) 拆分为独立业务并推动其上市 ，此举旨在赋予 DCS 所需的自主权和灵活性。 这一新实体将被称为 PMC Solutions Inc. (PMCS)。PMC 曾是一家独立企业，于 2016 年被 Microsemi 收购，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/291.htm",
+          "time": "09:24",
+          "origin": "auto"
+        },
+        {
+          "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+          "summary": "Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。…",
+          "category": "产品更新",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374635",
+          "time": "09:28",
+          "origin": "auto"
+        },
+        {
+          "title": "舒达Serta AI DREAM智适应床垫 X1登榜“36氪WISE年度焦点产品”",
+          "summary": "36氪“WISE2026 商业之王年度焦点产品名册”揭晓，舒达Serta AI DREAM智适应床垫X1登榜。据介绍。该产品凝结舒达百年制床经验与AI具身智能睡眠科技，搭载AI超感星云魔毯，可实时感知睡姿与体压；双核三芯AI智算中枢毫秒决策，输出千人千床睡感方案；AI追身舒压舱百级软硬、左右独立调节，实时追身承托；同时具备无感睡眠监测功能，并生成睡眠报告。",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4091591772109188?f=rss",
+          "time": "09:42",
+          "origin": "auto"
+        },
+        {
+          "title": "36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单",
+          "summary": "图源/企业 本文约 3100 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资，此轮融资由产业资本国富量子（0290.HK）领投，晶凯资本、浩数资本、睿鸿量研等跟投。资金将主要用于商业交付芯片的订单锁定、流片厂商绑定，以及完成客户首轮交付。 高维量芯成立于2026年8月，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4091597237975682?f=rss",
+          "time": "09:48",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "highlights": [
