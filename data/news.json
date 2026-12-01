@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 21:51:26",
+  "updatedAt": "2026-12-01 10:28:32",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -712,7 +712,25 @@
     "f21d2773112263b8",
     "92a77d23d8529b47",
     "3f85e4f5f3ac6520",
-    "ae8861ee26c9956b"
+    "ae8861ee26c9956b",
+    "33606d59a13222a1",
+    "4f509adc788cf87a",
+    "c8ce6393cb3d73c7",
+    "58d6e9c2229449c9",
+    "7fb6b340ac8dc5a5",
+    "1ea0f1118e39233c",
+    "42bc5c3c23654f00",
+    "875b3bf947b98beb",
+    "98b21df074512e01",
+    "f009ff3c66aec3c9",
+    "507e80af993c967e",
+    "f63cd03c3873c101",
+    "b880014720b37b31",
+    "909b6a1bc9a21d42",
+    "81d340a88789d291",
+    "0abdaeb2dfc2e219",
+    "aee17294739c4ef3",
+    "8e8f5db688256b97"
   ],
   "lastRun": {
     "okSources": 14,
@@ -720,15 +738,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 3,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 142,
-      "dup": 33
+      "non_ai": 140,
+      "dup": 25
     },
-    "durationSec": 9.1
+    "durationSec": 4.9
   },
   "days": [
+    {
+      "date": "2026-12-01",
+      "highlights": [
+        "Anthropic says its AI hasn’t broken current encryption standards",
+        "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "8点1氪丨特朗普称英伟达将发布全新芯片；人类史上规模最大并购交易，有望年底敲定；美国科技巨头3倍工资抢电工"
+      ],
+      "items": [
+        {
+          "title": "Google backtracks on controversial AI training policy",
+          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+          "category": "政策监管",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "time": "00:44",
+          "origin": "auto"
+        },
+        {
+          "title": "以色列到 2030 年将拥有包含 20 万块 NVIDIA GPU 的 AI 工厂",
+          "summary": "IT之家 12 月 1 日消息，NVIDIA（英伟达）当地时间 11 月 30 日宣布，将与合作伙伴一道在以色列大规模建设 AI 基础设施， 目标到 2030 年构建拥有 20 万块 Blackwell / Rubin GPU 的 AI 工厂 。 Crusoe 正与当地合作伙伴携手部署数万块 Rubin GPU；Highrise AI 计划与 Kardan 合作，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/754.htm",
+          "time": "01:05",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+          "category": "行业动态",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "time": "01:22",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "time": "03:14",
+          "origin": "auto"
+        },
+        {
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+          "category": "行业动态",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "time": "04:13",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+          "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.…",
+          "category": "政策监管",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "time": "04:34",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcemen…",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "time": "05:17",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨特朗普称英伟达将发布全新芯片；人类史上规模最大并购交易，有望年底敲定；美国科技巨头3倍工资抢电工",
+          "summary": "今日热点导览 Anthropic发布格密码学研究论文，称尚未对现实安全系统构成威胁 英伟达宣布扩大国家安全及出口管制合规计划，将新设首席合规官职位 商务部：对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税，实施期限为5年 有道词典发布2026年度词汇“token” SK海力士拟12月启动美国DRAM工厂建设 TOP3大新闻 特朗普：英伟达CEO黄仁勋，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4092914968298246?f=rss",
+          "time": "08:11",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，且这个数字只是“冰山一角”",
+          "summary": "IT之家 12 月 1 日消息，据彭博社报道，苹果公司已经查实至少 481 项其声称被 OpenAI 通过挖角窃取的商业秘密，这家 iPhone 厂商在当地时间周一提交的法庭文件中表示，这个数字“仅仅是冰山一角”。 苹果计划更新今年七月提起的诉讼，补充更多细节。苹果指控这家 ChatGPT 开发企业有组织地通过应聘人员和入职员工，窃取其在硬件与设计方面的商业秘密。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/783.htm",
+          "time": "08:13",
+          "origin": "auto"
+        },
+        {
+          "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+          "summary": "黄仁勋预计缺席 GTC 大会，与国会听证撞期 11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度 GTC 开发者大会发生罕见的「撞期」。 最新的日程冲突显示，在 12 月 1 日原定发表 GTC 主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，…",
+          "category": "模型发布",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374705",
+          "time": "08:20",
+          "origin": "auto"
+        },
+        {
+          "title": "日常体验差别不大：曝三星 Galaxy A58 手机沿用 Exynos 1680 芯片，只小幅提升主频",
+          "summary": "IT之家 12 月 1 日消息，科技媒体 Android Headline 昨日（11 月 30 日）发布博文，报道称三星 Galaxy A58 将沿用 Galaxy A57 芯片，依然采用自家 Exynos 1680 芯片， 只是小幅提升 CPU 主频。 IT之家援引博文介绍，Exynos 1680 芯片采用 4nm 工艺，采用 8 核 CPU 设计，包括一颗 2.…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/785.htm",
+          "time": "08:26",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones …",
+          "category": "研究突破",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "time": "08:27",
+          "origin": "auto"
+        },
+        {
+          "title": "把算力部署到水上，三星重工业瞄准全球首个大型浮式数据中心订单",
+          "summary": "IT之家 12 月 1 日消息，据彭博社今天（1 日）凌晨报道，韩国造船企业三星重工业有望拿下美国首个大型浮式数据中心项目订单。 在数据中心面临的反对压力愈发增加之时，这种新模式将提供另一种选择。目前， 全球还没有大型浮式数据中心投入运营 。这类设施既可以建在海上，也可以部署于湖泊或河流中。 三星重工业未来业务部门负责人、执行副总裁金庆熙在接受采访时透露，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/787.htm",
+          "time": "08:33",
+          "origin": "auto"
+        },
+        {
+          "title": "比 Arc B390 快约 156%：曝英特尔 Razor Lake-AX 核显性能媲美英伟达 RTX 5070 Ti 笔记本独显",
+          "summary": "IT之家 12 月 1 日消息，科技媒体 Notebookcheck 昨日（11 月 30 日）发布博文，报道称英特尔下一代 Razor Lake-AX 处理器的核显性能有望迎来大幅跃升，有望比现款 Arc B390 快约 156%， 并接近英伟达 GeForce RTX 5070 Ti 移动版独显的水平。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/793.htm",
+          "time": "08:58",
+          "origin": "auto"
+        },
+        {
+          "title": "“手搓代码时代已结束”：微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等",
+          "summary": "IT之家 12 月 1 日消息，科技媒体 Windows Latest 今天（12 月 1 日）发布博文，报道称微软 Copilot 负责人查尔斯 · 拉曼纳（Charles Lamanna）近日表示， 逐行读写代码的时代已经过去，未来开发者将更多通过自然语言向 AI 描述软件需求，由系统自动生成并转换为可运行代码。 拉曼纳认为，这一转变过程，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/816.htm",
+          "time": "09:54",
+          "origin": "auto"
+        },
+        {
+          "title": "上海：鼓励脑机接口与人形机器人融合的产品解决方案",
+          "summary": "IT之家 12 月 1 日消息，上海市科学技术委员会副主任屈炜在《新型工业化》期刊发表《培育发展脑机接口未来产业，推动形成新经济增长点》一文。文中提到，聚焦脑机接口长期生物相容性问题，一方面，支持脑机接口企业联合高校、科研院所面向柔性电极等器件长期有效性问题，开展科学研究。另一方面，支持检测机构开展脑机接口电极材料生物相容性检测标准研究及能力建设。 IT之家获悉，文中提到，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/819.htm",
+          "time": "09:57",
+          "origin": "auto"
+        },
+        {
+          "title": "微软联合创始人比尔 · 盖茨警告：AI 编程能力已超越人类",
+          "summary": "IT之家 12 月 1 日消息，科技媒体 Windows Latest 于 11 月 29 日发布博文， 报道称微软联合创始人比尔 · 盖茨（Bill Gates）近日警告，人工智能（AI）编程能力已达到“超越任何人类”的水平 ，可能被用于发现银行、医院和电网等关键系统中的软件漏洞，从而引发网络攻击急剧增加。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/034/823.htm",
+          "time": "10:04",
+          "origin": "auto"
+        },
+        {
+          "title": "前腾讯地图副总裁创业，融资千万美元：「云图知行」用AI重构千亿级地图，打造中国企业出海空间智能底座 | 水下项目",
+          "summary": "当新能源汽车、跨境电商、本地生活平台以前所未有的速度向中东、东南亚和拉美等海外市场扩张时，一个隐秘的痛点逐渐浮出水面：作为数字基础设施的地图与位置服务长期被海外传统图商垄断。高昂的授权费用、迟缓的本地化响应，以及不可控的数据合规风险，正成为中国企业全球化进程中的“卡脖子”环节。 “过往需要几百亿投入才能做成的全球地图，在AI大模型时代，可能几个亿就能做到。…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4092074200988289?f=rss",
+          "time": "10:19",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "highlights": [
@@ -6023,23 +6213,6 @@
           "source": "Google AI",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
           "time": "00:00",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-02",
-      "highlights": [
-        "The latest AI news we announced in September 2026"
-      ],
-      "items": [
-        {
-          "title": "The latest AI news we announced in September 2026",
-          "summary": "A video showing the September AI updates",
-          "category": "产品更新",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
-          "time": "23:00",
           "origin": "auto"
         }
       ]
