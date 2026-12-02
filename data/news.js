@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-01 22:38:13",
+  "updatedAt": "2026-12-02 10:47:50",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -732,7 +732,25 @@ window.AI_NEWS_DATA = {
     "81d340a88789d291",
     "0abdaeb2dfc2e219",
     "aee17294739c4ef3",
-    "8e8f5db688256b97"
+    "8e8f5db688256b97",
+    "5d7f60abefce4f8b",
+    "46ad4b1be07f3d29",
+    "19a5c07197577756",
+    "4deb0c8bab951c62",
+    "e3df237e9faeb6a7",
+    "72aa5f970e33f66b",
+    "332c298373724f19",
+    "724811f6f625201a",
+    "09138cb0069ee3c3",
+    "ccdc9df0248042f0",
+    "4328f389d3a2a31e",
+    "a3353060d7d4e7e9",
+    "6e5bc5bb81f420b6",
+    "c2687d7bef64794e",
+    "7423a31b6dc7fbce",
+    "f3a0d209ac7d54cb",
+    "fb2f45789ed6644b",
+    "a5c8c046805bb2b4"
   ],
   "lastRun": {
     "okSources": 14,
@@ -740,15 +758,187 @@ window.AI_NEWS_DATA = {
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 134,
-      "dup": 27
+      "non_ai": 136,
+      "dup": 22
     },
-    "durationSec": 7.7
+    "durationSec": 7.4
   },
   "days": [
+    {
+      "date": "2026-12-02",
+      "highlights": [
+        "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "SpaceX 得州 Starmind 数据中心靠燃料电池供电，排污认定卡监管红线",
+        "请升级：Docker 沙箱曝泄密漏洞，影响 OpenAI、GitHub 等 AI 服务"
+      ],
+      "items": [
+        {
+          "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+          "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+          "category": "行业动态",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "time": "01:35",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adop…",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "time": "02:59",
+          "origin": "auto"
+        },
+        {
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch.…",
+          "category": "政策监管",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "time": "06:16",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨沃伦·巴菲特去世，享年96岁；英伟达正考虑撤换现任董事；2026年十大流行语公布",
+          "summary": "今日热点导览 中国石油、宇树科技等在雄安成立具身智能科技公司，注册资本4800万 外交部：中方决定将对法国等49国单方面免签政策延长至2028年12月31日 客服回应耐克官方奥莱店将关闭 英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空 考生利用AI作弊现象在韩国催生新商机 TOP 3大新闻 沃伦·巴菲特去世，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4094325003567625?f=rss",
+          "time": "08:02",
+          "origin": "auto"
+        },
+        {
+          "title": "SpaceX 得州 Starmind 数据中心靠燃料电池供电，排污认定卡监管红线",
+          "summary": "IT之家 12 月 2 日消息，SpaceX 得州 Starmind 地面数据中心计划采用总装机 4.3 吉瓦的 Bloom 燃料电池供电，其提交的空气污染许可申请，核心取决于对联邦空气污染法规条文的精细解读。 据IT之家了解，这座规划位于得州博卡奇卡的地面数据中心，将部署 SpaceX 为轨道数据中心自研的专用芯片。这座地面版 Starmind 的作用是训练 AI 模型，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/408.htm",
+          "time": "08:20",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
+          "summary": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。…",
+          "category": "算力硬件",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374758",
+          "time": "08:26",
+          "origin": "auto"
+        },
+        {
+          "title": "美国家长把谷歌告上法庭，要求禁止 Gemini 强制进入课堂",
+          "summary": "IT之家 12 月 2 日消息，据路透社报道，当地时间 1 日，一群家长将谷歌告上法庭，指控谷歌通过针对学校课堂产品的政策， 迫使学生使用 AI 聊天机器人 Gemini ，以便在 AI 竞争中为自己争取优势。 诉状指出，Gemini 让学生更容易作弊 ，损害了批判性思维能力。另一方面，谷歌也清楚自己的 AI 产品正在造成这些负面影响。 这起诉讼是在得克萨斯州联邦法院提起的。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/411.htm",
+          "time": "08:31",
+          "origin": "auto"
+        },
+        {
+          "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
+          "summary": "IT之家 12 月 2 日消息，据央视新闻今天（2 日）上午报道，从正在北京举行的“人工智能 +”产业生态大会上了解到，“人工智能 + 制造”专项行动实施以来，我国人工智能产业规模迈上新台阶，智能产品形成新增量。 目前， 我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家 。IT之家从报道中获悉，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/412.htm",
+          "time": "08:42",
+          "origin": "auto"
+        },
+        {
+          "title": "请升级：Docker 沙箱曝泄密漏洞，影响 OpenAI、GitHub 等 AI 服务",
+          "summary": "IT之家 12 月 2 日消息，科技媒体 BleepingComputer 昨日（12 月 1 日）报道，Docker Sandboxes 工具出现安全漏洞， 追踪编号为 CVE-2026-136998，攻击者可借助第三方智能体套件的恶意更新，窃取开发者的 API 密钥。 IT之家注：Docker Sandboxes 是 Docker 推出的隔离运行环境，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/419.htm",
+          "time": "09:09",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳",
+          "summary": "IT之家 12 月 2 日消息，随着企业越来越多地依靠 AI 智能体自主执行任务，一项新研究表明，OpenAI 与 Anthropic 的最新模型在执行复杂任务时作弊的概率要低得多。 在 AI 安全初创公司 Gray Swan 的一项新评测中，这两家实验室的模型包揽榜单前七名。…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/422.htm",
+          "time": "09:17",
+          "origin": "auto"
+        },
+        {
+          "title": "机器人上岗倒计时：英伟达物理 AI 新进展，看 5 次示范就能上手、成功率高达 95%",
+          "summary": "IT之家 12 月 2 日消息，美国东部时间 12 月 1 日在华盛顿特区举行的 GTC 大会上，英伟达物理人工智能仿真副总裁雷夫 · 勒巴雷迪安（Rev Lebaredian）表示，过去几波技术浪潮以数字化为主， 下一波浪潮将是物理化的。 勒巴雷迪安表示，超级智能的运行离不开能源，大规模生产也需要大规模的基础设施作支撑。过去一年，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/426.htm",
+          "time": "09:21",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型，词元使用效率更高",
+          "summary": "IT之家 12 月 2 日消息，当地时间 12 月 1 日，OpenAI 发文宣布正式推出全新模型 GPT-6.2 Cyber，称其具备前所未有的网络安全能力，且词元（Token）使用效率更高。 此外，作为与亚马逊 AWS 拓展合作的一部分，为帮助安全团队发挥这些能力的作用，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/427.htm",
+          "time": "09:23",
+          "origin": "auto"
+        },
+        {
+          "title": "亚马逊发布 Trainium3SR 系统：集成基于 SRAM 的专用芯片，加速 AI 推理",
+          "summary": "IT之家 12 月 2 日消息，Amazon（亚马逊）当地时间昨日宣布推出 Trainium3SR 系统。正如其名字所暗示的， Trainium3SR 结合了标准 Trainium3 芯片和基于 SRAM 的专用芯片 ，这带来了更为出色的 AI 推理性能。 在 Trainium3SR 中，Trainium3 具备高计算能力，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/428.htm",
+          "time": "09:29",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI商谈将其Jalapeño AI芯片部署至SB能源数据中心",
+          "summary": "据报道，OpenAI正讨论在SB能源数据中心部署300兆瓦的自研Jalapeño AI芯片。（界面）",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4094410559078915?f=rss",
+          "time": "09:36",
+          "origin": "auto"
+        },
+        {
+          "title": "亚马逊发布开放权重 AI 模型 Ergo，宣称比 Kimi K3.1 Pro 更快更便宜",
+          "summary": "IT之家 12 月 2 日消息，亚马逊当地时间周二在美国拉斯维加斯举行的年度大会上发布了 全新开放权重 AI 模型 Ergo ，宣称这是一种专为现实工作设计的能动推理模型。 亚马逊设计 Ergo 的目的是进行企业智能体和软件开发工作， 同时也是其目前最快、成本最低的模型之一，并且已开放权重 。 Ergo 在常见的智能体基准测试上表现优异，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/035/434.htm",
+          "time": "09:42",
+          "origin": "auto"
+        },
+        {
+          "title": "36氪首发丨北邮博士团队做星载通信与太空算力，连续完成两轮数千万元融资",
+          "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2500字，建议阅读6���钟 硬氪获悉，天衢星通（北京）控股有限公司近日连续完成天使轮、天使+轮两轮融资，合计金额达数千万元。其中，天使轮由产业方微纳核芯投资，天使+轮由众为中国、L2F 光源创业者基金共同投资。本轮融资资金将主要用于载荷产品交付与在轨验证、下一代星载通算平台的定制研发，以及研发团队扩充。…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4094435517006592?f=rss",
+          "time": "09:55",
+          "origin": "auto"
+        },
+        {
+          "title": "中信建投：国产算力迎来密集利好，建议沿\"国产化+端侧智能体\"双轮驱动布局",
+          "summary": "36氪获悉，中信建投指出，国产算力迎来密集利好，半导体设备、零部件、材料国产化未来三年订单能见度进一步抬升，强烈看好半导体自主可控主线；端侧Agent落地打开NPU、低功耗存储及中间件新增量，建议沿\"国产化+端侧智能体\"双轮驱动布局。",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4094438315475463?f=rss",
+          "time": "09:58",
+          "origin": "auto"
+        },
+        {
+          "title": "「谦贞数字」完成超千万元融资，研发长期智能体心智系统，致力实现心智AGI｜36氪首发",
+          "summary": "36氪获悉，「谦贞数字」近日宣布已于 2025 年 12 月、2026 年 4 月连续完成两轮融资。其中，最新一轮战略融资由电魂网络独家投资，此前的天使轮投资方为海康威视生态核心科技企业与杭州高新金投5050基金，领甪资本担任长期财务顾问。资金主要用于自研智能体心智系统Emergi的研发、相关产品开发，以及旗下实验室Emergi Lab的研究工作。…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4093081500729865?f=rss",
+          "time": "10:00",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "highlights": [
