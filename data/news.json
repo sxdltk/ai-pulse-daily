@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 10:59:50",
+  "updatedAt": "2026-12-03 22:52:23",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -774,13 +774,13 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 18,
+    "newItems": 0,
     "skipped": {
       "old": 0,
-      "non_ai": 143,
-      "dup": 22
+      "non_ai": 147,
+      "dup": 27
     },
-    "durationSec": 14.2
+    "durationSec": 5.1
   },
   "days": [
     {
