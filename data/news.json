@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 22:49:46",
+  "updatedAt": "2026-12-03 10:59:50",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -748,7 +748,25 @@
     "7423a31b6dc7fbce",
     "f3a0d209ac7d54cb",
     "fb2f45789ed6644b",
-    "a5c8c046805bb2b4"
+    "a5c8c046805bb2b4",
+    "2fa7a9c8f89a9029",
+    "cf310d340aaa0244",
+    "af77fd7e24492fed",
+    "cc83a655b5c8e198",
+    "db6935a4058f1ce6",
+    "54c8f35d1cba0773",
+    "cc72c30ac75cd636",
+    "1d0627a79b396c7c",
+    "8d75e12f426cd9f1",
+    "e4bf877a04b8f10d",
+    "c6fc8b75b96d0f60",
+    "46836613ffebd3f7",
+    "ba40838da572d912",
+    "a94a102c9aa9098c",
+    "96a35a001049e927",
+    "6b4e9c5f69dd699d",
+    "009bf7d0b70adae4",
+    "b119cc5ee648d535"
   ],
   "lastRun": {
     "okSources": 14,
@@ -756,15 +774,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 142,
+      "non_ai": 143,
       "dup": 22
     },
-    "durationSec": 17.3
+    "durationSec": 14.2
   },
   "days": [
+    {
+      "date": "2026-12-03",
+      "highlights": [
+        "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+        "消息称 Rapidus 高性能版本 2nm PDK 延后，相应芯片无法第一时间全面量产",
+        "韩国政府宣称自研 AI 达海外付费服务九成性能，实测却与前沿模型最高差 58 分"
+      ],
+      "items": [
+        {
+          "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+          "summary": "12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。 作为 PICO 面向空间智能时代打造的旗舰产品，PICO Space Pro 以双芯分体式架构，实现 264 克轻量化佩戴、旗舰级算力释放、全链路 AI 能力落地与全场景体验覆盖，从底层架构出发对 MR 产品进行一次重构，让虚实融合的空间体验真正融入用户的日常工作与生活。…",
+          "category": "产品更新",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+          "time": "02:08",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.…",
+          "category": "研究突破",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "time": "02:55",
+          "origin": "auto"
+        },
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.…",
+          "category": "产品更新",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "time": "03:01",
+          "origin": "auto"
+        },
+        {
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "time": "03:29",
+          "origin": "auto"
+        },
+        {
+          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "time": "04:46",
+          "origin": "auto"
+        },
+        {
+          "title": "Claude Opus 5 接入活体小鼠脑电信号，三晚构建出数字孪生体",
+          "summary": "IT之家 12 月 3 日消息，今年 10 月，一家旧金山初创企业让一个 AI 智能体向小鼠脑部注射了基因疗法；为复刻活体小鼠大脑，研究团队又将这只小鼠接入了 Anthropic 的 Claude Opus 5，持续三晚，搭建出一套“数字孪生体”。 IT之家注意到，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/089.htm",
+          "time": "08:48",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
+          "summary": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。…",
+          "category": "行业动态",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374816",
+          "time": "08:49",
+          "origin": "auto"
+        },
+        {
+          "title": "前 Ampere 联席 CEO Jeff Wittich 出任 AMD 数据中心 GPU 业务负责人",
+          "summary": "IT之家 12 月 3 日消息，AMD 当地时间昨日宣布 Jeff Wittich 加入公司，担任高级副总裁兼数据中心 GPU 业务总经理，向人工智能事业部高级副总裁 Vamsi Boppana 汇报工作。 Jeff Wittich 将领导 AMD 数据中心 GPU 产品和解决方案业务 ，推动路线图执行并加速 AMD Instinct 解决方案的采用。 IT之家注意到，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/090.htm",
+          "time": "08:54",
+          "origin": "auto"
+        },
+        {
+          "title": "消息称因内存带宽问题，特斯拉取消 AI4.5 车载 AI 芯片",
+          "summary": "IT之家 12 月 3 日消息，据 The Information 报道，知情人士透露，特斯拉已决定取消原计划用于下一代 FSD 系统的 AI4.5 芯片项目。这一决定迫使公司重新审视其车辆硬件发展路径，并可能在短期内影响其自动驾驶技术的迭代节奏。 据悉，首席执行官埃隆 · 马斯克作出这一决策的主要原因是该芯片在开发过程中遭遇了内存带宽瓶颈。值得注意的是，就在约十天前，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/099.htm",
+          "time": "09:10",
+          "origin": "auto"
+        },
+        {
+          "title": "我国首艘全自主巡航 AI 探鱼无人艇发布：捕捞将实现精准定位、靶向作业",
+          "summary": "IT之家 12 月 3 日消息，据央视新闻今天（3 日）清晨报道， 我国首艘适配极地、远洋复杂海域的高精自主导航人工智能（AI）探鱼无人艇日前正式发布 。 该装备把过去“广撒网式”捕捞转变为 “精准定位、靶向作业”的智能化捕鱼模式 ，标志着我国远洋渔业在智能化、低碳化作业领域又迈出关键一步。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/103.htm",
+          "time": "09:17",
+          "origin": "auto"
+        },
+        {
+          "title": "消息称 Rapidus 高性能版本 2nm PDK 延后，相应芯片无法第一时间全面量产",
+          "summary": "IT之家 12 月 3 日消息，《日经亚洲》今日报道称，Rapidus 已将其 2nm 先进制程的高性能版本 PDK（工艺设计套件）的推出时间延后至 2028 年左右，这意味着 高性能芯片无法在第一时间全面量 产。 IT之家了解到，Rapidus 在其 2nm 节点上为标准和高性能芯片分别准备了一种 PDK。该企业 此前计划于 2027 财年下半期实现两种芯片的全面量产 。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/110.htm",
+          "time": "09:38",
+          "origin": "auto"
+        },
+        {
+          "title": "韩国政府宣称自研 AI 达海外付费服务九成性能，实测却与前沿模型最高差 58 分",
+          "summary": "IT之家 12 月 3 日消息，据韩媒 The Elec 今天（3 日）上午报道，韩国政府曾宣称，定于 12 月 15 日推出的公共 AI 服务“AI for Everyone”，性能已达到 海外付费 AI 服务的 90% 。不过，全球独立评测给出的结果却显示，参与该项目的韩国企业自主研发的专有 AI 模型，与海外领先产品相比 仍有明显差距 。 在满分 100 分的评测中，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/111.htm",
+          "time": "09:39",
+          "origin": "auto"
+        },
+        {
+          "title": "央行行长潘功胜：将进一步完善人工智能企业融资支持体系",
+          "summary": "36氪获悉，中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上致辞表示，人工智能正在深刻改变生产方式，成为影响长期竞争力、生产率和经济增长的重要因素。同时，人工智能对需求和供给的影响可能存在时差，中长期可以提升整体生产率、降低通胀水平，短期内可能拉动投资、推升通胀；人工智能发展对不同国家和地区、不同行业的影响也不均衡。…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4095843880534530?f=rss",
+          "time": "09:47",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "time": "10:10",
+          "origin": "auto"
+        },
+        {
+          "title": "Airwallex官宣首任首席AI官",
+          "summary": "Airwallex空中云汇宣布，Lance Co Ting Keh将出任首任首席AI官（Chief AI Officer）。Lance拥有十余年AI系统研发经验，曾任职于Google X、Cresta和Box，并带领团队打造AI原生ERP系统T:0。（界面）",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4095868447474185?f=rss",
+          "time": "10:18",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 盯上 AI 智能体商店，Cowboy Labs 成潜在收购目标",
+          "summary": "IT之家 12 月 3 日消息，科技媒体 The Information 今天（12 月 3 日）发布博文，援引多位知情人士消息， OpenAI 公司正在洽购 AI 智能体初创公司 Cowboy Labs，从而加速 AI 智能体商店布局。 IT之家查询公开资料，Cowboy Labs 成立于 2025 年 11 月，于上月（2026 年 11 月）结束隐身状态，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/128.htm",
+          "time": "10:33",
+          "origin": "auto"
+        },
+        {
+          "title": "微软仍计划年底前为 Win11 任务栏搜索集成 Copilot，采用自愿开启模式",
+          "summary": "IT之家 12 月 3 日消息，微软此前测试了一个名为“Ask Copilot”的任务栏实验功能，该功能于 2025 年 10 月 31 日面向测试者推送，旨在在任务栏单独提供一个交互入口，让用户和 Copilot 对话。 IT之家注意到，微软在 2026 年 8 月暂停了 Ask Copilot 项目，用来收集和吸纳用户反馈，当时不少用户以为，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/129.htm",
+          "time": "10:35",
+          "origin": "auto"
+        },
+        {
+          "title": "前 OpenAI 研究员阿申布伦纳预警“人工超级智能”：明年或是“还算正常”的最后一年",
+          "summary": "IT之家 12 月 3 日消息，当地时间 11 月 30 日，据英国《独立报》报道，前 OpenAI 研究员利奥波德 · 阿申布伦纳提出了一项颇具争议的预测：人工智能的飞速发展，可能导致全球资产价值 蒸发 500 万亿美元 （IT之家注：现汇率约合 3,337.5 万亿元人民币） ，房地产和黄金价格也将大幅下跌。 当地时间 11 月 24 日，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/036/130.htm",
+          "time": "10:38",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "highlights": [
