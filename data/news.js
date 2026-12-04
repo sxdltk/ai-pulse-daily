@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-04 10:48:34",
+  "updatedAt": "2026-12-04 21:48:46",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -794,13 +794,13 @@ window.AI_NEWS_DATA = {
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 18,
+    "newItems": 0,
     "skipped": {
       "old": 0,
-      "non_ai": 145,
-      "dup": 21
+      "non_ai": 150,
+      "dup": 24
     },
-    "durationSec": 29.6
+    "durationSec": 22.8
   },
   "days": [
     {
