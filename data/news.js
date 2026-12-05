@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-04 21:48:46",
+  "updatedAt": "2026-12-05 09:55:10",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -786,7 +786,25 @@ window.AI_NEWS_DATA = {
     "e9ff34416ab5e03a",
     "cd831e97da785a6c",
     "85eeee9ddf6d7ef5",
-    "46ac82235f815ab0"
+    "46ac82235f815ab0",
+    "5ea5b442ee35df53",
+    "f48747b8c7252e92",
+    "0f1b0075e47e008c",
+    "06f2e776aee2f5cf",
+    "4a680250132b8b8c",
+    "3e972c6b4e75114c",
+    "9b5099506dc3a65f",
+    "9e229a21f2b027a7",
+    "12c54b97ae3af3c1",
+    "58778f5cae2d1c27",
+    "528f2906e683d846",
+    "e6c52e880c48e1fb",
+    "8ca8199fa4b0fcb4",
+    "ab05e722086bee3f",
+    "0ed08964bd573e6f",
+    "2380eca9a340fc42",
+    "0b2cc78ce354fa67",
+    "06eab7c4e5c4203b"
   ],
   "lastRun": {
     "okSources": 14,
@@ -794,15 +812,187 @@ window.AI_NEWS_DATA = {
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 150,
-      "dup": 24
+      "non_ai": 146,
+      "dup": 23
     },
-    "durationSec": 22.8
+    "durationSec": 4.9
   },
   "days": [
+    {
+      "date": "2026-12-05",
+      "highlights": [
+        "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+        "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+        "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成"
+      ],
+      "items": [
+        {
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "time": "01:11",
+          "origin": "auto"
+        },
+        {
+          "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+          "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的 Windows Insider 项目成员推出 Copilot Code（预览版） 功能，该功能内置在 Windows Copilot 应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/319.htm",
+          "time": "02:08",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "time": "05:02",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+          "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心， 不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/328.htm",
+          "time": "07:11",
+          "origin": "auto"
+        },
+        {
+          "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。>> 查看详情 2.…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/333.htm",
+          "time": "07:24",
+          "origin": "auto"
+        },
+        {
+          "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+          "summary": "IT之家 12 月 5 日消息，穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的 Claude 帮助汽车通过加州尾气排放检测后，他又开始让 ChatGPT 乃至其他 AI 模型充当汽车的“大脑”。 12 月 2 日发布的最新视频显示，AI 不仅能够操控这辆 32 岁老 Jeep 的多项功能，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/335.htm",
+          "time": "07:41",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+          "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预训练损失作为行业 共同遵守的速度上限 ，以防范不受监控的递归式自我改进。 卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/338.htm",
+          "time": "08:00",
+          "origin": "auto"
+        },
+        {
+          "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+          "summary": "IT之家 12 月 5 日消息，当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将 无法获得 YouTube Premium 订阅收入分成 ，上传这些歌曲的用户也因此无法从中获利。 AI 音乐上传者或仍能通过 YouTube 的 广告分成获得收入 ，不过仍需内容符合平台的其他营利政策。此外，YouTube 要求创作者发布的内容 必须真实、原创 ，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/340.htm",
+          "time": "08:08",
+          "origin": "auto"
+        },
+        {
+          "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+          "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，…",
+          "category": "产品更新",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374930",
+          "time": "08:10",
+          "origin": "auto"
+        },
+        {
+          "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+          "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾 攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。 据知情人士透露，欧盟委员会计划最早于本月启动调查程序，也不排除将决定推迟至明年 1 月。 10 月，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/345.htm",
+          "time": "08:31",
+          "origin": "auto"
+        },
+        {
+          "title": "美股三大指数集体收跌，英伟达大跌近8%",
+          "summary": "36氪获悉，美股12月4日收盘，美股三大指数集体下跌，纳指跌2.37%，标普500指数跌1.47%，道指跌0.77%。大型科技股普跌，英伟达大跌近8%，创11月20日以来最大跌幅；SpaceX跌超4%，特斯拉、微软跌超3%，谷歌跌超2%，亚马逊跌超1%，Anthropic涨超4%。热门中概股集体走弱，爱奇艺跌超6%，百度跌超4%，蔚来跌4%，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4098610515412224?f=rss",
+          "time": "09:00",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷",
+          "summary": "英伟达周五向美国证券交易委员会提交延期通知，表示无法按原定期限提交截至10月25日的第三季度10-Q报告，并计划在监管规定的延期期间内完成提交。英伟达披露，发现财务报告内部控制（ICFR）存在重大缺陷，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境，上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报；正在重新评估和审查公司的信息披露内容。…",
+          "category": "政策监管",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4098611210568967?f=rss",
+          "time": "09:06",
+          "origin": "auto"
+        },
+        {
+          "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+          "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4098629352489990?f=rss",
+          "time": "09:09",
+          "origin": "auto"
+        },
+        {
+          "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+          "summary": "IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/356.htm",
+          "time": "09:10",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI营收据报落后内部目标约20%",
+          "summary": "报道称OpenAI的营收未达第四财季所设目标，全球人工智能（AI）股票应声下跌，投资者担心AI带来的回报可能不及预期。报道援引知情人士称，自三季度末以来，OpenAI的增长陷入停滞，很大程度上源于最新GPT-6.2模型推出后表现低迷。报道指出，截至11月底，该公司一项年化营收指标达到500亿美元，较内部季度目标低约20%。（新浪财经）",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4098647001695239?f=rss",
+          "time": "09:19",
+          "origin": "auto"
+        },
+        {
+          "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
+          "summary": "IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文， 报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。 报道称在本次工厂奠基仪式中，美国总统特朗普在活动上发表讲话，称其为“美国历史上最大的单笔工业投资”。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/358.htm",
+          "time": "09:25",
+          "origin": "auto"
+        },
+        {
+          "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+          "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。 当地时间 3 日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前 100 天推动一项“跨党派 AI 议程”。 议程共列出七项行动，包括加强美国的生物安全和网络安全防御，以应对快速发展的 AI 技术。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/359.htm",
+          "time": "09:30",
+          "origin": "auto"
+        },
+        {
+          "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
+          "summary": "IT之家 12 月 5 日消息，CNBC 今天（12 月 5 日）发布博文，报道称在台积电亚利桑那州新厂奠基仪式上，苹果董事会执行主席蒂姆 · 库克（Tim Cook）表示， 苹果是台积电美国工厂的首个也是最大客户。 在奠基仪式上，库克表示苹果公司和台积电美国工厂始于近十年前，当时双方提出在美国本土发展先进半导体制造能力的构想；此后，台积电在亚利桑那州持续扩张，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/361.htm",
+          "time": "09:38",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "highlights": [
