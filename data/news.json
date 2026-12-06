@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 09:44:36",
+  "updatedAt": "2026-12-06 21:32:48",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -818,7 +818,9 @@
     "7c7f70f843b3b063",
     "9fcad1e323019796",
     "d58c5bf57d0c5777",
-    "96158cd94e7de900"
+    "96158cd94e7de900",
+    "5af18c15bf1601f0",
+    "72323982159369ae"
   ],
   "lastRun": {
     "okSources": 14,
@@ -826,13 +828,13 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 16,
+    "newItems": 2,
     "skipped": {
       "old": 0,
-      "non_ai": 149,
-      "dup": 20
+      "non_ai": 159,
+      "dup": 25
     },
-    "durationSec": 15.5
+    "durationSec": 67.5
   },
   "days": [
     {
@@ -985,6 +987,24 @@
           "source": "钛媒体",
           "url": "https://www.tmtpost.com/8230262.html",
           "time": "09:25",
+          "origin": "auto"
+        },
+        {
+          "title": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
+          "summary": "IT之家 12 月 6 日消息，摩尔线程今日公告称，公司全功能 GPU 产品 MTT S5000 累计 20,000 卡 订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。 公告称，本次交付产品应用于终端客户主导建设的大型智算集群，公司为该项目的 GPU 产品供应方。终端客户通过 OEM 及经销渠道向公司下达订单，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/721.htm",
+          "time": "17:48",
+          "origin": "auto"
+        },
+        {
+          "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
+          "summary": "IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力的突破，AI 已在数学、物理等自然科学研究中展现出重要价值，让科研效率大幅度提升， 但大模型的算力投入、能耗和数据中心建设成本较高，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/763.htm",
+          "time": "19:58",
           "origin": "auto"
         }
       ]
