@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 21:32:48",
+  "updatedAt": "2026-12-07 09:51:17",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -820,7 +820,22 @@
     "d58c5bf57d0c5777",
     "96158cd94e7de900",
     "5af18c15bf1601f0",
-    "72323982159369ae"
+    "72323982159369ae",
+    "76f84094b994ef58",
+    "5879047caca36963",
+    "b6ff5eb02b69e599",
+    "cb8198df0b2f692f",
+    "bba1bf6ee20826fc",
+    "922d5602d348a636",
+    "f52b6ef83d10de03",
+    "61ed29baf2b39a1b",
+    "80eafc0fc88d6734",
+    "39afeb03b4295a5f",
+    "62585f1bcb1439ae",
+    "e20e8d00332c60bb",
+    "7a67b3e16340896a",
+    "63b5dd4413eb6383",
+    "fe8cbff95ed01e5e"
   ],
   "lastRun": {
     "okSources": 14,
@@ -828,15 +843,160 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 2,
+    "newItems": 15,
     "skipped": {
       "old": 0,
       "non_ai": 159,
-      "dup": 25
+      "dup": 24
     },
-    "durationSec": 67.5
+    "durationSec": 81.6
   },
   "days": [
+    {
+      "date": "2026-12-07",
+      "highlights": [
+        "YouTube is demonetizing AI music",
+        "IT早报 1207：台积电或在美生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；马航 MH370 航班搜寻 12 月 6 日重启...",
+        "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview"
+      ],
+      "items": [
+        {
+          "title": "YouTube is demonetizing AI music",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated …",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "time": "00:21",
+          "origin": "auto"
+        },
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "time": "00:32",
+          "origin": "auto"
+        },
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "time": "03:11",
+          "origin": "auto"
+        },
+        {
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "category": "算力硬件",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "time": "04:29",
+          "origin": "auto"
+        },
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "category": "融资并购",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "time": "05:42",
+          "origin": "auto"
+        },
+        {
+          "title": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+          "summary": "IT之家 12 月 7 日消息，据路透社当地时间 12 月 6 日报道，两名知情人士透露，由于越来越担心人工智能能够找出支撑数字经济的加密算法漏洞，美国国家安全局（NSA）正考虑对 AI 企业开展的密码学研究推出大范围限制措施。 知情人士表示，潜在新规包括： 要求 AI 行业人员开展敏感密码学工作时必须持有美国政府核发的安全许可，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/798.htm",
+          "time": "06:56",
+          "origin": "auto"
+        },
+        {
+          "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
+          "summary": "IT之家 12 月 7 日消息， 中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview ，此前该模型已在各大平台开源。华为计算官方宣布， 千亿参数 MoE 大模型 Xing4.1-Preview 基于昇腾超节点训练 ，实现能力与效率双突破。 据介绍， Xing4.1-Preview 总参数规模达 285B，推理激活参数量 17B ，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/804.htm",
+          "time": "07:17",
+          "origin": "auto"
+        },
+        {
+          "title": "IT早报 1207：台积电或在美生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；马航 MH370 航班搜寻 12 月 6 日重启...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 7 日星期一，今天的重要科技资讯有： 1. 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片 台积电 CEO 魏哲家在亚利桑那园区活动上宣布加码 1000 亿美元对美投资，总额升至 2650 亿美元。美国总统特朗普出席活动，称美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家，对应 Fab 5 工厂已动工。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/806.htm",
+          "time": "07:27",
+          "origin": "auto"
+        },
+        {
+          "title": "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师",
+          "summary": "IT之家 12 月 7 日消息，AI 企业争相建造支撑大模型的数据中心，SpaceX 总裁格温妮 · 肖特韦尔（Gwynne Shotwell）表示，美国现在急需这类劳动者，至少 SpaceX 愿意支付高额薪酬。 当地时间 2026 年 12 月 5 日，她在里根国防论坛的采访中说，SpaceX 的技术工人收入常常高于刚毕业的工程师。“这应该成为新的美国常态，”她说，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/037/807.htm",
+          "time": "07:39",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录",
+          "summary": "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大新闻 贾跃亭的法拉第未来，被纳斯达克通知退市 当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4101394815992833?f=rss",
+          "time": "07:54",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+          "summary": "美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报道，当地时间 12 月 6 日，美国司法部长托德·布兰奇在接受采访时表示，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配合相关调查。…",
+          "category": "算力硬件",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/374949",
+          "time": "08:27",
+          "origin": "auto"
+        },
+        {
+          "title": "从“看天”到“算天”，AI气象模型探索应用空间",
+          "summary": "极端天气频发背景下，“气候适应”成为重要的话题，而AI气象模型是极端天气风险预测和防灾减灾的重要技术方向。近期，AI气象模型领域取得多项进展。专家表示，AI可提升气象预测效率、拓宽模型应用场景，但仍需破解“黑箱”难题，在保障数据安全的前提下推进数据开放共享，并建立配套评估标准。落地场景上，从应急防灾、新能源发电预测到大宗商品交易，AI正把难以预判的天气转化为可提前研判的变量。…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4101381209048071?f=rss",
+          "time": "08:35",
+          "origin": "auto"
+        },
+        {
+          "title": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明",
+          "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。 今年的WISE不再是传统意义上的行业峰会，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4094707034489346?f=rss",
+          "time": "09:00",
+          "origin": "auto"
+        },
+        {
+          "title": "从M3到M4，MiniMax如何重构自身",
+          "summary": "作者 赵芮 编辑 张雨忻 12月6日，在上海西岸举行的MiniMax开放日上，MiniMax创始人主盐谈起了过去一年的研发失利。 从年初推出智能体模型，到 M3 研发遭遇重重挑战，再到几天前发布M4，闫俊杰这段经历形容为一部跌宕起伏的短剧。 为什么M3没有做好？为什么M4又能重新回到国内模型竞争的前沿？ 闫俊杰给出的答案，并不局限于技术层面。过去五个月，…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4100965048698121?f=rss",
+          "time": "09:00",
+          "origin": "auto"
+        },
+        {
+          "title": "中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+          "summary": "36氪获悉，中国软件国际在港交所公告，公司附属公司北京中软国际信息技术有限公司成功中标深圳市燃气集团股份有限公司发起的“燃气行业鸿蒙研发与场景落地项目（标段一）”，获选为中标单位。",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4101417902638085?f=rss",
+          "time": "09:12",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "highlights": [
