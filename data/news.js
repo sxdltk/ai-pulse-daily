@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-07 09:51:17",
+  "updatedAt": "2026-12-07 21:51:55",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -837,7 +837,10 @@ window.AI_NEWS_DATA = {
     "e20e8d00332c60bb",
     "7a67b3e16340896a",
     "63b5dd4413eb6383",
-    "fe8cbff95ed01e5e"
+    "fe8cbff95ed01e5e",
+    "5603cf21228628f4",
+    "ddc69fd741883e57",
+    "1b10fc78a3878b1d"
   ],
   "lastRun": {
     "okSources": 14,
@@ -845,13 +848,13 @@ window.AI_NEWS_DATA = {
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 15,
+    "newItems": 3,
     "skipped": {
       "old": 0,
-      "non_ai": 159,
-      "dup": 24
+      "non_ai": 156,
+      "dup": 30
     },
-    "durationSec": 81.6
+    "durationSec": 5.8
   },
   "days": [
     {
@@ -995,6 +998,33 @@ window.AI_NEWS_DATA = {
           "source": "36氪",
           "url": "https://36kr.com/newsflashes/4101417902638085?f=rss",
           "time": "09:12",
+          "origin": "auto"
+        },
+        {
+          "title": "AI芯片越做越大，先进封装怎么跟？",
+          "summary": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显。 为了缓解内存墙，一个越来越常见的做法，是把采用不同工艺制造的计算芯粒、I/O芯粒和高带宽内存（HBM）放进同一个封装。计算与内存之间的距离缩短了，…",
+          "category": "算力硬件",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
+          "time": "18:18",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
+          "summary": "AI制药的热钱从哪来",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8231521.html",
+          "time": "18:43",
+          "origin": "auto"
+        },
+        {
+          "title": "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元",
+          "summary": "IT之家 12 月 7 日消息，据外媒 CNBC 今天报道，杰夫 · 贝索斯旗下蓝色起源近日完成超 100 亿美元 （IT之家注：现汇率约合 667.4 亿元人民币） 融资，这是该公司首次从外部投资者筹集资金，投后估值约 1,400 亿美元 （现汇率约合 9,343.6 亿元人民币） 。 蓝色起源透露，本次融资由 Coatue 和贝索斯共同领投。…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/249.htm",
+          "time": "19:07",
           "origin": "auto"
         }
       ]
