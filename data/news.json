@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 21:51:55",
+  "updatedAt": "2026-12-08 09:49:59",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -838,7 +838,25 @@
     "fe8cbff95ed01e5e",
     "5603cf21228628f4",
     "ddc69fd741883e57",
-    "1b10fc78a3878b1d"
+    "1b10fc78a3878b1d",
+    "a9f667b6d60ef404",
+    "0e151a7d119a1016",
+    "9a94efb1d93bab0f",
+    "3548270feaf63f94",
+    "89157bf34e5f1a8e",
+    "9b346152b33b0a0e",
+    "d9e0246ebf94fca7",
+    "27172b2c927f17ad",
+    "41bdd7793ef27650",
+    "3d3f3c790e4abb02",
+    "46af581a5b6f2a06",
+    "a2e2d769b00eb151",
+    "680b281e3a174676",
+    "7c9c871a7c52d9a9",
+    "2fd7acb4d3a01798",
+    "4583a0d1a9a5279a",
+    "0dfa202bc944a01c",
+    "e0bc5da99e895504"
   ],
   "lastRun": {
     "okSources": 14,
@@ -846,15 +864,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 3,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 156,
-      "dup": 30
+      "non_ai": 139,
+      "dup": 27
     },
-    "durationSec": 5.8
+    "durationSec": 17.6
   },
   "days": [
+    {
+      "date": "2026-12-08",
+      "highlights": [
+        "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
+        "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+        "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道"
+      ],
+      "items": [
+        {
+          "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+          "summary": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。 但对比到一半，大家突然发现，好像有一点点不对。 M78 是什么？是传说中的光之国，…",
+          "category": "算力硬件",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/375030",
+          "time": "01:43",
+          "origin": "auto"
+        },
+        {
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.…",
+          "category": "算力硬件",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "time": "04:41",
+          "origin": "auto"
+        },
+        {
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+          "category": "算力硬件",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "time": "05:23",
+          "origin": "auto"
+        },
+        {
+          "title": "阿里巴巴推出 AI 视频生成模型 HappyWan：支持单次直出 45 秒视频，API 价格最低每秒 0.3 元",
+          "summary": "IT之家 12 月 8 日消息，阿里巴巴今天凌晨正式推出新一代 AI 视频生成模型 HappyWan，支持单次原生生成最长 45 秒的视频，并且一次生成最多可以接收 70 个参考素材。API 价格最低每秒 0.3 元，按 45 秒计算一段成片仅需 13.5 元起。 HappyWan 现已在官网（ https://www.happywan.…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/316.htm",
+          "time": "07:08",
+          "origin": "auto"
+        },
+        {
+          "title": "斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花",
+          "summary": "IT之家 12 月 8 日消息，当地时间 12 月 7~12 日在澳大利亚悉尼举办的 NeurIPS 2026 活动中，英伟达（NVIDIA）集中发布多项开放模型与研究工具，覆盖智能体、机器人、自动驾驶和气候模拟等领域，从而帮助研究人员更快、更安全地推进人工智能（AI）落地。…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/313.htm",
+          "time": "07:09",
+          "origin": "auto"
+        },
+        {
+          "title": "ChatGPT、Claude 等 AI 应用即将登陆苹果 HomeView",
+          "summary": "IT之家 12 月 8 日消息，根据代码研究者 pdfu 透露的信息，并且已经得到 MacRumors 证实，随着 27.3 版本软件推送，Claude、ChatGPT 以及其他 AI 应用将接入 HomeView。 iOS 27.3 RC 版中开启了一项功能标记，让 HomeView 支持语音对话类应用。 苹果的 HomeView 运作方式很像 CarPlay，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/320.htm",
+          "time": "07:20",
+          "origin": "auto"
+        },
+        {
+          "title": "微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之",
+          "summary": "IT之家 12 月 8 日消息，据《商业内幕》今天（8 日）早间报道，微软 AI 部门 CEO 穆斯塔法 · 苏莱曼表示，微软刻意让自家 AI 模型比 OpenAI 和 Anthropic 的顶尖模型稍稍落后。 苏莱曼在《财富》杂志 Brainstorm AI 大会上谈到，自己的实验室落后于最顶尖竞争对手几个月，并不是什么问题。“我们的进度大概会有意 落后最前沿水平两个月，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/321.htm",
+          "time": "07:28",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力",
+          "summary": "IT之家 12 月 8 日消息，Anthropic 公布的最新实验结果发现，AI 编程智能体能够 推动研究人员启动新的研究项目 ，却不一定能带来研究成果 数量和质量的提升 。研究人员指出，要真正发挥 AI 对生产力的提升作用，不能只让 AI 自动处理个别任务，还需要从整体上重新设计工作流程。 当地时间 7 日，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/324.htm",
+          "time": "07:38",
+          "origin": "auto"
+        },
+        {
+          "title": "联想 ThinkBook 14 VertiFlex 笔记本走向量产：OLED 可旋转屏幕，AI 算力超 60 TOPS",
+          "summary": "IT之家 12 月 8 日消息，科技媒体 Windows Latest 今天（12 月 8 日）发布博文， 报道称联想正推动量产可旋转屏幕概念笔记本电脑，上市后预估名为 ThinkBook 14 VertiFlex。 IT之家曾于 2025 年 9 月报道，联想在 IFA 2025 活动中，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/325.htm",
+          "time": "07:47",
+          "origin": "auto"
+        },
+        {
+          "title": "曝 SK 海力士研究在 HBM 基底芯片中集成计算功能，分担 GPU 运算压力",
+          "summary": "IT之家 12 月 8 日消息，韩媒 Chosun Biz 今天（8 日）早间披露，SK 海力士正考虑在下一代高带宽内存（HBM）的 基底芯片中加入计算功能 ，以此调整新一代产品的设计方向。 公司内部越来越多的声音认为，这种设计不仅能提升处理速度和能效，还有望缓解日益严峻的散热难题。 据业内人士 8 日透露，SK 海力士正研究一种新的计算分工模式： 简单运算交给内存，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/327.htm",
+          "time": "07:53",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达、微软、OpenAI 宣布结盟，打破 AI 智能体数据壁垒",
+          "summary": "IT之家 12 月 8 日消息，据彭博社今天（8 日）凌晨报道，英伟达、微软和 OpenAI 宣布筹建一个新联盟，旨在推动不同 AI 智能体之间的数据互通，以期降低应用和管理门槛。 三家公司将与效率工具初创公司 Notion 一同，扩大对现有标准和新标准的支持，让不同智能体能够共享数据及上下文信息。 据IT之家了解，四家公司还联名致信，邀请其他企业加入这项倡议。即使不加入联盟，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/330.htm",
+          "time": "08:05",
+          "origin": "auto"
+        },
+        {
+          "title": "三星 Galaxy A18 5G 手机曝光：改用高通骁龙 4 Gen 6 芯片，内存起步降至 4GB",
+          "summary": "IT之家 12 月 8 日消息，科技媒体 Android Authority 昨日（12 月 7 日）发布博文，通过挖掘贸易认证文件， 发现三星 Galaxy A18 5G 手机可能弃用自家 Exynos 芯片，改为使用高通骁龙芯片。 根据贸易文件显示，三星 Galaxy A18 5G 手机将搭载高通骁龙 SM4875 芯片。IT之家查询公开资料，该芯片尚未发布，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/329.htm",
+          "time": "08:05",
+          "origin": "auto"
+        },
+        {
+          "title": "SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道",
+          "summary": "特斯拉与 SpaceX 终止合并评估，盘前跌超 10% SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与特斯拉合并的可能性，但双方未能就交易价格及其他条款达成一致，决定终止合并方案评估，并解散特别委员会。SpaceX 表示，未来将继续执行独立运营的战略与使命。 此前，马斯克于 10 月 20 日确认双方董事会已成立独立特别委员会，…",
+          "category": "融资并购",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/375031",
+          "time": "08:41",
+          "origin": "auto"
+        },
+        {
+          "title": "摩根大通据悉与AI公司洽谈将个人智能体接入银行卡支付",
+          "summary": "据知情人士透露，摩根大通正与多家领先的人工智能（AI）公司洽谈，旨在建立直接集成、能够让AI智能体使用客户的大通卡代表客户进行购物支付。（新浪财经）",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4102806385346313?f=rss",
+          "time": "08:49",
+          "origin": "auto"
+        },
+        {
+          "title": "中信建投：大模型加快漏洞发现，AI建设拓宽安全预算",
+          "summary": "36氪获悉，中信建投证券研报指出，大模型提高了漏洞发现和告警研判效率，企业部署AI也增加了需要保护的模型接口、智能体及其连接的业务系统。传统安全增量主要来自防火墙和终端扩容、AI安全运营中心（AI SOC）升级及自动调查增购；AI自身安全增量主要来自模型与智能体测评、安全网关与围栏、智能体身份管理及AI检测与响应（AIDR），相关防护可随AI建设项目一并采购。…",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4102813596141312?f=rss",
+          "time": "08:52",
+          "origin": "auto"
+        },
+        {
+          "title": "国产大模型与自主算力基座加速适配",
+          "summary": "近期，DeepSeek、MiniMax、千问、星辰等国产大模型纷纷披露在自主算力基座上部署和优化的情况。在专家看来，国产大模型与自主算力基座正从“单点跑通”迈向“全栈咬合”，我国人工智能产业体系化重构迈出重要步伐。（经济参考报）",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4102815867291142?f=rss",
+          "time": "08:57",
+          "origin": "auto"
+        },
+        {
+          "title": "中信证券：AI密码学进展引发安全担忧，关注前沿模型监管收紧风险",
+          "summary": "36氪获悉，中信证券研报指出，AI加速密码学攻防演进，后量子密码迁移时间窗口压缩，AI发展已开始为现行秩序带来隐患。研报认为，后续安全攻击事件增多、市场恐慌，叠加美国中期选举后分裂的政府，可能导致前沿模型监管面临持续收紧的风险，这亦符合Anthropic、OpenAI的利益诉求。模型训练节奏放缓，以及由此带来的AI算力需求风险，是需要重点关注的长尾风险。",
+          "category": "政策监管",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4102839110452997?f=rss",
+          "time": "09:12",
+          "origin": "auto"
+        },
+        {
+          "title": "腾讯、阿里、字节收紧外部大模型使用：大厂的AI自由正在消失？",
+          "summary": "大厂开始有意识地把自家的需求、算力和场景红利，留给自家的模型去练兵。",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8232003.html",
+          "time": "09:27",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "highlights": [
