@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 21:48:29",
+  "updatedAt": "2026-12-09 09:50:49",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -856,7 +856,25 @@
     "2fd7acb4d3a01798",
     "4583a0d1a9a5279a",
     "0dfa202bc944a01c",
-    "e0bc5da99e895504"
+    "e0bc5da99e895504",
+    "300015b1d83f1d68",
+    "43c402947ecf67e7",
+    "9d08a8bf61713b32",
+    "c8b9781ade3364e0",
+    "adb8594b3424d8a9",
+    "de02c5ebcf391e81",
+    "d41550e0efce7073",
+    "9e294fba4b5a0504",
+    "cdd740b02821f1d6",
+    "ee0de03283070ea3",
+    "9f478cad38eadb27",
+    "4f2d635fdba7a0e4",
+    "b21143fcc20f59e2",
+    "ca8f562d787c2ec2",
+    "02eb23146f34ea79",
+    "2eb979e6884179f2",
+    "3808439b14e230ef",
+    "fdf37f731f1243bc"
   ],
   "lastRun": {
     "okSources": 14,
@@ -864,15 +882,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 162,
-      "dup": 26
+      "non_ai": 150,
+      "dup": 16
     },
-    "durationSec": 17.3
+    "durationSec": 52.7
   },
   "days": [
+    {
+      "date": "2026-12-09",
+      "highlights": [
+        "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
+        "小米 AI 眼镜 Pro 拥有持续环境感知能力，12 月 10 日发布"
+      ],
+      "items": [
+        {
+          "title": "Nori launches an AI agent to help families manage their everyday lives",
+          "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+          "category": "模型发布",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "time": "00:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "time": "01:26",
+          "origin": "auto"
+        },
+        {
+          "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+          "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+          "category": "算力硬件",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+          "time": "01:53",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "time": "03:45",
+          "origin": "auto"
+        },
+        {
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The …",
+          "category": "算力硬件",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "time": "04:23",
+          "origin": "auto"
+        },
+        {
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.…",
+          "category": "融资并购",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "time": "04:32",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.…",
+          "category": "研究突破",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "time": "05:31",
+          "origin": "auto"
+        },
+        {
+          "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.…",
+          "category": "政策监管",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "time": "07:06",
+          "origin": "auto"
+        },
+        {
+          "title": "145 亿美元！三星将收购散热巨头 Modexus，布局数据中心制冷领域",
+          "summary": "IT之家 12 月 9 日消息，三星电子今天（9 日）上午宣布将收购全球领先的热管理技术及商用暖通空调解决方案企业 Modexus Solutions，以扩大在数据中心制冷领域的业务布局。 三星与 Modexus 签署了最终收购协议，交易股权价值约 145 亿美元 （IT之家注：现汇率约合 968.56 亿元人民币） 。收购完成后，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/964.htm",
+          "time": "07:30",
+          "origin": "auto"
+        },
+        {
+          "title": "台积电 CEO 魏哲家：无富余晶圆可分配，设备商交付滞后制约 AI 芯片供给",
+          "summary": "IT之家 12 月 9 日消息，当地时间 12 月 4 日，在亚利桑那州举行的新厂奠基仪式上，台积电（TSMC）首席执行官魏哲家（ C.C . Wei）指出，全球芯片短缺的根本原因在于光刻机和晶圆制造设备的匮乏。 此次活动标志着台积电在该州的第五座晶圆厂正式破土动工。魏哲家的这番话虽以玩笑的口吻说出，但直指行业面临的真实瓶颈。这表明，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/967.htm",
+          "time": "07:45",
+          "origin": "auto"
+        },
+        {
+          "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
+          "summary": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，…",
+          "category": "行业动态",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/375087",
+          "time": "07:48",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果推出 FastFrames 实验模型，让 AI 生成视频支持低延迟实时交互",
+          "summary": "IT之家 12 月 9 日消息，苹果研究人员开发了一个名为 FastFrames 的全新 AI 视频生成模型，旨在实现与 AI 生成视频的实时交互。 如果你一直关注生成式 AI 与游戏领域的交叉发展，大概率对谷歌的 Project Genie 项目不陌生。该项目允许用户创建并探索虚拟世界，且这些世界能根据用户的操作实时生成。 从本质上讲，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/969.htm",
+          "time": "07:56",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 为 Dots 智能体推出专属邮箱，用户可直接通过邮件派发任务",
+          "summary": "IT之家 12 月 9 日消息，OpenAI 当地时间 12 月 8 日宣布，其“Dots”AI 智能体现在可以拥有专属的电子邮箱地址了。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。Dots 是 OpenAI 对标 Meta Muse 的产品，它们能够在自己的云端电脑上主动完成任务。 据IT之家了解，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/970.htm",
+          "time": "08:02",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
+          "summary": "今日热点导览 李斌曾公开支持小鹏智驾收费，称智驾收费是必要商业方式 英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通 千寻智能全球开源Spirit v1.8 A股又见“大肉签”，中一签最高赚超20万元 字节跳动组织调整，打造以产品技术驱动的职能型组织 TOP3大新闻 马斯克将向在美遇袭身亡的中国公民梁杰财捐款 近日，中国公民梁杰财在美国纽约遭围殴，最终不治身亡。…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4104239164556802?f=rss",
+          "time": "08:08",
+          "origin": "auto"
+        },
+        {
+          "title": "美国五州财政官员要求暂缓将 Anthropic 纳入指数：SpaceX 股价波动大是前车之鉴",
+          "summary": "IT之家 12 月 9 日消息，当地时间 8 日，据路透社报道，来自美国五个州的四名州财政部长和一名州审计长敦促主要股票指数编制机构，暂缓本月将 Anthropic 纳入指数的计划。 他们担心，SpaceX 今夏 IPO 后被快速纳入指数的做法，或将给投资者带来 股价剧烈波动 的风险。 上述五州的财政官员共同签署了信件，并于当地时间 7 日分别致函纳斯达克公司和富时罗素。…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/978.htm",
+          "time": "08:31",
+          "origin": "auto"
+        },
+        {
+          "title": "0.3.20 版 Magnitude 发布：本地提速阿里 Qwen4 模型近 3 倍，RTX 5090 每秒生成 710 个 AI 词元",
+          "summary": "IT之家 12 月 9 日消息，开发者 Tom Greenwald 昨日（12 月 8 日）在 X 平台发布推文，介绍了 0.3.20 版本开源本地推理引擎 Magnitude， 可以在 RTX 5090 等消费级英伟达显卡上， 把阿里巴巴开源模型 Qwen4-35B-A3B 文本生成速度提升近 3 倍 。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/982.htm",
+          "time": "08:56",
+          "origin": "auto"
+        },
+        {
+          "title": "曝中科曙光将发布搭载国产全新 GPU 的系列超节点产品，峰值算力等可部分对标英伟达 NVL72",
+          "summary": "IT之家 12 月 9 日消息，据财联社从接近中科曙光的人士处获悉， 中科曙光即将发布搭载国产全新 GPU 的系列超节点产品 。 其中，旗舰产品在峰值算力、HBM 带宽等核心维度上， 可部分对标英伟达 GB300 NVL72 。相关产品的具体规格及性能表现尚待正式发布。 延伸阅读 NVL72 是英伟达提出的机柜级（Rack-scale）超节点方案，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/984.htm",
+          "time": "09:01",
+          "origin": "auto"
+        },
+        {
+          "title": "小米 AI 眼镜 Pro 拥有持续环境感知能力，12 月 10 日发布",
+          "summary": "IT之家 12 月 9 日消息，全新小米 AI 眼镜 Pro 定档 12 月 10 日晚 7 点正式发布，今日小米智能生态官方通过微博披露了该产品的更多信息。 官方称，小米 AI 眼镜 Pro 拥有持续环境感知能力，产品搭载超低功耗环境感知摄像头，在启动相关功能后可长时间感知周围环境，用户无需频繁唤醒小爱同学即可进行持续、自然的对话交互。同时，各项功能支持按需启停，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/038/995.htm",
+          "time": "09:25",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "highlights": [
