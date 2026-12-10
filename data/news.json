@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 22:18:50",
+  "updatedAt": "2026-12-10 10:17:20",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -874,7 +874,25 @@
     "02eb23146f34ea79",
     "2eb979e6884179f2",
     "3808439b14e230ef",
-    "fdf37f731f1243bc"
+    "fdf37f731f1243bc",
+    "d13f1455dd009462",
+    "e0671c666e1f08ed",
+    "cbe3d20d50cad09e",
+    "716b29b6580fb6b4",
+    "9c24a52097e9e8e6",
+    "f3b05a47d981b63d",
+    "f6f90c6b28975e25",
+    "72ab8d896b61da07",
+    "7140ef0cf12e82f0",
+    "a159eb9794cf3caf",
+    "4628fe859fefe14e",
+    "04b52c4617b307c4",
+    "3df62086544085af",
+    "a497e444752fea8d",
+    "34e22d2f535237c9",
+    "d8fe0a5e82c91fb0",
+    "efbe8fefe937383a",
+    "1d6a0f0e6140b464"
   ],
   "lastRun": {
     "okSources": 14,
@@ -882,15 +900,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 137,
-      "dup": 26
+      "non_ai": 136,
+      "dup": 20
     },
-    "durationSec": 5.8
+    "durationSec": 91.6
   },
   "days": [
+    {
+      "date": "2026-12-10",
+      "highlights": [
+        "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+        "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+      ],
+      "items": [
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "category": "研究突破",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "time": "00:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data …",
+          "category": "算力硬件",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "time": "00:30",
+          "origin": "auto"
+        },
+        {
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to …",
+          "category": "产品更新",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "time": "01:50",
+          "origin": "auto"
+        },
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "category": "模型发布",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "time": "05:17",
+          "origin": "auto"
+        },
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Age…",
+          "category": "算力硬件",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "time": "06:30",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 在 ChatGPT 中上线新的干预机制，可自动发出警告并终止有害对话",
+          "summary": "IT之家 12 月 10 日消息，当地时间周三，OpenAI 宣布在 ChatGPT 聊天机器人中上线新的干预机制，以便更快速地阻断“潜在有害的互动”。这些措施包括自动发出警告、终止对话以及限制账户访问。 这项干预机制的推出，恰逢一份法庭文件曝光之后仅一天。该文件显示，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/581.htm",
+          "time": "07:09",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "time": "07:19",
+          "origin": "auto"
+        },
+        {
+          "title": "IT早报 1210：英伟达将 CEO 黄仁勋年薪降至 1 美元；华为辟谣余承东不再直管 AI 大模型业务；顺丰回应被曝明知骗局仍配合发货；《流浪地球 3》首支片段发布...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 10 日星期四，今天的重要科技资讯有： 1. 英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金 黄仁勋在经历辞职风波后，不仅拿起了 1 美元年薪，还失去了未来的现金和股权激励。而临危受命的女 CEO 克雷斯则获得了价值不菲的现金和股票奖励。>> 查看详情 2.…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/585.htm",
+          "time": "07:25",
+          "origin": "auto"
+        },
+        {
+          "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
+          "summary": "IT之家 12 月 10 日消息，在最新财报电话会议上，博通（Broadcom）披露称正与 5 家前沿大模型开发商合作， 共同制定自研 XPU 芯片的发展路线图，相关产品计划于 2029 年及以后陆续部署，从而帮助其进一步降低对英伟达芯片的依赖。 XPU 是博通面向云厂商和 AI 企业提供的定制化加速芯片，可根据客户的模型架构与算力需求进行专门设计。 与通用 GPU 相比，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/586.htm",
+          "time": "07:26",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果发布 2026 年美国区 App Store 年度榜单：ChatGPT 连续两年登顶免费 iPhone 应用榜",
+          "summary": "IT之家 12 月 10 日消息，苹果当地时间 12 月 9 日发布了 2026 年美国区下载量最高的应用和游戏年度榜单，OpenAI 的 ChatGPT 在免费 iPhone 应用中位居榜首。这也是这款 AI 聊天机器人连续第二年登顶。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/587.htm",
+          "time": "07:31",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨英伟达将黄仁勋年薪降至1美元；顺丰回应部分网点配合发货骗局；Lululemon宣布退出鞋类业务并裁员",
+          "summary": "今日热点导览 演员白敬亭4000万入局建筑装饰生意 苹果拟推AI桌面机器人，机械臂托起9英寸屏幕 微软称AI已出现隐瞒行为，呼吁为AI能力设置法律限制 港交所取消恒大汽车上市地位 余承东将不再直接负责华为AI大模型业务？华为回应：相关说法不实 TOP3大新闻 英伟达将黄仁勋年薪降至1美元，2028财年结束前不再发放额外奖励 英伟达当地时间12月9日在申报文件中披露，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4105648910255619?f=rss",
+          "time": "08:05",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达信贷支持迟迟未落实，Nscale 暂停为 Anthropic 建设大型数据中心",
+          "summary": "IT之家 12 月 10 日消息，据彭博社报道，Nscale Plc 公司正在暂停其位于美国西弗吉尼亚州的一座关键数据中心项目的建设，该数据中心原本计划用于支持 Anthropic PBC 公司的业务。 这家总部位于伦敦的公司当地时间 12 月 9 日通过 Facebook 发布声明称：“我们正开始有序缩减 Monarch 算力园区的施工，在我们解决项目融资问题期间，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/593.htm",
+          "time": "08:08",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道",
+          "summary": "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金 12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。 在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（现汇率约合 2.27 亿元人民币）。 在周三的文件中，英伟达还透露，…",
+          "category": "行业动态",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/375151",
+          "time": "08:16",
+          "origin": "auto"
+        },
+        {
+          "title": "博通看好 AI 业务前景，CEO 陈福阳称自家芯片正快速抢占英伟达份额",
+          "summary": "IT之家 12 月 10 日消息，据彭博社今天（10 日）凌晨报道，博通预计，AI 计算业务营收将迎来大幅增长，主要得益于新客户拓展，以及在与英伟达同类芯片的竞争中不断扩大市场份额。 博通最新财报显示，公司截至 2027 年 1 月的第一财季营收预计为 387 亿美元 （IT之家注：现汇率约合 2,587.29 亿元人民币） ，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/597.htm",
+          "time": "08:27",
+          "origin": "auto"
+        },
+        {
+          "title": "摩根大通成立 AI 实验室，研发预测价格走势的基础模型",
+          "summary": "IT之家 12 月 10 日消息，据彭博社报道，摩根大通（JPMorgan Chase & Co.）正凭借一个雄心勃勃的人工智能项目，向新一代华尔街交易公司发起挑战：构建能够从海量市场数据中学习、进而预测价格走势的所谓“基础模型”（foundation models）。 这个全新的“AI 市场实验室”（AI Market Lab）由纽约大学教授陈曦（Xi Chen）领衔，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/601.htm",
+          "time": "08:44",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低 9.3%",
+          "summary": "IT之家 12 月 10 日消息，OpenAI 表示，其 AI 智能体团队在计算机仿真中重塑了一辆 2017 款马自达 CX-5，使其风阻预计降低了 9.3%。 IT之家注意到，该公司于当地时间周三公布了这一成果，这是其 11 月宣布的与马自达研究合作的首批成果。不过，OpenAI 并未说明这些设计是否会应用到真实车辆上。 这项工作也暴露了“每次只改进一个部件”的局限性。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/603.htm",
+          "time": "08:54",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达补交 10-Q 季度报告，披露正接受美国 SEC、司法部与商务部调查",
+          "summary": "IT之家 12 月 10 日消息，英伟达于当地时间周三提交了延迟已久的 10-Q 季度报告，并在报告中披露，公司目前正接受美国证券交易委员会（SEC）、司法部以及商务部的调查。这些机构正在审查英伟达与部分客户的关联、出口管制合规情况，以及 CEO 黄仁勋（Jensen Huang）的个人关系与行为。 据 CNBC 报道，一位知情人士透露，在英伟达上周五宣布推迟提交报告后，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/614.htm",
+          "time": "09:24",
+          "origin": "auto"
+        },
+        {
+          "title": "一键二创：Anthropic 推出 Explore 页面，别人做好的 AI 工具直接拿来改",
+          "summary": "IT之家 12 月 10 日消息，Anthropic 今天（12 月 10 日）宣布推出 Explore 页面， 用户可以发现他人借助 Claude 创作的工具，并能在此基础上二创，进一步制作符合自身需求的版本。 在官方宣传中， 该功能主打“Make your own”体验 ，用户看到合适的共享作品后，点击这个按钮即可生成一份私有副本，再让 Claude 按需求调整。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/039/621.htm",
+          "time": "09:45",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "highlights": [
