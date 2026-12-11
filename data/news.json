@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 22:25:33",
+  "updatedAt": "2026-12-11 10:11:59",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -892,7 +892,25 @@
     "34e22d2f535237c9",
     "d8fe0a5e82c91fb0",
     "efbe8fefe937383a",
-    "1d6a0f0e6140b464"
+    "1d6a0f0e6140b464",
+    "e5aa86d45e58675c",
+    "ef1b71bd981ddfb6",
+    "9b21c1a3f104bf26",
+    "95b33e13e64c33a8",
+    "dc43e373d9a3a7c8",
+    "4faec3561b7baa16",
+    "64e5615b3b1c80f8",
+    "de5b746d4eb6fda1",
+    "d6a9b1030f50306d",
+    "507d23aec202cae7",
+    "473eff9043d0789f",
+    "2f05fb7c8b6b1b6d",
+    "290dd5962e029145",
+    "c3513d1900ca7be4",
+    "b7a39730af59bfc4",
+    "3d09cacc52f5c367",
+    "b4d2ff329bb8ae49",
+    "1be4cc999d783030"
   ],
   "lastRun": {
     "okSources": 14,
@@ -900,15 +918,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 134,
-      "dup": 24
+      "non_ai": 144,
+      "dup": 16
     },
-    "durationSec": 6.8
+    "durationSec": 32.8
   },
   "days": [
+    {
+      "date": "2026-12-11",
+      "highlights": [
+        "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
+        "40℃ 的自来水：日本大阪一公寓楼地下室数据中心废热“炙烤”其他用户",
+        "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等"
+      ],
+      "items": [
+        {
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "time": "00:39",
+          "origin": "auto"
+        },
+        {
+          "title": "I wore Google’s trendy new AI glasses for a week",
+          "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "time": "02:28",
+          "origin": "auto"
+        },
+        {
+          "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+          "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+          "category": "行业动态",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+          "time": "02:38",
+          "origin": "auto"
+        },
+        {
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "time": "02:49",
+          "origin": "auto"
+        },
+        {
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "time": "03:46",
+          "origin": "auto"
+        },
+        {
+          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+          "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+          "category": "算力硬件",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "time": "04:31",
+          "origin": "auto"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.…",
+          "category": "算力硬件",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "time": "05:28",
+          "origin": "auto"
+        },
+        {
+          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.…",
+          "category": "产品更新",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "time": "05:59",
+          "origin": "auto"
+        },
+        {
+          "title": "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等",
+          "summary": "IT之家 12 月 11 日消息，谷歌昨日（12 月 10 日）发布博文，宣布为桌面版 Chrome 浏览器中的 Gemini 推出三项 AI skill 技能更新，即日起已逐步推送。 IT之家注：AI skill 是可重复使用的指令集，用来让 Gemini 稳定完成特定任务。用户此前只能手动编写，现在只需用日常语言描述想要的功能，Gemini 便会自动生成，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/222.htm",
+          "time": "07:55",
+          "origin": "auto"
+        },
+        {
+          "title": "14 年谷歌老兵杰夫 · 克林格纳离职：AI 发展太快，难以阻止这种疯狂",
+          "summary": "IT之家 12 月 11 日消息，据《商业内幕》今天（11 日）凌晨报道，在谷歌工作 14 年、几乎整个任职期间都在谷歌翻译团队的资深员工杰夫 · 克林格纳，因对 AI 发展速度感到担忧而决定离职。 他在公开辞职信中写道：“我见过一些比我更优秀的人，他们比我更聪明、更有见识，也更有影响力。他们曾试图让谷歌采取更加谨慎的态度，但 最终都没有成功 。随着我对公司的不信任日益加深，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/224.htm",
+          "time": "08:00",
+          "origin": "auto"
+        },
+        {
+          "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+          "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+          "category": "算力硬件",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+          "time": "08:00",
+          "origin": "auto"
+        },
+        {
+          "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起",
+          "summary": "Anthropic 首席执行官达里奥·阿莫代伊当选《时代》2026 年度人物 12 月 10 日，《时代》杂志公布 2026 年度人物，Anthropic 联合创始人兼首席执行官达里奥·阿莫代伊当选。杂志认为，阿莫代伊及其领导的 Anthropic 已成为全球人工智能竞赛中的关键力量，其技术发展和安全决策将对 AI 行业乃至社会产生重要影响。 阿莫代伊曾在百度从事 AI 研究，…",
+          "category": "行业动态",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/375238",
+          "time": "08:21",
+          "origin": "auto"
+        },
+        {
+          "title": "40℃ 的自来水：日本大阪一公寓楼地下室数据中心废热“炙烤”其他用户",
+          "summary": "IT之家 12 月 11 日消息，据日媒 NHK 当地时间昨日报道，位于该国大阪市东淀川区一座公寓楼地下室的 数据中心所产生的废热正严重影响同楼其他用户的正常工作生活 。 该数据中心于 2025 年 12 月开始运营。而从今年 5 月左右开始，随着气温的升高，数据中心废热的影响逐步显现，引发其它用户投诉。 图源：Pexels 与该数据中心同在地下的包括一家酒类商店。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/241.htm",
+          "time": "08:56",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic更新风险报告，上调AI失控与自动化研发风险评级",
+          "summary": "当地时间12月10日，Anthropic发布针对其8月《风险报告》的两项更新。该公司将人工智能失控（AI misalignment）可能引发灾难性风险的评估等级从“极低”上调至“低”。Anthropic表示，其最新内部模型Model 7在能力上远超8月份《风险报告》中所涉及的模型，使得其更难像过去那样对评估结果保持高度确信。同时，…",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4107130780813060?f=rss",
+          "time": "09:09",
+          "origin": "auto"
+        },
+        {
+          "title": "ST佳缘：公司AI业务尚未形成规模化收入",
+          "summary": "36氪获悉，ST佳缘在互动平台表示，公司依托2025年初投运的算力中心，提供包括军工及医疗等核心场景的一体机、AI应用开发、算力中心建设等安全可控的一体化AI解决方案。截至目前，公司AI业务尚未形成规模化收入。",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4107128714020617?f=rss",
+          "time": "09:38",
+          "origin": "auto"
+        },
+        {
+          "title": "微软总裁史密斯：AI 失控风险迫在眉睫，关键基础设施或 60 天内遇袭",
+          "summary": "IT之家 12 月 11 日消息，当地时间 10 日，微软总裁布拉德 · 史密斯警告称，AI 带来的风险迫在眉睫，未来两个月内关键基础设施就有可能发生事故。 史密斯在接受《财富》杂志采访时，再次强调了微软本周发布的一份广泛传播的白皮书所提出的警告：AI 脱离人类掌控的速度，已经超过了人类重新控制它的速度。 他认为，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/261.htm",
+          "time": "09:40",
+          "origin": "auto"
+        },
+        {
+          "title": "36氪首发丨复旦团队做二维存储芯片完成近亿元天使轮融资，顶级财投及多家产业方下注",
+          "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约4100字，建议阅读10分钟 硬氪获悉，二维存储平台企业「长缨超存」近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投。融资资金将主要用于技术研发及量产迭代。 长缨超存成立于2026年7月，专注基于二维半导体材料的新型存储芯片研发，试图通过底层材料与器件结构创新，…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4107161380701699?f=rss",
+          "time": "09:43",
+          "origin": "auto"
+        },
+        {
+          "title": "奥尼电子的AI算力新生意，藏着四年前的“先见之明”",
+          "summary": "对于制造企业而言，数字化建设是一项着眼长远的投资，投入能否换来切实的经营收益，始终是决策者关心的问题。尤其是在部署核心业务管理系统时，不少企业对SAP ERP云仍抱有这样的疑虑：究竟有没有足够的证据，证明其投资回报？而仅以短期投入产出衡量数字化建设，也容易忽略核心管理系统在企业跨越业务周期、拓展增长空间时所释放的长期价值。",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8236738.html",
+          "time": "09:47",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "highlights": [
