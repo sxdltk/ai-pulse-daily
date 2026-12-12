@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-12 10:12:39",
+  "updatedAt": "2026-12-12 21:52:33",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -933,20 +933,18 @@ window.AI_NEWS_DATA = {
     "9c1b1427c8a8a912"
   ],
   "lastRun": {
-    "okSources": 12,
+    "okSources": 14,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "极客公园 -> URLError: <urlopen error timed out>",
-      "量子位 -> URLError: <urlopen error timed out>"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 18,
+    "newItems": 0,
     "skipped": {
       "old": 0,
-      "non_ai": 130,
-      "dup": 13
+      "non_ai": 140,
+      "dup": 24
     },
-    "durationSec": 219.3
+    "durationSec": 54.5
   },
   "days": [
     {
