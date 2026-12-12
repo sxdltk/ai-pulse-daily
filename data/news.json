@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 22:11:33",
+  "updatedAt": "2026-12-12 10:12:39",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -910,23 +910,215 @@
     "b7a39730af59bfc4",
     "3d09cacc52f5c367",
     "b4d2ff329bb8ae49",
-    "1be4cc999d783030"
+    "1be4cc999d783030",
+    "6599bc5e8d1cbe9c",
+    "81291fdadeb79da6",
+    "4853ac6f48bae44a",
+    "3502dad84c80d624",
+    "f362e4616be085e8",
+    "a3775111d4824222",
+    "a2a31b31fb8c8d12",
+    "20c6fa8f6b601d8b",
+    "ff9b14802bcc2e53",
+    "4a90d9487abc21e4",
+    "7fddf612e970ca00",
+    "ab26814ab1ae0462",
+    "7f2a8bdff3946b0d",
+    "529bbdcfa35367b2",
+    "0b4fe6a982b5cc24",
+    "00c41e11f9a4220e",
+    "6b8c927ea75fc465",
+    "9c1b1427c8a8a912"
   ],
   "lastRun": {
-    "okSources": 14,
+    "okSources": 12,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "极客公园 -> URLError: <urlopen error timed out>",
+      "量子位 -> URLError: <urlopen error timed out>"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 142,
-      "dup": 26
+      "non_ai": 130,
+      "dup": 13
     },
-    "durationSec": 22.5
+    "durationSec": 219.3
   },
   "days": [
+    {
+      "date": "2026-12-12",
+      "highlights": [
+        "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
+        "盖茨锐评黄仁勋复职风波：他很出色，但没他英伟达也能蓬勃发展",
+        "Counterpoint：今年全球智能手机 SoC 出货量预计同比下降 20%，旗舰芯片均价涨约 20%"
+      ],
+      "items": [
+        {
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "time": "05:05",
+          "origin": "auto"
+        },
+        {
+          "title": "Counterpoint：今年全球智能手机 SoC 出货量预计同比下降 20%，旗舰芯片均价涨约 20%",
+          "summary": "IT之家 12 月 12 日消息，受组件成本上升、内存供应短缺引发的全球市场放缓影响，2026 年全球智能手机 SoC（系统级芯片）出货量预计将 同比下降 20% 。其中，入门级与中端 SoC 出货量预计各下滑约 30%，主要因 OEM 削减低端机型发布以管控成本、保护利润；原本预计保持稳健的高端市场也出现走弱，旗舰 SoC 出货量预计同比小幅下滑 3%。 尽管出货量萎缩，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/786.htm",
+          "time": "06:18",
+          "origin": "auto"
+        },
+        {
+          "title": "B站公布“AI 大肥鱼”智能体账号治理公告：已处置约 400 万 + 评论、2 万个账号被禁言",
+          "summary": "IT之家 12 月 12 日消息，B站官方账号“哔哩哔哩社区小管家”现已就平台“AI 大肥鱼”智能体账号发布治理公告。 目前，B站已对相应账号个人空间页面进行强制标识，针对此类账号评论内容打造专属“折叠、推荐、优化策略”，同时平台已处置了约 400 万 + 智能体账号评论、2 万个 AI 账号被禁言。 官方同时倡议用户文明使用 AI 智能体账号，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/787.htm",
+          "time": "06:46",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解",
+          "summary": "IT之家 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra， 官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/785.htm",
+          "time": "06:48",
+          "origin": "auto"
+        },
+        {
+          "title": "曝英伟达为近期入职新员工追加股票奖励，补偿股价缩水",
+          "summary": "IT之家 12 月 12 日消息，《商业内幕》今天（12 日）凌晨援引知情人士消息称，英伟达开始新员工追加股票奖励，以弥补公司股价下跌后遭受的损失。与此同时，公司仍未摆脱丑闻带来的股价冲击。 消息称英伟达推出了新员工补偿性股票奖励，帮助近期入职的员工弥补最初获授股票的价值缩水。与在公司工作多年的老员工不同，这批新员工 没有赶上 AI 热潮带来的股价暴涨 ，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/793.htm",
+          "time": "07:21",
+          "origin": "auto"
+        },
+        {
+          "title": "比尔 · 盖茨警告：网络攻击接连不断，AI 正让情况变得更糟",
+          "summary": "IT之家 12 月 12 日消息，微软联合创始人比尔 · 盖茨认为，AI 近期最令人担忧的风险，是网络攻击持续发生，造成企业停摆、信息泄露，并给客户带来影响。 当地时间 11 日，接受 CNBC 的采访时，盖茨被问及现实中最糟糕的情况可能为何者。他警告说，未来一年网络攻击可能进一步升级。“每周都会发生一些事情。” 盖茨也反驳了将 AI 风险警告称为“末日营销”的说法，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/797.htm",
+          "time": "07:31",
+          "origin": "auto"
+        },
+        {
+          "title": "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 API 中转交易；《GTA6》获 TGA2026 年度游戏...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 12 日星期六，今天的重要科技资讯有： 1. OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 OpenAI 发布新一代旗舰大模型 GPT-6.3 Astra，在编码、视觉设计与专业工作能力上取得突破，多项基准测试领先竞品且成本大幅降低，首次原生支持运动与声音感知，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/798.htm",
+          "time": "07:32",
+          "origin": "auto"
+        },
+        {
+          "title": "数学家陶哲轩警示：AI 重塑数学研究生态，必须改变培养学生的方式",
+          "summary": "IT之家 12 月 12 日消息，数千名数学专业学生开始攻读多年制研究生课程时，AI 程序甚至还无法数清“strawberry”一词中有几个字母“R”。而当这批学生即将毕业时，AI 可以迅速攻克数学界最重大的未解难题。 知名数学家、加州大学洛杉矶分校教授陶哲轩指出，这场剧变给数学界的年轻一代 带来了不小的挑战 。 当地时间 9 日，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/801.htm",
+          "time": "07:53",
+          "origin": "auto"
+        },
+        {
+          "title": "联想旗下摩托罗拉新款 AI 耳机曝光：自带摄像头，预计 CES 2027 亮相",
+          "summary": "IT之家 12 月 12 日消息，据外媒 Android Headlines 报道，联想旗下摩托罗拉正在开发一款自带摄像头的耳机，其主打 AI 功能，预计将于 2027 年国际消费电子展（CES 2027）发布。 据报道，这款产品整体延续了摩托罗拉去年 4 月推出的 Buds Loop 开放式耳挂设计，耳机的充电盒采用了更加圆润的造型。相比之下，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/802.htm",
+          "time": "07:56",
+          "origin": "auto"
+        },
+        {
+          "title": "SpaceXSI 拟为美国密西西比州南海文市数据中心发电厂修建降噪围墙，以减少对周边居民影响",
+          "summary": "IT之家 12 月 12 日消息，据《华尔街日报》报道，美国密西西比州南海文市（Southaven）市长达伦 · 穆塞尔怀特（Darren Musselwhite）在市政会议上透露，SpaceXSI 计划为其位于田纳西州与密西西比州交界附近、负责为 Colossus I 和 Colossus II 数据中心供电的发电厂修建一道围墙。 据报道，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/807.htm",
+          "time": "08:20",
+          "origin": "auto"
+        },
+        {
+          "title": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录",
+          "summary": "IT之家 12 月 12 日消息，科技媒体 Business Insider 今天（12 月 12 日）发布博文，报道称 OpenAI 正在加速推进上市进程， 乐观预估可在 2027 年上半年完成上市，并有可能刷新人类 IPO 上市纪录。 知情人士透露，OpenAI 公司已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/808.htm",
+          "time": "08:25",
+          "origin": "auto"
+        },
+        {
+          "title": "消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%",
+          "summary": "IT之家 12 月 12 日消息，《华尔街日报》北京时间今天（12 日）上午报道称，OpenAI 今年第四季度多个核心业务板块的营收表现均未达到预期， 其中企业产品的销售额较目标低 42% 。 报道还指出，OpenAI 面向重要客户的销售额在 11 月大幅下滑，与此同时，公司在争取大型客户广告业务方面也进展不顺。 为扭转此前产品发布遇冷的局面，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/813.htm",
+          "time": "08:49",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容",
+          "summary": "IT之家 12 月 12 日消息，《财富》杂志昨日（12 月 11 日）发布博文，报道称 OpenAI 的首款消费级硬件设备（ 非首款联名硬件 ）将推迟至 2027 年公布。 在围绕着新一代模型 GPT-6.3 Astra 举行的记者会上 ，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）罕见谈及这款设备。 他表示，真正意义上的全新形态产品十分罕见，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/814.htm",
+          "time": "08:55",
+          "origin": "auto"
+        },
+        {
+          "title": "盖茨锐评黄仁勋复职风波：他很出色，但没他英伟达也能蓬勃发展",
+          "summary": "IT之家 12 月 12 日消息，彭博社昨日（12 月 11 日）发布博文，报道称针对黄仁勋复职风波，微软联合创始人比尔 · 盖茨（Bill Gates）罕见就政商关系发声， 直言政府直接介入企业董事会“非常不寻常”，这不是事情应有的运作方式。 盖茨在接受采访时表示，政府不该打电话给董事会并影响企业决策。他还提到，美国政府在英伟达竞争对手英特尔持有股份，这种角色交织值得警惕。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/815.htm",
+          "time": "09:08",
+          "origin": "auto"
+        },
+        {
+          "title": "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
+          "summary": "今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责 财政部拟于12月18日续发1100亿元3年期附息国债 一年两针长效HIV预防药国内获批 TOP 3大新闻 特朗普签令：拟对严重暴力罪行未成年嫌犯按成人起诉 当地时间12月10日，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4108550207473416?f=rss",
+          "time": "09:13",
+          "origin": "auto"
+        },
+        {
+          "title": "在与医疗无关的对话中，ChatGPT 识别用户中风前兆并成功预警",
+          "summary": "IT之家 12 月 12 日消息，当地时间 11 日，据英国 BBC 报道，OpenAI 旗下聊天机器人 ChatGPT 在一次与医疗无关的技术支持对话中，察觉一名 60 岁男子出现中风征兆 ，并提醒他立即就医。 男子原本是在向 ChatGPT 咨询电脑问题，但聊天机器人从他发来的消息中 发现文字表达出现错乱 ，随即建议他拨打急救电话，提醒他可能正出现神经系统异常。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/818.htm",
+          "time": "09:16",
+          "origin": "auto"
+        },
+        {
+          "title": "价值约 24 亿美元：Anthropic 联合创始人宣布向近 2000 万美国儿童赠股",
+          "summary": "IT之家 12 月 12 日消息，Anthropic 联合创始人、首席算力官汤姆 · 布朗（Tom Brown）昨日（12 月 11 日周五）在 X 平台发布推文， 宣布与妻子米歇尔将捐出部分个人持有的 Anthropic 股票，受益美国儿童近 2,000 万名。 根据计划，2022 年至 2026 年出生的所有美国儿童，每年约 360 万人，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/040/821.htm",
+          "time": "09:30",
+          "origin": "auto"
+        },
+        {
+          "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍",
+          "summary": "马斯克周五在社交平台上转发风险投资机构Andreessen Horowitz（a16z）的数据并表示，未来两至三年内，AI智能体消耗的Token(词元)数量将达到人类用户的1000倍。今年2月，AI智能体的Token消耗量已超过人类用户，成为AI最大的用户群体，目前其Token消耗量已接近人类用户的10倍。 (第一财经)",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4108558923007491?f=rss",
+          "time": "09:40",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "highlights": [
