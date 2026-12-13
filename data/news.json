@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 21:52:33",
+  "updatedAt": "2026-12-13 10:13:23",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -928,7 +928,25 @@
     "0b4fe6a982b5cc24",
     "00c41e11f9a4220e",
     "6b8c927ea75fc465",
-    "9c1b1427c8a8a912"
+    "9c1b1427c8a8a912",
+    "e29ea78c1db87d81",
+    "e72b8457b6d38a69",
+    "e7f823e5f3887a66",
+    "3e7ae81c9448015b",
+    "699fb28ce8f551d1",
+    "db78e94e9d7d9893",
+    "833889e5f0febc48",
+    "7185ac996c9eb715",
+    "949f8d0b9160b382",
+    "57c40e4a206000cc",
+    "1c8dd579a38f7ae5",
+    "79faba72132653a5",
+    "104dbf955e2325f2",
+    "0aac98e15ad37887",
+    "9a2eaf31c6eb9ac8",
+    "b72bdf0944644fe2",
+    "c2fce59b92c9c571",
+    "b3b462abaec610c8"
   ],
   "lastRun": {
     "okSources": 14,
@@ -936,15 +954,187 @@
     "failedSources": [
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 140,
-      "dup": 24
+      "non_ai": 138,
+      "dup": 23
     },
-    "durationSec": 54.5
+    "durationSec": 6.7
   },
   "days": [
+    {
+      "date": "2026-12-13",
+      "highlights": [
+        "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护",
+        "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务"
+      ],
+      "items": [
+        {
+          "title": "德州拟建数据中心项目大部分未找到客户",
+          "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，…",
+          "category": "算力硬件",
+          "source": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86153",
+          "time": "00:55",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.…",
+          "category": "算力硬件",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "time": "01:24",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "time": "01:27",
+          "origin": "auto"
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts t…",
+          "category": "政策监管",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "time": "02:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.…",
+          "category": "研究突破",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "time": "03:13",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
+          "summary": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。 OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/063.htm",
+          "time": "07:08",
+          "origin": "auto"
+        },
+        {
+          "title": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+          "summary": "IT之家 12 月 13 日消息，美国立法者和科技巨头们正推动对人工智能（AI）实施更严格的监管，但外界对他们的真实动机并非全都买账。尽管支持者将新限制措施包装在“国家安全”和“公共安全”的名义下，但知名研究人员认为，这显然是为了将规模较小的竞争对手排挤出市场。…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/065.htm",
+          "time": "07:17",
+          "origin": "auto"
+        },
+        {
+          "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 13 日星期日，今天的重要科技资讯有： 1. 历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万 内容提到，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。2026 年昇腾发货量突破百万，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/067.htm",
+          "time": "07:24",
+          "origin": "auto"
+        },
+        {
+          "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+          "summary": "IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，占申请总数的三分之二（67%）。 负责管理该州电网的独立运营商 —— 得州电力可靠性委员会（ERCOT）刚刚完成了关于数据中心将如何影响当地社区的调查，并发布了“Batch Zero 资格验证报告”。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/068.htm",
+          "time": "07:25",
+          "origin": "auto"
+        },
+        {
+          "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+          "summary": "IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。 这项测试由网络安全威胁欺骗公司 Tracebit 设计。…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/070.htm",
+          "time": "07:37",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对",
+          "summary": "IT之家 12 月 13 日消息，一群密码学专家和学者正强烈抨击 Anthropic 限制其 AI 平台密码学研究的决定。 在一封公开信中，该团体表示，这些限制严重削弱了他们测试支撑互联网私密通信的加密系统的能力。 他们指出，如今只有 AI 实验室具备开展这类密码学工作的能力，而这些工作过去是由庞大的研究人员群体来完成的。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/077.htm",
+          "time": "08:01",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
+          "summary": "IT之家 12 月 13 日消息，据 TechCrunch 报道，上周，两名前安全员工（分别来自 Anthropic 和 OpenAI）宣布，计划将他们为人工智能安全所做的抗争带出实验室，进入立法领域。 IT之家注意到，他们是越来越多 AI 内部人士中的一员，这些人开始认为，不能指望开发世界上最强大 AI 系统的公司进行自我监管，必须通过立法来迫使他们采取行动。…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/079.htm",
+          "time": "08:10",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
+          "summary": "IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。 “持续模式”随最新的 Astra 6.3 模型一同推出，旨在让 Codex 能够长时间自主地朝着既定目标推进。如果它发现还有改进的空间，就会不断进行迭代，而不是等待进一步的输入。OpenAI 表示，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/080.htm",
+          "time": "08:22",
+          "origin": "auto"
+        },
+        {
+          "title": "极星汽车与 Meta 达成合作，用户可在部分地区利用 Muse AI 智能体安排购车试驾",
+          "summary": "IT之家 12 月 13 日消息，极星（Polestar）宣布与 Meta 合作，用户可以在 Meta Muse 通过文字聊天或语音指令了解极星旗下电动汽车、比较不同车型及配置，甚至直接预约试驾，无须再手动浏览官方网站或填写预约表格。 据极星官方消息，这项新功能目前已在瑞典、挪威、丹麦和英国上线。用户只需通过文字或语音告诉 Muse 自己的购车需求，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/082.htm",
+          "time": "08:35",
+          "origin": "auto"
+        },
+        {
+          "title": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护",
+          "summary": "IT之家 12 月 13 日消息，小米官网安全中心现更新智能硬件产品终止软件支持产品列表。IT之家注意到，物联网产品板块显示，多款智能音箱停止更新维护，具体如下： 小爱音箱 mini 小米小爱音箱 Play (LX05) Redmi 小爱音箱 Play 小米小爱音箱万能遥控版 小米小爱音箱 HD 小米 AI 音箱 小米小爱音箱 Pro（LX06） 小米 AI 音箱（第二代） 小…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/083.htm",
+          "time": "08:37",
+          "origin": "auto"
+        },
+        {
+          "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
+          "summary": "IT之家 12 月 13 日消息，据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发技术指南》，旨在为开发能力最强的 AI 系统制定更完善的安全规范。 IT之家注意到，此次公布的《技术指南》目前处于征求意见阶段，相应《指南》主要涉及“高风险 AI 内部应用监控”、“自动化 AI 研究透明度”，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/085.htm",
+          "time": "08:42",
+          "origin": "auto"
+        },
+        {
+          "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代",
+          "summary": "IT之家 12 月 13 日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战： 第一是供应资源挑战。 AI 需求大爆发，关键物料的用量倍速甚至几倍速增长，全球供应资源准备不足，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/086.htm",
+          "time": "08:44",
+          "origin": "auto"
+        },
+        {
+          "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
+          "summary": "IT之家 12 月 13 日消息，据 CNBC 报道，当地时间周四发布的一份新报告指出，由于人工智能（AI）导致应届大学毕业生的白领就业机会减少，这可能给美国经济带来数十亿美元的损失，并导致劳动力市场其他领域的萎缩。 经济分析公司 Implan 表示，刚获得学位的毕业生正面临更严峻的就业市场，这将导致他们的收入降低、消费能力减弱。Implan 估计，由于这些流失的就业岗位，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/091.htm",
+          "time": "09:15",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "highlights": [
@@ -8286,23 +8476,6 @@
           "source": "极客公园",
           "url": "http://www.geekpark.net/news/372944",
           "time": "18:16",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-14",
-      "highlights": [
-        "Gemini 4 Argon: Built to solve your hardest problems"
-      ],
-      "items": [
-        {
-          "title": "Gemini 4 Argon: Built to solve your hardest problems",
-          "summary": "TBD",
-          "category": "行业动态",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-          "time": "00:00",
           "origin": "auto"
         }
       ]
