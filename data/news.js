@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-13 10:13:23",
+  "updatedAt": "2026-12-14 11:55:42",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -948,7 +948,25 @@ window.AI_NEWS_DATA = {
     "9a2eaf31c6eb9ac8",
     "b72bdf0944644fe2",
     "c2fce59b92c9c571",
-    "b3b462abaec610c8"
+    "b3b462abaec610c8",
+    "5070f8126c8540b8",
+    "71f846ce410d932f",
+    "c7e697b6921c7534",
+    "16a9257c6c11540c",
+    "56b29b4bfc10be13",
+    "0c28aa0d5e5b6f53",
+    "634388f4e2571518",
+    "8c760e694bc212d1",
+    "1d224581fa83fc81",
+    "8eb788740cb5b931",
+    "7cac59ee933e09e3",
+    "770e02bf247ddecb",
+    "374b08a89840f66f",
+    "9f699d42fcad424a",
+    "57b92ecc4ad02e14",
+    "49713e29f2a3b480",
+    "69dc40d98f742237",
+    "9cd904eea103c9fc"
   ],
   "lastRun": {
     "okSources": 14,
@@ -959,12 +977,184 @@ window.AI_NEWS_DATA = {
     "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 138,
-      "dup": 23
+      "non_ai": 142,
+      "dup": 26
     },
-    "durationSec": 6.7
+    "durationSec": 14.2
   },
   "days": [
+    {
+      "date": "2026-12-14",
+      "highlights": [
+        "为什么这家新成立具身智能公司能连获产业方投资？",
+        "消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力",
+        "谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB"
+      ],
+      "items": [
+        {
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "time": "00:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "time": "03:33",
+          "origin": "auto"
+        },
+        {
+          "title": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
+          "summary": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/334.htm",
+          "time": "09:17",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理",
+          "summary": "IT之家 12 月 14 日消息，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）是全球最受关注的人工智能风险议题发声人之一。这家以 Claude 大模型闻名的企业，同时也在持续研发更强的 AI 系统，并在上个月跻身美国大型公开上市企业行列。 IT之家注意到，在当地时间 12 月 13 日播出的《60 分钟》节目中，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/338.htm",
+          "time": "09:23",
+          "origin": "auto"
+        },
+        {
+          "title": "雷鸟创新发布首个自研眼镜大模型RayNeo 4B",
+          "summary": "36氪获悉，近日，雷鸟创新举行“雷鸟iO系列技术发布会”，发布了自研RayNeo 4B端侧大模型。据介绍，该模型采用40亿参数，可结合语音、位置、历史记忆与实时上下文提供主动服务。此外，雷鸟还推出了第四代彩色光学系统，新一代“萤火光引擎2.0”将全彩MicroLED光机压缩至0.15cm³，配套“蓝湖光波导DUV”引入半导体级深紫外光刻工艺。",
+          "category": "模型发布",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4111402044999169?f=rss",
+          "time": "09:34",
+          "origin": "auto"
+        },
+        {
+          "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+          "summary": "近日，慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与。放在当前具身智能融资环境里，这条消息真正值得看的，不是“又一家公司拿了钱”，而是产业方为什么愿意在早期阶段连续下注。 先给结论：产业方押注的不是又一个机器人本体Demo，而是具身智能规模化应用的基础设施。慧启动元切的是一个更“脏活累活”的问题——机器人从单机能力走向真实作业的系统问题。…",
+          "category": "融资并购",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+          "time": "09:46",
+          "origin": "auto"
+        },
+        {
+          "title": "一加 Turbo7 系列手机发布会定档 12 月 17 日：第五代骁龙 8 芯片、首发搭载风神战甲散热系统",
+          "summary": "IT之家 12 月 14 日消息，一加中国区总裁“李杰 Louis”今天（12 月 14 日）在微博发文，宣布一加 Turbo7 系列手机发布会正式定档 12 月 17 日 19:00。 IT之家获悉，一加 Turbo7 Pro 拥有曜影灰、决胜紫、追光白配色，提供“防水、金属中框、超声波指纹”特性。手机正面搭载一块 185Hz 屏幕（支持全局 165Hz），…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/342.htm",
+          "time": "09:49",
+          "origin": "auto"
+        },
+        {
+          "title": "消息称苹果 2027 年升级私有云计算服务器：基于 M5 Ultra 强化云端 AI 算力",
+          "summary": "IT之家 12 月 14 日消息，近期不断有传闻表明，苹果正在推进其“私有云计算”（Private Cloud Compute）基础设施的升级计划。目前的服务器芯片基于 M2 Ultra 打造，但这一局面预计将在 2027 年发生改变。 IT之家注意到，彭博社马克 · 古尔曼（Mark Gurman）在当地时间 12 月 13 日发布《Power On》通讯中报道，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/354.htm",
+          "time": "10:20",
+          "origin": "auto"
+        },
+        {
+          "title": "贾跃亭解释为何放弃造车：AI 递归时代让传统巨头、公司失去竞争优势，未来三年 95% 车企可能都会消失",
+          "summary": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。目前已有数家公司表达兴趣。 IT之家注意到，贾跃亭今日在微博发布长文，公开解释了为何放弃造车，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/361.htm",
+          "time": "10:25",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic CEO称公司尚无危险到无法发布的AI模型",
+          "summary": "当地时间12月13日，人工智能公司Anthropic首席执行官达里奥·阿莫代伊在接受采访时表示，公司目前没有认为危险性或不可预测性高到无法发布的模型。公司会持续评估模型的能力和行为，以权衡开发更先进AI系统所带来的风险。（界面）",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4111453423355397?f=rss",
+          "time": "10:26",
+          "origin": "auto"
+        },
+        {
+          "title": "英伟达的中国生意，谁能接住？",
+          "summary": "国产AI芯片，争夺大厂订单。",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8239068.html",
+          "time": "10:32",
+          "origin": "auto"
+        },
+        {
+          "title": "快手旗下可灵AI变更为股份公司",
+          "summary": "36氪获悉，天眼查App显示，近日，可灵AI关联公司北京可灵智能科技有限公司发生工商变更，企业名称变更为北京可灵智能科技股份有限公司。北京可灵智能科技股份有限公司成立于2020年8月，法定代表人为盖坤，注册资本约8745万元人民币，经营范围包括计算机系统服务、软件开发、人工智能基础软件开发等。股东信息显示，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4111461722572550?f=rss",
+          "time": "10:35",
+          "origin": "auto"
+        },
+        {
+          "title": "豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响",
+          "summary": "IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和 努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。 据官方介绍，此次下线范围包括图形界面智能体等功能，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/389.htm",
+          "time": "10:47",
+          "origin": "auto"
+        },
+        {
+          "title": "谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB",
+          "summary": "IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其中一员。多位开发者报告称，该公司的这款智能体编程平台存在磁盘过度写入的问题。其中一位用户声称，在仅仅使用几个月后，他的固态硬盘（SSD）额定寿命就已经损耗了 20%。 谷歌 AI 开发者论坛上的一份报告指出，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/392.htm",
+          "time": "11:05",
+          "origin": "auto"
+        },
+        {
+          "title": "AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组",
+          "summary": "在\"AI模型平权、算力寡头化\"的背景下，数据是少数仍留有结构性机会的战场。国内数据要素的制度化走在前列：数据首次可以被确权、估值，并有望质押融资——对一级市场而言，这无异于多出一个新的资产类别。",
+          "category": "融资并购",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8238816.html",
+          "time": "11:13",
+          "origin": "auto"
+        },
+        {
+          "title": "杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 | 钛资本前沿科技组",
+          "summary": "在聚变从科学走向工程的转折期，能够提供\"路线地图\"的数字基础设施，其战略价值不亚于任何一家装置企业。瞬原科技的探索值得持续跟踪。钛资本期待与更多产业投资人深度交流，共同把握这一长坡厚雪的战略窗口。",
+          "category": "融资并购",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8238815.html",
+          "time": "11:15",
+          "origin": "auto"
+        },
+        {
+          "title": "AI没有围墙，巨头困于内卷",
+          "summary": "千亿算力投入却困于内卷",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8239126.html",
+          "time": "11:16",
+          "origin": "auto"
+        },
+        {
+          "title": "“AI 教父”辛顿：大型银行很有可能被 AI 攻陷",
+          "summary": "IT之家 12 月 14 日消息，诺贝尔奖得主杰弗里 · 辛顿（Geoffrey Hinton）警告称，先进的人工智能（AI）可能会策划出足以瘫痪大型银行的网络攻击。此前，外界对 AI 发现广泛使用的加密技术漏洞的能力产生担忧，导致加密货币市场震荡，同时推高了网络安全相关股票的股价。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/041/397.htm",
+          "time": "11:31",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "highlights": [
