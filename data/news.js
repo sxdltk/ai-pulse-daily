@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-15 18:14:47",
+  "updatedAt": "2026-12-16 03:42:12",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -984,7 +984,16 @@ window.AI_NEWS_DATA = {
     "1591d30ff155d27c",
     "d220b08d4a6ce580",
     "2a7857d653f34e65",
-    "d6056585c972f4fd"
+    "d6056585c972f4fd",
+    "e4ebfca3e58b5632",
+    "0b0e4dd95135d598",
+    "ae34a5b8446f5100",
+    "a13504c60c33c105",
+    "209a46765aa84591",
+    "fdefb1e9fd0b0b3a",
+    "c7bf8981718b6a54",
+    "1a51c0161799e2e6",
+    "3a50fe8ab869d8f0"
   ],
   "lastRun": {
     "okSources": 13,
@@ -993,15 +1002,106 @@ window.AI_NEWS_DATA = {
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 18,
+    "newItems": 9,
     "skipped": {
       "old": 0,
-      "non_ai": 145,
-      "dup": 11
+      "non_ai": 134,
+      "dup": 17
     },
-    "durationSec": 6.4
+    "durationSec": 5.5
   },
   "days": [
+    {
+      "date": "2026-12-16",
+      "highlights": [
+        "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+        "How Gemini 4 is helping scientists accelerate their research",
+        "韩国全民 AI 服务启用第一天故障频发"
+      ],
+      "items": [
+        {
+          "title": "Public’s new trading platform is built around AI",
+          "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant t…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "time": "00:03",
+          "origin": "auto"
+        },
+        {
+          "title": "韩国全民 AI 服务启用第一天故障频发",
+          "summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，…",
+          "category": "产品更新",
+          "source": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86175",
+          "time": "00:06",
+          "origin": "auto"
+        },
+        {
+          "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+          "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over …",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "time": "00:46",
+          "origin": "auto"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a st…",
+          "category": "研究突破",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "time": "01:30",
+          "origin": "auto"
+        },
+        {
+          "title": "A more helpful creative agent in Google Flow",
+          "summary": "a video showing the flow launch film",
+          "category": "行业动态",
+          "source": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "time": "02:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+          "category": "行业动态",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "time": "02:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Muse AI now has a Windows app",
+          "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "time": "02:46",
+          "origin": "auto"
+        },
+        {
+          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+          "category": "算力硬件",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "time": "02:49",
+          "origin": "auto"
+        },
+        {
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, whi…",
+          "category": "研究突破",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "time": "02:51",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "highlights": [
