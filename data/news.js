@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-14 22:38:29",
+  "updatedAt": "2026-12-15 18:14:47",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -966,23 +966,214 @@ window.AI_NEWS_DATA = {
     "57b92ecc4ad02e14",
     "49713e29f2a3b480",
     "69dc40d98f742237",
-    "9cd904eea103c9fc"
+    "9cd904eea103c9fc",
+    "e5402efae7bd08d6",
+    "1442d9c1d7a76d05",
+    "50be7b3936e57825",
+    "2c6ad34248361191",
+    "89b703f53f750fb1",
+    "bbb8713f4a7acc1c",
+    "c1eb9a09c957f30f",
+    "b06cd81556327644",
+    "e4b664081cdd9d4c",
+    "73eb37c05f06d226",
+    "9b4bdd4a8640cab8",
+    "4a3a316a6e6f4cc7",
+    "a42d45d2ed619655",
+    "76c51f7c81db7265",
+    "1591d30ff155d27c",
+    "d220b08d4a6ce580",
+    "2a7857d653f34e65",
+    "d6056585c972f4fd"
   ],
   "lastRun": {
-    "okSources": 14,
+    "okSources": 13,
     "totalSources": 15,
     "failedSources": [
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 149,
-      "dup": 25
+      "non_ai": 145,
+      "dup": 11
     },
-    "durationSec": 27.1
+    "durationSec": 6.4
   },
   "days": [
+    {
+      "date": "2026-12-15",
+      "highlights": [
+        "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
+        "Omdia发布词元工厂评估报告，超聚变位列第一梯队",
+        "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观"
+      ],
+      "items": [
+        {
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "time": "00:49",
+          "origin": "auto"
+        },
+        {
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+          "category": "融资并购",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "time": "01:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Google Takes on Meta’s Muse With Gemini Agent",
+          "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+          "category": "行业动态",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+          "time": "01:01",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.…",
+          "category": "算力硬件",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "time": "03:34",
+          "origin": "auto"
+        },
+        {
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "summary": "Perplexity's pivot to enterprise AI is working.",
+          "category": "融资并购",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "time": "04:41",
+          "origin": "auto"
+        },
+        {
+          "title": "贾跃亭放弃造车！12年烧掉近40亿美元：交付不足20辆；豆包手机官宣下线智能体服务，官方回应补偿方案；大众汽车在印度败诉面临80亿追税",
+          "summary": "要闻提示 1.一年才赚1个亿，印度却要追税80亿！大众申诉被印度法院驳回 2.贾跃亭不造车了！12年烧掉近40亿美元：交付不足20辆 3.豆包手机官宣下线智能体服务，官方回应补偿方案 4.特斯拉官网FSD订阅名单现“中国”？销售：订阅尚未开启，但可买断使用 5.DeepSeek更新V4.1 Flash 模型，通过英伟达和昇腾950DT联合训练 6.…",
+          "category": "算力硬件",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/zaobao/y9P66D54YDPdvSsO.html",
+          "time": "14:07",
+          "origin": "auto"
+        },
+        {
+          "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
+          "summary": "AI理解物理世界，摸到是第一步。 作者丨 齐铖湧 编辑丨岑 峰 2026 年末，随着通用大模型在理解、推理和任务规划上的能力不断提升，把数字世界的智能延伸到真实物理世界，正在成为 AI 行业关注的新命题。 有具身团队放弃具身基模，转头做场景和交付；也有不少研究者转向 RUA（Robot-Use Agents）。 但行业里，依旧有坚定的学者和公司在持续投入基模训练。…",
+          "category": "研究突破",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html",
+          "time": "14:56",
+          "origin": "auto"
+        },
+        {
+          "title": "Unsloth 成功量化 DeepSeek V4.1-Flash-1214 模型：64GB 内存以上配置可部署",
+          "summary": "IT之家 12 月 15 日消息，@UnslothAI 今天（12 月 15 日）在 X 平台发布推文，宣布成功量化 DeepSeek V4.1-Flash-1214 模型， 推出动态量化 GGUF 版本，可在 64GB 内存配置上运行。 内存要求方面， 官方文档表述为“64GB 的 RAM + VRAM（或统一内存）” ，理论上纯 64 GB 内存、没有独显也满足，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/195.htm",
+          "time": "16:10",
+          "origin": "auto"
+        },
+        {
+          "title": "海光信息与松应科技合作，推动基于国产算力的具身智能训练平台",
+          "summary": "IT之家 12 月 15 日消息，上海松应科技有限公司昨日与海光信息技术股份有限公司签署战略合作协议，双方将围绕具身智能仿真训练场景，在软硬件深度适配、一体化解决方案开发、行业场景推广等方面深化合作，推动具身智能训练平台构建于国产算力底座之上。 IT之家从“松应科技”公众号获悉，物理 AI 仿真平台过去大多依赖国外软硬件，松应科技此次将与海光信息合作，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/201.htm",
+          "time": "16:20",
+          "origin": "auto"
+        },
+        {
+          "title": "新一代全国产超节点发布，提升我国算力供给能力",
+          "summary": "记者从国家先进计算产业创新中心了解到，新一代全国产超节点今天发布，将促进我国高端算力供给能力进一步提升，为算力网建设提供技术支撑。超节点是一种新型算力系统，将众多算力卡连接成一个高效协同的计算整体。新一代全国产超节点，单个机柜可集成192张算力卡，相关性能刷新纪录，直接瞄准人工智能产业发展需要。国家先进计算产业创新中心主任历军表示，新的超节点，…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4113226352461312?f=rss",
+          "time": "16:30",
+          "origin": "auto"
+        },
+        {
+          "title": "SK 海力士提出 STCO 框架：DTCO 带来最高 15% 存储 I/O 速度提升，AI 辅助设计可缩短 35% 流程时间",
+          "summary": "IT之家 12 月 15 日消息，SK 海力士副总裁孙允益（Yunik Son）于当地时间 12 月 14 日在旧金山举行的 2026 年国际电子器件会议（IEDM 2026）上发表主题演讲，介绍了面向 AI 的一体化存储平台技术路线及中长期发展方向。 她表示，AI 系统性能不仅取决于计算能力，随着 AI 模型处理的数据量不断增长，存储器能否快速、高效地提供数据，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/205.htm",
+          "time": "16:33",
+          "origin": "auto"
+        },
+        {
+          "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观",
+          "summary": "IT之家 12 月 15 日消息，浙江大学计算机科学与技术学院一年级博士生孙俊涵于 12 月 13 日晚在 X 平台发帖， 宣称他已经彻底解决了 JEPA （IT之家注：联合嵌入预测架构），并表示“一个新的时代 —— 多模态时代 —— 正在到来”。 消息发布后迅速引发了行业热议， 孙俊涵表示会将相关研究成果开源 ，但截至IT之家发文，孙俊涵还没有公布后续消息。 消息公布后，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/206.htm",
+          "time": "16:34",
+          "origin": "auto"
+        },
+        {
+          "title": "Omdia发布词元工厂评估报告，超聚变位列第一梯队",
+          "summary": "Omdia发布《2026年中国私有化Token工厂解决方案市场》报告，提出评估词元工厂的五大维度：Token生产效率、资源优化、企业级产品化及服务能力、开放兼容与迁移、Token运营管理，并划分两个梯队（梯队内不作排名），超聚变位列第一梯队。超聚变FusionOneAI企业级Token Factory解决方案打通算力、模型服务与运营三层。其以自身为零号客户，建成内部零号工厂，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4113274140722697?f=rss",
+          "time": "17:18",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
+          "summary": "IT之家 12 月 15 日消息，OpenAI 和 DeepSeek 两大 AI 公司均在 12 月 14 日发文，对 AI 模型的 RSI（Recursive Self-Improvement，递归式自我改进）进行了表态。 OpenAI 于 12 月 14 日发文《Preserving human understanding in the age of superintell…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/286.htm",
+          "time": "17:33",
+          "origin": "auto"
+        },
+        {
+          "title": "程序员交出C位，文科生正在「接管」AI黑客松",
+          "summary": "现在一个月的黑客松数量，抵得上过去一年。 撰文 | 刘思洁 编辑 | 巴芮 封面图源 | AI生成 “现在一个月去当评委的黑客松数量，抵得上此前一年。” 博主“AI异类弗兰克”（下文称Frank）是一家AI出海加速器公司的创始人，从2023年开始频繁担任各类AI黑客松赛事的评委。最近两个月，他赶场的频率明显增加。 “过去一年大概参加10场，现在一个月就能参加8场。…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4113216420267528?f=rss",
+          "time": "17:55",
+          "origin": "auto"
+        },
+        {
+          "title": "人形机器人的商业死穴：做得越像人，用户越不敢买",
+          "summary": "智人对他者的排斥是刻骨铭心的。 撰文 | 谭寅亮 中欧国际工商学院决策科学与管理信息系统教授 2026年2月2日，特斯拉宣布第三代Optimus即将亮相，并抛出“年产百万台”的量产目标；马斯克进一步确认将以德克萨斯州为核心推进规模化制造，同时直言中国已成为最主要的竞争对手。 这类表态很容易点燃市场想象： 继智能手机、新能源汽车之后，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4113227299129093?f=rss",
+          "time": "18:08",
+          "origin": "auto"
+        },
+        {
+          "title": "当「老二次元」下场AI创业：我要做个会说话的智能「痛包」",
+          "summary": "不做娃，就做娃包。 撰文 | 许嘉婧、蒋天健 编辑 | 巴芮 封面图源 | AI生成 创业者 郭轶捷做了个 “智能娃包”。 这是一款高度垂直于二次元人群的产品，在二次元语境里，“娃”不仅是毛绒玩具，更是他们喜爱的虚拟角色在现实世界的化身。二次元用户有着迫切的、让纸片人能打破次元壁出现在现实中陪伴自己的渴望。 传统娃包其实就是一个装娃的背���，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4113230711178758?f=rss",
+          "time": "18:11",
+          "origin": "auto"
+        },
+        {
+          "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」",
+          "summary": "“科技春节”的新打开姿势。 撰文 | 许嘉婧 编辑 | 巴芮 封面图源 | AI生成 集五福，就像过年必备的节目。不知从哪一年起，这项“祝福仪式”逐渐变成了一项标准化流程——除夕前，举着手机或是对着家里的“福”字或是对着网上搜罗来的不同形态的“福”字，反复对焦、扫描、挨个识别……但对曾经”一福难求“的敬业福的期待似乎在这一年又一年的重复操作中，悄悄降低了一些。…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4113239216129792?f=rss",
+          "time": "18:13",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "highlights": [
