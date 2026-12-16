@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 03:42:12",
+  "updatedAt": "2026-12-16 14:03:23",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -991,7 +991,16 @@
     "fdefb1e9fd0b0b3a",
     "c7bf8981718b6a54",
     "1a51c0161799e2e6",
-    "3a50fe8ab869d8f0"
+    "3a50fe8ab869d8f0",
+    "d24ec0f99ab599ec",
+    "3abe2374a2f48b6a",
+    "cee71ea16fae3a7d",
+    "c6c2e82142642782",
+    "34b1a036fda40f70",
+    "1b3b8d0a0872ffd4",
+    "48f9200db7367102",
+    "46b0abccd3a5567f",
+    "e988b97e24fcf026"
   ],
   "lastRun": {
     "okSources": 13,
@@ -1003,10 +1012,10 @@
     "newItems": 9,
     "skipped": {
       "old": 0,
-      "non_ai": 134,
-      "dup": 17
+      "non_ai": 129,
+      "dup": 19
     },
-    "durationSec": 5.5
+    "durationSec": 8.3
   },
   "days": [
     {
@@ -1096,6 +1105,87 @@
           "source": "The Verge AI",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
           "time": "02:51",
+          "origin": "auto"
+        },
+        {
+          "title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投",
+          "summary": "硬氪获悉，通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。本轮融资将主要用于技术迭代、团队建设与商业化落地。 与融资同步亮相的，是一支从智源研究院走出的成建制创业团队。子午线创始团队曾主导多项具有国际影响力的具身智能及世界模型研究，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4113246622615299?f=rss",
+          "time": "09:30",
+          "origin": "auto"
+        },
+        {
+          "title": "改名避嫌？OpenAI 悄悄把 RSI 团队更名为研究智能团队",
+          "summary": "IT之家 12 月 16 日消息，在 OpenAI 于当地时间周一晚间发布的长文中，隐藏着一则关于组织架构调整的重要消息。 在这篇文章底部的脚注中，OpenAI 及其“对齐”（alignment）负责人 Kai Chen 宣布，该人工智能实验室将旗下的“RSI”团队（即“递归自我改进”——Recursive Self-Improvement 的缩写）更名为了“研究智能”（Res…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/574.htm",
+          "time": "10:11",
+          "origin": "auto"
+        },
+        {
+          "title": "17 倍能效：OpenAI 首款自研芯片 Jalapeño 交出 AI 推理答卷，硬刚英伟达 Vera Rubin NVL72",
+          "summary": "IT之家 12 月 16 日消息，半导体研究机构 @SemiAnalysis_ 今天（12 月 16 日）在 X 平台发布推文，称 OpenAI 已提交其首款自研 AI 推理芯片 Jalapeño 的 AgentX 基准测试成绩，每瓦性能是英伟达 Vera Rubin NVL72 的 17 倍。 IT之家查询公开资料，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/607.htm",
+          "time": "10:31",
+          "origin": "auto"
+        },
+        {
+          "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+          "summary": "作者 | 邱晓芬、邓咏仪 编辑 | 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。 多位知情人士告诉硬氪，施云峰正在筹备创业， 方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施云峰正在与投资人接洽。 施云峰是字节自研芯片业务的核心参与者之一。据知情人士透露，…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4114288714925576?f=rss",
+          "time": "10:31",
+          "origin": "auto"
+        },
+        {
+          "title": "百度文心智能体平台宣布 12 月 31 日停运，插件、工作流等将无法使用",
+          "summary": "IT之家 12 月 16 日消息，百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能 将无法使用 ，用户如有需要请提前做好备份及迁移。 百度方面提醒，如用户在平台上有相关收益，请尽快进行提现，收益提现可直接前往百度交易平台进行操作。 早在今年 8 月 31 日，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/616.htm",
+          "time": "10:54",
+          "origin": "auto"
+        },
+        {
+          "title": "字节跳动 CEO 梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%",
+          "summary": "IT之家 12 月 16 日消息，在 2026 火山引擎 FORCE 原动力大会上，字节跳动 CEO 梁汝波谈及视频生成模型占用算力的规模。 梁汝波表示，视频生成模型与语言模型的架构不同，Seedance 生成视频 不需要高带宽内存（HBM） ，字节跳动把 五年前为搜索、推荐业务设计的芯片淘汰下来 ，集成互联后用于视频生成，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/620.htm",
+          "time": "11:09",
+          "origin": "auto"
+        },
+        {
+          "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+          "summary": "大厂抢订的数百万张合规卡，暂停出货 据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。 另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购。 不过，业内人士了解到，早在一个月前，…",
+          "category": "算力硬件",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+          "time": "11:58",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Astra 实测 20 分钟还原碎纸文件",
+          "summary": "IT之家 12 月 16 日消息，OpenAI 最强 AI 模型 GPT-6.3 Astra 一经问世，就展现了超乎想象的能力，比如快速搭建 3D 游戏、建模， 甚至可通过分析声音或动作轨迹判断用户写的字 。 根据 OpenAI 前员工、海外博主 thijs 今日发布的最新测试，GPT-6.3 Astra 能够在仅对粉碎文件进行粗略扫描的情况下，重建整个文件。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/665.htm",
+          "time": "12:01",
+          "origin": "auto"
+        },
+        {
+          "title": "特朗普力挺黄仁勋：其芯片研发领先对手 10 年，让他带领英伟达再造 5 万亿美元",
+          "summary": "IT之家 12 月 16 日消息，彭博社今天（12 月 16 日）发布博文，报道称在美国佛罗里达州二十国集团峰会闭幕新闻发布会上，美国总统特朗普谈及英伟达首席执行官黄仁勋， 称其在芯片研发方面比任何竞争对手“领先 10 年”。 特朗普称黄仁勋是芯片领域的天才，其脑中的知识比“任何其他人的大脑”都更有价值 ，但在其他方面或许没那么出色，并表示：“让他回去继续做他的芯片，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/042/675.htm",
+          "time": "13:12",
           "origin": "auto"
         }
       ]
