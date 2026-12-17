@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 05:19:13",
+  "updatedAt": "2026-12-17 14:20:06",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1012,22 +1012,29 @@
     "391c502b53518d5f",
     "55387cc6bce16164",
     "eb3f99b474ecc47a",
-    "a54cdd2bbb29a256"
+    "a54cdd2bbb29a256",
+    "150c10f30fca3e7c",
+    "170d3937e9d475c1",
+    "e2ddc0dbcbde2a5c",
+    "a8d91ec40a4b8f9c",
+    "c78333236cfecc26",
+    "a9f70c01a705e6c8"
   ],
   "lastRun": {
-    "okSources": 13,
+    "okSources": 12,
     "totalSources": 15,
     "failedSources": [
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "极客公园 -> URLError: <urlopen error timed out>",
+      "量子位 -> URLError: <urlopen error timed out>"
     ],
-    "newItems": 12,
+    "newItems": 6,
     "skipped": {
       "old": 0,
-      "non_ai": 132,
-      "dup": 13
+      "non_ai": 125,
+      "dup": 23
     },
-    "durationSec": 39.6
+    "durationSec": 220.4
   },
   "days": [
     {
@@ -1144,6 +1151,60 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
           "time": "04:48",
+          "origin": "auto"
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companie…",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "time": "08:21",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+          "summary": "IT之家 12 月 17 日消息，根据 Awesome Skydive Robotics 开源项目收录信息，在 OpenAI 于 12 月 14 日推出全新电脑交互功能 Skydive 之后， 将其用于机器人领域的项目涌现，目前已收录了 174 个项目。 IT之家发稿前，该项目已经收录 174 个项目，涵盖机械臂、人形机器人、灵巧手等多种形态，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/240.htm",
+          "time": "10:22",
+          "origin": "auto"
+        },
+        {
+          "title": "消息称 SpaceX 正与博通合作开发自研 AI 芯片，马斯克否认",
+          "summary": "IT之家 12 月 17 日消息，据路透社当地时间 12 月 16 日报道，两名知情人士透露，埃隆 · 马斯克旗下的 SpaceX 正在与博通（Broadcom）合作开发一款 AI 芯片 ，此举有望降低 SpaceX 对英伟达（Nvidia）的依赖。 对此，马斯克在 X 平台回应称“不属实”。 随着博通与 Alphabet 旗下的谷歌等大型云计算公司合作设计 AI 处理器，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/290.htm",
+          "time": "10:48",
+          "origin": "auto"
+        },
+        {
+          "title": "圣诞节赶紧补觉吧！Anthropic 联合创始人预警：明年 AI 进化速度将暴涨 10 倍，马斯克点赞认同",
+          "summary": "IT之家 12 月 17 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 16 日）在 X 平台转发推文，赞同 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）观点， 认为 2027 年的 AI 发展速度将大幅加快。 12 月 15 日接受 Sky News 采访时，克拉克表示 2027 年 AI 发展将会迈入高速路，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/294.htm",
+          "time": "10:58",
+          "origin": "auto"
+        },
+        {
+          "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+          "summary": "IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更， 新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力 。 同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约 109 万人民币。 理格万物（北京）科技有限公司成立于 2026 年 9 月，法定代表人为俞涛，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/295.htm",
+          "time": "11:02",
+          "origin": "auto"
+        },
+        {
+          "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+          "summary": "IT之家 12 月 17 日消息，腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像 3.5），这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5 较上一代 Hy Image3.5 preview 综合能力提升超过 30%。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/043/296.htm",
+          "time": "11:06",
           "origin": "auto"
         }
       ]
