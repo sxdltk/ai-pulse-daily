@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-18 13:41:15",
+  "updatedAt": "2026-12-19 01:47:41",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1038,24 +1038,74 @@ window.AI_NEWS_DATA = {
     "9f37b57654b9addf",
     "7828f46f2653e577",
     "4907276e39824b7b",
-    "8c95ec4e18fd898a"
+    "8c95ec4e18fd898a",
+    "51d5556dda4167d4",
+    "061ce3ac18977528",
+    "a39db41b149465ac",
+    "19b2e13a0eb98a6a"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 15,
+    "newItems": 4,
     "skipped": {
       "old": 0,
-      "non_ai": 137,
-      "dup": 19
+      "non_ai": 143,
+      "dup": 22
     },
-    "durationSec": 5.4
+    "durationSec": 6.9
   },
   "days": [
+    {
+      "date": "2026-12-19",
+      "highlights": [
+        "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+        "A Kill Switch for AI Chips Is a Security Nightmare",
+        "OpenAI adds live video chat to ChatGPT"
+      ],
+      "items": [
+        {
+          "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+          "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+          "category": "算力硬件",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+          "time": "00:00",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "time": "00:00",
+          "origin": "auto"
+        },
+        {
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+          "category": "行业动态",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "time": "00:33",
+          "origin": "auto"
+        },
+        {
+          "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+          "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/345.htm",
+          "time": "00:46",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "highlights": [
