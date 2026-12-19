@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-19 01:47:41",
+  "updatedAt": "2026-12-19 13:31:45",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1042,7 +1042,21 @@ window.AI_NEWS_DATA = {
     "51d5556dda4167d4",
     "061ce3ac18977528",
     "a39db41b149465ac",
-    "19b2e13a0eb98a6a"
+    "19b2e13a0eb98a6a",
+    "e408e7d9c809cb35",
+    "b1b7558a09f93b1e",
+    "4b53c5702f8a685c",
+    "bb031c501756377b",
+    "821bd3bb5ffcb454",
+    "584c2b38ce598adc",
+    "bc33472c42990ccc",
+    "79b131090e0d9e8b",
+    "d44a499fbc6502f6",
+    "b03a97942bbd4f69",
+    "564b3337d10db86b",
+    "d5cd40a46671cf1f",
+    "3c4e898119275a4e",
+    "b1e9d9a7cc9e1dc9"
   ],
   "lastRun": {
     "okSources": 13,
@@ -1051,13 +1065,13 @@ window.AI_NEWS_DATA = {
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 4,
+    "newItems": 14,
     "skipped": {
       "old": 0,
-      "non_ai": 143,
-      "dup": 22
+      "non_ai": 129,
+      "dup": 20
     },
-    "durationSec": 6.9
+    "durationSec": 7.1
   },
   "days": [
     {
@@ -1102,6 +1116,132 @@ window.AI_NEWS_DATA = {
           "source": "IT之家",
           "url": "https://www.ithome.com/1/044/345.htm",
           "time": "00:46",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerf…",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "time": "04:48",
+          "origin": "auto"
+        },
+        {
+          "title": "假如给AI喂上1亿小时的脑电波......",
+          "summary": "文 | 刘凌果 编辑 | 海若镜 “2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。” 11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、低成本，让非侵入式脑机接口有可能成为普通人的“第一款脑机接口”产品。 理想中，它有望带来一种近乎无感、又极高效的人机交互新模态。例如，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4117288954155008?f=rss",
+          "time": "09:00",
+          "origin": "auto"
+        },
+        {
+          "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
+          "summary": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。 IT之家附上本次问题事件时间情况如下： 事件 协调世界时 (12 月 18 日) 北京时间 影响开始 15:08 12 月 18 日 23:08 已确认（Iden…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/394.htm",
+          "time": "10:01",
+          "origin": "auto"
+        },
+        {
+          "title": "TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿",
+          "summary": "36氪获悉，12月18日，2026TCL全球技术创新大会（TIC2026）在广州举办，TCL华星星智X-Intelligence大模型4.0、格创东智“章鱼智脑”工业智能决���中枢、TCL Solar C3 BC光伏组件等创新成果集中亮相。目前，TCL已上线超1万个AI Agent，实现全流程AI渗透率超30%，培养约2000名AI人才，…",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
+          "time": "10:07",
+          "origin": "auto"
+        },
+        {
+          "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
+          "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。…",
+          "category": "行业动态",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+          "time": "10:09",
+          "origin": "auto"
+        },
+        {
+          "title": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
+          "summary": "IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文， 称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5.5，而单项任务成本只有后者的三分之一左右。 IT之家附上相关截图如下： 作为 Gemini 4 Hydrogen 的继任者，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/395.htm",
+          "time": "10:15",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究",
+          "summary": "当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针对公开模型的训练方式进行了专项调整，旨在放缓新模型在大型语言模型研发方面的能力提升速度。该公司表示，…",
+          "category": "模型发布",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4118531321155588?f=rss",
+          "time": "10:26",
+          "origin": "auto"
+        },
+        {
+          "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+          "summary": "IT之家 12 月 19 日消息，科技媒体 Windows Latest 今天（12 月 19 日）发布博文， 报道称针对微软 CEO 萨蒂亚 · 纳德拉（Satya Nadella）所宣传的“11 人团队打造热门 Copilot Cowork”，遭到多名前微软员工反驳和吐槽。 在 12 月 8 日召开的股东大会上，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/400.htm",
+          "time": "10:35",
+          "origin": "auto"
+        },
+        {
+          "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+          "summary": "IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。 IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/403.htm",
+          "time": "10:51",
+          "origin": "auto"
+        },
+        {
+          "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+          "summary": "IT之家 12 月 19 日消息，Notebookcheck 昨日（12 月 18 日）发布博文，介绍了名为 Dive Makeup 的开源项目，成为 OpenAI 全新电脑交互功能 Skydive 的开源平替。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/405.htm",
+          "time": "11:07",
+          "origin": "auto"
+        },
+        {
+          "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+          "summary": "何谓AI汽车，有了新的答案",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8246158.html",
+          "time": "11:18",
+          "origin": "auto"
+        },
+        {
+          "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+          "summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。 Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/408.htm",
+          "time": "11:20",
+          "origin": "auto"
+        },
+        {
+          "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+          "summary": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因资源紧张，当前订阅用户优先调用， 未来有资源会逐步面向所有用户开放 。 IT之家获悉，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/423.htm",
+          "time": "12:06",
+          "origin": "auto"
+        },
+        {
+          "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
+          "summary": "IT之家 12 月 19 日消息，在接受 The HUGE* Conversation 采访时，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）表示， 在他潜意识里，把 Claude 想象成一只金毛寻回犬（Golden Retriever）。 IT之家注：金毛寻回犬常简称“金毛”，是一种体型中大型的犬种。它原本是猎犬，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/437.htm",
+          "time": "12:24",
           "origin": "auto"
         }
       ]
