@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 01:14:29",
+  "updatedAt": "2026-12-20 13:26:07",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1054,7 +1054,25 @@
     "564b3337d10db86b",
     "d5cd40a46671cf1f",
     "3c4e898119275a4e",
-    "b1e9d9a7cc9e1dc9"
+    "b1e9d9a7cc9e1dc9",
+    "8cdea8a4bd506abc",
+    "31cfe12fc00d8204",
+    "731754f9134b5043",
+    "4658a7ce2294bb60",
+    "0ecbe9890d0ec35b",
+    "b4863350c401aec0",
+    "a1d0e14f10caa98d",
+    "87265ed5f95dfdd3",
+    "f7b3055f83aafdc5",
+    "b07ba6c9c1ce17a4",
+    "70dbdc64043c8ee6",
+    "4968daf62a94ea6c",
+    "e0afa4380bf1738b",
+    "1b2ae5a0dc08a8ac",
+    "d1874e4c94659487",
+    "de40cc40b2602a7e",
+    "7cae3da361ffff59",
+    "71fb5adedf845850"
   ],
   "lastRun": {
     "okSources": 13,
@@ -1063,15 +1081,187 @@
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 0,
+    "newItems": 18,
     "skipped": {
       "old": 0,
-      "non_ai": 140,
+      "non_ai": 133,
       "dup": 23
     },
-    "durationSec": 16.4
+    "durationSec": 8.6
   },
   "days": [
+    {
+      "date": "2026-12-20",
+      "highlights": [
+        "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+        "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+        "苹果招聘Siri智能体建模工程师"
+      ],
+      "items": [
+        {
+          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+          "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。…",
+          "category": "行业动态",
+          "source": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86212",
+          "time": "01:02",
+          "origin": "auto"
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "time": "04:05",
+          "origin": "auto"
+        },
+        {
+          "title": "The year AI got better, and the backlash got worse",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "time": "08:06",
+          "origin": "auto"
+        },
+        {
+          "title": "Claude iOS应用部分用户无法通过苹果账号登录",
+          "summary": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前Anthropic仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。（财联社）",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4119827992924161?f=rss",
+          "time": "08:25",
+          "origin": "auto"
+        },
+        {
+          "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+          "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，…",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
+          "time": "08:28",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果招聘Siri智能体建模工程师",
+          "summary": "苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示，入职人员将参与定义 AI 模型如何理解用户请求、进行推理并完成任务，为全球数十亿用户提供服务。…",
+          "category": "研究突破",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4119832786571526?f=rss",
+          "time": "08:30",
+          "origin": "auto"
+        },
+        {
+          "title": "机构：中国AI核心产业规模将达2.1万亿元",
+          "summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务，三者在核心产业结构中的占比合计接近一半，具身智能整机及服务从样机进入批量出货。其中大模型服务占24%、行业软件与解决方案占20%、智能体应用占12%、具身智能整机及服务占10%。产业向头部集中也在加快。…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
+          "time": "09:11",
+          "origin": "auto"
+        },
+        {
+          "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
+          "summary": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。 马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据进行训练。” “既要亏钱，…",
+          "category": "优惠福利",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/671.htm",
+          "time": "09:35",
+          "origin": "auto"
+        },
+        {
+          "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+          "summary": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。 具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/673.htm",
+          "time": "09:49",
+          "origin": "auto"
+        },
+        {
+          "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+          "summary": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。 据招聘人员和求职者透露，在各行各业，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/675.htm",
+          "time": "10:03",
+          "origin": "auto"
+        },
+        {
+          "title": "继黎曼猜想之后，OpenAI 称又攻克一道“千禧年大奖难题”",
+          "summary": "IT之家 12 月 20 日消息，OpenAI 于当地时间 12 月 19 日发布了一篇 预印本论文 ，声称证明了伯奇和斯温纳顿-戴尔猜想（Birch and Swinnerton-Dyer Conjecture，简称 BSD 猜想）中关于秩的猜想，且该证明适用于有理数域上的所有椭圆曲线。 该猜想是克雷数学研究所设立的七大“千禧年大奖难题”之一，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/681.htm",
+          "time": "10:25",
+          "origin": "auto"
+        },
+        {
+          "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+          "summary": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。 在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/686.htm",
+          "time": "11:04",
+          "origin": "auto"
+        },
+        {
+          "title": "卖算力的地平线，开始反思算力崇拜了",
+          "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
+          "category": "算力硬件",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8246814.html",
+          "time": "11:15",
+          "origin": "auto"
+        },
+        {
+          "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
+          "summary": "余凯： 今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并肩作战。 最近比亚迪的智驾保有量突破了441万辆，是名副其实的全民智驾践行者、推动者和普及者，地平线也非常荣幸能参与其中。回看这些年并肩同行，想问问冬生：你印象最深的是什么？比亚迪推动全民智驾，最核心的坚持又是什么？ 杨冬生： 我印象最深的，…",
+          "category": "行业动态",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
+          "time": "11:18",
+          "origin": "auto"
+        },
+        {
+          "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+          "summary": "IT之家 12 月 20 日消息，今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。 知名风险投资机构安德森 · 霍洛维茨（Andreessen Horowitz，简称 a16z）于当地时间 12 月 18 日发布了一份题为《图解消费级 AI 付费市场最新数据》（Charts of the Break: Fresh Dat…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/691.htm",
+          "time": "11:39",
+          "origin": "auto"
+        },
+        {
+          "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+          "summary": "IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元 。 赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027 年人工智能核心产业规模高速扩张，增长动力转向价值兑现，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/694.htm",
+          "time": "11:59",
+          "origin": "auto"
+        },
+        {
+          "title": "苹果CEO称AI应以人为中心，帮助用户拓展创造力",
+          "summary": "当地时间12月15日，苹果CEO约翰·特努斯（John Ternus）在接受采访时表示，苹果将坚持以人为中心的AI发展理念，将人工智能视为能够持续扩展的技术和能力，帮助人们开展创作，而非取代人的创造力。他举例称，在德国访问期间，苹果团队走访了一家建筑事务所，一名员工利用编程开发了多款应用，以改善工作流程。此外，摄影师、设计师等创意工作者也开始借助AI掌握新的技能，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4120095452680448?f=rss",
+          "time": "12:57",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+          "summary": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元 （IT之家注：现汇率约合 1,041 元人民币） ，推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元 （现汇率约合 13.43 万亿元人民币） 。然而，仅仅几个小时后，该公司便引发了迄今为止规模最大的一场开发者抗议风波。…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/044/706.htm",
+          "time": "13:10",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "highlights": [
