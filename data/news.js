@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-20 13:26:07",
+  "updatedAt": "2026-12-21 01:27:38",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1074,24 +1074,53 @@ window.AI_NEWS_DATA = {
     "d1874e4c94659487",
     "de40cc40b2602a7e",
     "7cae3da361ffff59",
-    "71fb5adedf845850"
+    "71fb5adedf845850",
+    "1ef9c4cbca0e1b46",
+    "308666396842146e"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 18,
+    "newItems": 2,
     "skipped": {
       "old": 0,
-      "non_ai": 133,
-      "dup": 23
+      "non_ai": 139,
+      "dup": 27
     },
-    "durationSec": 8.6
+    "durationSec": 4.5
   },
   "days": [
+    {
+      "date": "2026-12-21",
+      "highlights": [
+        "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "Timothée Chalamet closes SNL with a plea for AI guardrails"
+      ],
+      "items": [
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "time": "00:10",
+          "origin": "auto"
+        },
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "time": "01:26",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "highlights": [
