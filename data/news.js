@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-21 13:58:13",
+  "updatedAt": "2026-12-22 05:13:42",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1092,24 +1092,134 @@ window.AI_NEWS_DATA = {
     "0697e25bf4ba17b4",
     "53629f179093a4ff",
     "078b7eb1eb83beaf",
-    "fdfa6a21cead5bcf"
+    "fdfa6a21cead5bcf",
+    "b0d098f2dec103d8",
+    "1054164a5d757781",
+    "e32194d804a65b74",
+    "b2147afd5a5c9e95",
+    "d7b3f3786a51515a",
+    "d8494ad848b6d395",
+    "5fae004fa72b6b62",
+    "6539349b301789f3",
+    "9ff8b1f0d0b74a79",
+    "ede35bc40f0ab4c6"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 16,
+    "newItems": 10,
     "skipped": {
       "old": 0,
-      "non_ai": 141,
-      "dup": 23
+      "non_ai": 132,
+      "dup": 26
     },
-    "durationSec": 4.7
+    "durationSec": 14.9
   },
   "days": [
+    {
+      "date": "2026-12-22",
+      "highlights": [
+        "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Another AI employee leaves Google over frontier pacing concerns",
+        "Anthropic debuts new models with controversial restrictions on AI research"
+      ],
+      "items": [
+        {
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI syste…",
+          "category": "算力硬件",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "time": "00:42",
+          "origin": "auto"
+        },
+        {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "category": "模型发布",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "time": "01:00",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "time": "02:05",
+          "origin": "auto"
+        },
+        {
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing sa…",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "time": "02:13",
+          "origin": "auto"
+        },
+        {
+          "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+          "summary": "“把AI当外挂换不来生产力”",
+          "category": "算力硬件",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518444.html",
+          "time": "02:42",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "summary": "Pricing will remain the same for both models.",
+          "category": "模型发布",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "time": "03:30",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "time": "03:51",
+          "origin": "auto"
+        },
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "time": "04:14",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.…",
+          "category": "模型发布",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "time": "04:35",
+          "origin": "auto"
+        },
+        {
+          "title": "When AI can outthink us, what still makes humans special?",
+          "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+          "category": "行业动态",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+          "time": "05:08",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "highlights": [
