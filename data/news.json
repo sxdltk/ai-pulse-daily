@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 05:13:42",
+  "updatedAt": "2026-12-22 14:54:16",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1100,7 +1100,15 @@
     "5fae004fa72b6b62",
     "6539349b301789f3",
     "9ff8b1f0d0b74a79",
-    "ede35bc40f0ab4c6"
+    "ede35bc40f0ab4c6",
+    "e32ff7158a452c73",
+    "745314a1887139c8",
+    "133ff6de7f353bbe",
+    "4b0c328262789585",
+    "e8325c8987e429bd",
+    "b7f6a5cba3e059eb",
+    "f91265aaefe6e6ff",
+    "aee11447ef4ebca6"
   ],
   "lastRun": {
     "okSources": 13,
@@ -1109,13 +1117,13 @@
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 10,
+    "newItems": 8,
     "skipped": {
       "old": 0,
-      "non_ai": 132,
-      "dup": 26
+      "non_ai": 130,
+      "dup": 33
     },
-    "durationSec": 14.9
+    "durationSec": 27.0
   },
   "days": [
     {
@@ -1214,6 +1222,78 @@
           "source": "Ars Technica AI",
           "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
           "time": "05:08",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+          "summary": "今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出炉：5年期和1年期利率均维持不变 TOP 3大新闻 屈臣氏被指让员工自掏腰包救业绩 近期，多位自称屈臣氏员工的网友爆料，为完成公司考核指标，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4122647347581192?f=rss",
+          "time": "08:14",
+          "origin": "auto"
+        },
+        {
+          "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+          "summary": "用代码搭骨架，用生成填血肉。 作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？12月19日，在雷峰网 GAIR 2026 的世界模型分论坛上，香港科技大学助理教授刘缘给出了他的答案。 刘缘博士毕业于香港大学，师从王文平、Taku Komura，后在南洋理工大学刘子纬课题组做博士后，…",
+          "category": "产品更新",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
+          "time": "11:13",
+          "origin": "auto"
+        },
+        {
+          "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+          "summary": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘， 在本地运行了拥有 5520 亿参数的 DeepSeek V4.1 Flash 1017 模型 ，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/534.htm",
+          "time": "11:15",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
+          "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。 在最新研究报告中，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/544.htm",
+          "time": "11:50",
+          "origin": "auto"
+        },
+        {
+          "title": "阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛住宿免费申领一年 AI 会员",
+          "summary": "IT之家 12 月 22 日消息，浙江嵊泗县（shèng sì xiàn）和阿里公益、千问办公今日联合宣布， 将在黄龙岛打造“Token 自由岛” ，面向数字游民和旅居游客提供免费 AI 服务。 游客按规则预约登岛， 即可免费申领千问办公一年会员 。（IT之家注：预约上岛后， 凭指定住宿订单 在理想岛社区中心前台完成核验，…",
+          "category": "优惠福利",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/545.htm",
+          "time": "11:53",
+          "origin": "auto"
+        },
+        {
+          "title": "高喊“全力拥抱 AI”却禁止用《堡垒之夜》训练模型，Epic CEO 斯威尼回应“双标”质疑",
+          "summary": "IT之家 12 月 22 日消息，就在几周前公开宣称公司将“全力拥抱 AI”后，Epic Games 首席执行官蒂姆 · 斯威尼（Tim Sweeney）又出面解释了为何禁止外界使用《堡垒之夜》等旗下游戏的内容训练 AI 模型。 本月早些时候，斯威尼曾否认公司内部仍在讨论是否使用 AI 的说法。他强调，Epic 已经“全力拥抱 AI”，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/553.htm",
+          "time": "12:26",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 最新预测：AI 最早有望明年夏天实现“自我改进”",
+          "summary": "IT之家 12 月 22 日消息，据英国《金融时报》今天（22 日）下午报道，Anthropic 内部估算显示，AI 最早有望在明年夏天实现实质性的递归自我改进，即无需人类干预就能 自己构建和改进自己 。 据多名了解 Anthropic 内部目标的人士透露，按照这家旧金山 AI 企业的预期，到明年年中，AI 系统就有望在技术上具备通过递归自我改进开发新模型的能力，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/619.htm",
+          "time": "14:32",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 不得杀人！Anthropic 为 Claude 立下七条铁律",
+          "summary": "IT之家 12 月 22 日消息，Anthropic 已明确要求 Claude 不得杀害人类或夺走人类的主导权。 当地时间 12 月 21 日，Anthropic 更新了《Claude 宪法》（Claude's Constitution），这份文件详细阐述了该公司希望 Claude 遵循的价值观和行为规范。部分条款相对温和，例如保持诚实、不操纵他人，另一些则被列为“硬性约束”。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/045/665.htm",
+          "time": "14:44",
           "origin": "auto"
         }
       ]
