@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-22 14:54:16",
+  "updatedAt": "2026-12-23 03:32:57",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1110,7 +1110,12 @@ window.AI_NEWS_DATA = {
     "e8325c8987e429bd",
     "b7f6a5cba3e059eb",
     "f91265aaefe6e6ff",
-    "aee11447ef4ebca6"
+    "aee11447ef4ebca6",
+    "0c2d676a57033cae",
+    "010c8308df454ea8",
+    "1f2284a76731b878",
+    "b58598b570a88e6a",
+    "de3076ecb4a46a99"
   ],
   "lastRun": {
     "okSources": 13,
@@ -1119,15 +1124,70 @@ window.AI_NEWS_DATA = {
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 8,
+    "newItems": 5,
     "skipped": {
       "old": 0,
-      "non_ai": 130,
-      "dup": 33
+      "non_ai": 135,
+      "dup": 28
     },
-    "durationSec": 27.0
+    "durationSec": 19.4
   },
   "days": [
+    {
+      "date": "2026-12-23",
+      "highlights": [
+        "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+        "研究人员开发出最节能的大模型",
+        "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      ],
+      "items": [
+        {
+          "title": "研究人员开发出最节能的大模型",
+          "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，…",
+          "category": "算力硬件",
+          "source": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86233",
+          "time": "00:26",
+          "origin": "auto"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "category": "算力硬件",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "time": "00:41",
+          "origin": "auto"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "time": "01:33",
+          "origin": "auto"
+        },
+        {
+          "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+          "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+          "category": "行业动态",
+          "source": "Wired AI",
+          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "time": "02:00",
+          "origin": "auto"
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "category": "行业动态",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "time": "03:00",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "highlights": [
