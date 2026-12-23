@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-23 14:20:57",
+  "updatedAt": "2026-12-24 03:13:38",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1128,24 +1128,104 @@ window.AI_NEWS_DATA = {
     "a259200d276172b7",
     "df485a2e4c747a26",
     "0dfe39d8f1175a4a",
-    "261b4fcff22301ec"
+    "261b4fcff22301ec",
+    "b8f6cf3d5ae51663",
+    "7b9923a2cfccf76e",
+    "3e810e76ffa9e0dc",
+    "488b4903f19692ea",
+    "e63d4705b311d7b2",
+    "6d206f60567cd9bb",
+    "2d9457dfe7917d21"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 13,
+    "newItems": 7,
     "skipped": {
       "old": 0,
-      "non_ai": 119,
-      "dup": 26
+      "non_ai": 138,
+      "dup": 25
     },
-    "durationSec": 14.0
+    "durationSec": 4.2
   },
   "days": [
+    {
+      "date": "2026-12-24",
+      "highlights": [
+        "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "我们开始像 AI 聊天机器人那样说话？",
+        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+      ],
+      "items": [
+        {
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+          "category": "政策监管",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "time": "00:01",
+          "origin": "auto"
+        },
+        {
+          "title": "我们开始像 AI 聊天机器人那样说话？",
+          "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，…",
+          "category": "产品更新",
+          "source": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86242",
+          "time": "00:10",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.…",
+          "category": "研究突破",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "time": "00:24",
+          "origin": "auto"
+        },
+        {
+          "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+          "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景 。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/607.htm",
+          "time": "00:25",
+          "origin": "auto"
+        },
+        {
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "time": "00:43",
+          "origin": "auto"
+        },
+        {
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "summary": "Without good prompts, AI writes too many words too quickly.",
+          "category": "行业动态",
+          "source": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "time": "02:30",
+          "origin": "auto"
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent rese…",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "time": "02:51",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "highlights": [
