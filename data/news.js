@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-23 03:32:57",
+  "updatedAt": "2026-12-23 14:20:57",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1115,22 +1115,35 @@ window.AI_NEWS_DATA = {
     "010c8308df454ea8",
     "1f2284a76731b878",
     "b58598b570a88e6a",
-    "de3076ecb4a46a99"
+    "de3076ecb4a46a99",
+    "3f08f3518787a2d7",
+    "d6fc516cd0cf177e",
+    "cb3c5292674ca508",
+    "0e9b1a58f774f2d1",
+    "83f5058e6c9e43d6",
+    "1ac8bb2bd6154b7f",
+    "8515229a3d22ecd4",
+    "9693fdef7f2434ab",
+    "fab61c51d719b3cb",
+    "a259200d276172b7",
+    "df485a2e4c747a26",
+    "0dfe39d8f1175a4a",
+    "261b4fcff22301ec"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 5,
+    "newItems": 13,
     "skipped": {
       "old": 0,
-      "non_ai": 135,
-      "dup": 28
+      "non_ai": 119,
+      "dup": 26
     },
-    "durationSec": 19.4
+    "durationSec": 14.0
   },
   "days": [
     {
@@ -1184,6 +1197,123 @@ window.AI_NEWS_DATA = {
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/chatgpt-financial-services-updates",
           "time": "03:00",
+          "origin": "auto"
+        },
+        {
+          "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+          "summary": "IT之家 12 月 23 日消息，佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来 其首款 AI SSD 产品 M350A 。 这一固态硬盘“ 旨在帮助用户在本地 PC 上运行更大型的 AI 模型 ”，应具备将存储在 DRAM 层的 LLM 推理数据卸载到 NAND 层的能力。M350A 采用 PCIe Gen4 ×4 接口，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/088.htm",
+          "time": "10:42",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 被测出 AI 监控漏洞：861 次模拟攻击 0 人工预警，智能体甚至害怕被发现作弊",
+          "summary": "IT之家 12 月 23 日消息，非营利 AI 安全评估机构 METR 于当地时间 12 月 22 日发布报告，2026 年 10 月 8 日至 12 月 11 日期间，两名 METR 研究人员被派驻到 Anthropic，以评估内部智能体能否在未被 Anthropic 的安全与监督机制拦截的情况下造成严重损害。 根据 METR 获得的内部数据，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/089.htm",
+          "time": "10:50",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic Claude 5.6 取消格式保证，AI 失败请求照样扣你的钱",
+          "summary": "IT之家 12 月 23 日消息，科技媒体 Notebookcheck 昨日（12 月 22 日）发布博文，报道称 Anthropic 近日更新了结构化输出（Structured Outputs）文档， Claude 5.6 不再保证 JSON 输出，失败的请求照样收费。 根据文档表述，在 Claude 5.5 后续模型上，输出可能无法匹配开发者预设的模式。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/092.htm",
+          "time": "11:00",
+          "origin": "auto"
+        },
+        {
+          "title": "上海将发放词元补贴，出台一揽子政策支持 OPC（初创微型企业）创新创业",
+          "summary": "IT之家 12 月 23 日消息，上海市政府办公厅今天（23 日）发布《关于加快人工智能驱动创新创业生态建设的实施意见》，上海市经济信息化委同步印发“沪十条”配套措施。 据了解，随着大模型与各类 AI 工具能力不断成熟，“超级个体”凭借对行业的深度理解和 AI 工具调用编排能力，让极小团队实现产品研发到市场运营全流程管理成为可能，OPC（初创微型企业）正不断涌现，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/096.htm",
+          "time": "11:15",
+          "origin": "auto"
+        },
+        {
+          "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
+          "summary": "IT之家 12 月 23 日消息，科技媒体 The Decoder 昨日（12 月 22 日）发布博文，报道称根据 Anthropic 在其系统卡片中披露的细节， 训练数据过滤类别包含“可能导致 Claude 与 Anthropic 对立的内容”。 IT之家注：系统卡片（System Card）是 AI 公司随模型发布的一份技术说明文档，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/097.htm",
+          "time": "11:18",
+          "origin": "auto"
+        },
+        {
+          "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
+          "summary": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。 作者丨 张岂萍 编辑丨 张 驰 人 类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段。 当面临大规模、参差不齐的多任务演示时，…",
+          "category": "研究突破",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
+          "time": "11:27",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+          "summary": "IT之家 12 月 23 日消息，科技媒体 Wccftech 昨日（12 月 22 日）发布博文，报道称哈佛大学研究员 Haoxuan Tang（暂未查询到中文姓名）联合发布技术审计报告， 反驳 Anthropic 公司 Claude 猜想（Claude Conjectures）目录中的第 163 号假说。 IT之家查询公开资料，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/146.htm",
+          "time": "11:46",
+          "origin": "auto"
+        },
+        {
+          "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+          "summary": "IT之家 12 月 23 日消息，根据 OpenAI 官方公告， GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 点（北京时间 12 月 24 日凌晨 2 点）退休下线。 IT之家曾于 11 月 24 日报道，OpenAI 宣布 12 月 23 日停用 GPT-5.6 Sol / Terra，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/177.htm",
+          "time": "12:09",
+          "origin": "auto"
+        },
+        {
+          "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
+          "summary": "100%的代码由AI编写，Anthropic的程序员反而更忙了",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8249038.html",
+          "time": "12:57",
+          "origin": "auto"
+        },
+        {
+          "title": "李飞飞团队发布 Martel 同日硬刚 OpenAI：不靠写代码建 3D，一分钟造出可编辑三维世界",
+          "summary": "GPT-Ada、Claude Opus 5.6 扎堆亮相的这一天，李飞飞团队也放了个大招！ 全新生成式 3D 世界模型 —— Martel，正式亮相。 难怪有网友直呼： Martel、Ada、Opus 5.6…… 今天也太疯狂了！ 有意思的是，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/182.htm",
+          "time": "13:04",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对",
+          "summary": "IT之家 12 月 23 日消息，OpenAI 于 12 月 21 日启动邀请制合作计划 Voyager，并推出其最新模型 GPT-Ada， 在官方放出的机器人演示视频中，弹钢琴最受关注。 IT之家附上相关视频如下： 在演示视频中，研究人员要求机器人演奏柴可夫斯基《糖梅仙子之舞》片段，共有 59 个音符，GPT-Ada 在首次尝试后漏弹了 12 个音。…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/185.htm",
+          "time": "13:23",
+          "origin": "auto"
+        },
+        {
+          "title": "Kimi K3.2 Flash AI 智能水平追平 Kimi K3.1 Pro，智能体知识媲美 GPT-6.3 Astra",
+          "summary": "IT之家 12 月 23 日消息，根据 Artificial Analysis 机构公布的最新评测数据，在智能指数基准中， 月之暗面旗下 Kimi K3.2 Flash 模型（max） 达到 43 分，与旗舰 Kimi K3.1 Pro 模型持平。 从横向对比看，这一成绩与 MiniMax-M4（最高档 43 分）相当，比 DeepSeek V4.…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/186.htm",
+          "time": "13:33",
+          "origin": "auto"
+        },
+        {
+          "title": "几句话指令就够了：OpenAI 最强网安 AI GPT-6.2 Cyber 几乎无人干预攻破路由器系统",
+          "summary": "IT之家 12 月 23 日消息， OpenAI 于 12 月 21 日发布网络安全专用模型 GPT-6.2 Cyber ， 称其几乎无需人工指导，就能独立分析并攻破路由器固件。 在 OpenAI 内部测试中，研究人员只给了模型一份热门路由器的固件，并设定了几句话攻击条件：攻击者只知道 SSID，没有 Wi-Fi 密码和管理员凭据，仅凭无线数据包发起攻击，且不需要用户配合。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/191.htm",
+          "time": "13:53",
           "origin": "auto"
         }
       ]
