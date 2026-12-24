@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 14:30:47",
+  "updatedAt": "2026-12-25 03:05:15",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1144,24 +1144,54 @@
     "8ddd1bbddbd43225",
     "e06b5a3ff827ccaa",
     "b8382a35dcf5a1a4",
-    "b9a36dddaf071aa9"
+    "b9a36dddaf071aa9",
+    "bddc5d6855d735d5",
+    "0dca4e84aa33d5e8"
   ],
   "lastRun": {
-    "okSources": 13,
+    "okSources": 12,
     "totalSources": 15,
     "failedSources": [
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 11,
+    "newItems": 2,
     "skipped": {
       "old": 0,
-      "non_ai": 126,
-      "dup": 29
+      "non_ai": 144,
+      "dup": 27
     },
-    "durationSec": 41.4
+    "durationSec": 4.3
   },
   "days": [
+    {
+      "date": "2026-12-25",
+      "highlights": [
+        "Anthropic 新模型拒绝回答数学问题",
+        "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查"
+      ],
+      "items": [
+        {
+          "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+          "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/239.htm",
+          "time": "00:17",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 新模型拒绝回答数学问题",
+          "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，…",
+          "category": "模型发布",
+          "source": "Solidot",
+          "url": "https://www.solidot.org/story?sid=86251",
+          "time": "00:22",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "highlights": [
@@ -10550,23 +10580,6 @@
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/retell-ai",
           "time": "23:00",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-26",
-      "highlights": [
-        "今年的 1024，可能是最后一个程序员节"
-      ],
-      "items": [
-        {
-          "title": "今年的 1024，可能是最后一个程序员节",
-          "summary": "作者｜Wildcard 编辑｜靖宇 今天一整天， X 上都有人在讨论，「 1024 程序员节日快乐，今年会不会是最后一个程序员节了 」。 这一天恰好是周六。微博上的话题叫「今年程序员节自带休息日」，配文说 AI 工具分担了重复编码，程序员终于能过一个不被紧急需求打断的节。 影石连续第五年给优秀程序员发黄金键帽，今年新增了一颗「F5」键，寓意不断刷新迭代。颁奖现场，…",
-          "category": "行业动态",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/372944",
-          "time": "18:16",
           "origin": "auto"
         }
       ]
