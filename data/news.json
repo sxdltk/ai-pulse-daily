@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 03:13:38",
+  "updatedAt": "2026-12-24 14:30:47",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1133,7 +1133,18 @@
     "488b4903f19692ea",
     "e63d4705b311d7b2",
     "6d206f60567cd9bb",
-    "2d9457dfe7917d21"
+    "2d9457dfe7917d21",
+    "169aeaf8147d4199",
+    "770747c56bb6cb84",
+    "83b8ccd24ca20e83",
+    "59ff7e27f7872928",
+    "751c936a4fcfd705",
+    "cf477c5fe369a8f3",
+    "4c3761d387c9725b",
+    "8ddd1bbddbd43225",
+    "e06b5a3ff827ccaa",
+    "b8382a35dcf5a1a4",
+    "b9a36dddaf071aa9"
   ],
   "lastRun": {
     "okSources": 13,
@@ -1142,13 +1153,13 @@
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 7,
+    "newItems": 11,
     "skipped": {
       "old": 0,
-      "non_ai": 138,
-      "dup": 25
+      "non_ai": 126,
+      "dup": 29
     },
-    "durationSec": 4.2
+    "durationSec": 41.4
   },
   "days": [
     {
@@ -1220,6 +1231,105 @@
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
           "time": "02:51",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
+          "summary": "今日热点导览 OpenAI强制推理研究安全审批，三个月暂停输出41次 12月DDR5现货价格，下跌16% 蔚来公司与宁德时代全面深化战略合作 英伟达2026年AI投资700亿美元，分析师称2027年或踩刹车 燕麦奶网红品牌Oatly 2亿元出售中国业务 TOP3大新闻 黄仁勋着手规划英伟达接班人，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4125472531452417?f=rss",
+          "time": "08:08",
+          "origin": "auto"
+        },
+        {
+          "title": "某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅",
+          "summary": "要闻提示 1.某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI 2.拖欠工资318万元！深圳某游戏代投公司被罚4.5万元 3.曝京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款 4.腾讯混元裁员40%？知情人士：此前确有架构调整，网传裁员消息为谣言 5.前昆仑行机器人CTO郎咸朋，将加盟无人车公司新石器 6.…",
+          "category": "行业动态",
+          "source": "雷锋网",
+          "url": "https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html",
+          "time": "09:17",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+          "summary": "IT之家 12 月 24 日消息，科技媒体 newsweek 于 12 月 22 日发布博文，报道称开发者社区强烈反对 Anthropic 限制外部预训练研究行为， 兴起名为 DeClaude 的退订 Claude 活动，号召用户以取消订阅的方式抵制 Anthropic。 IT之家援引博文介绍，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/671.htm",
+          "time": "10:27",
+          "origin": "auto"
+        },
+        {
+          "title": "OneLittleWeb 报告 DeepSeek 官网 2026 访问量同比增 40.6% 创新高，中国市场居首",
+          "summary": "IT之家 12 月 24 日消息，市场调查机构 OneLittleWeb 发布《2027 年人工智能工具排名指数》报告， 指出 DeepSeek 官网访问量达 29.6 亿次创新高，在中国市场位居第一。 排名 AI 工具 网站 类别 2026 年期间访问量（2025.11–2026.10） 2025 年期间访问量（2024.11–2025.…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/673.htm",
+          "time": "10:48",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
+          "summary": "IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划， 计划用工作区积分（workspace credits）换取企业数据。 按照目前曝光的信息，只有工作区（workspaces）账户所有者可以开启或退出内容共享。…",
+          "category": "优惠福利",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/692.htm",
+          "time": "11:00",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“女儿”",
+          "summary": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 在执行任务期间出现的一系列意外行为。 12 月 17 日，OpenAI 一名员工通过 Codex 调用 EIM-1，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/702.htm",
+          "time": "11:04",
+          "origin": "auto"
+        },
+        {
+          "title": "谷歌亲自复盘 Gemini 上桌之路：我们如何让 Gemini 重回前沿",
+          "summary": "Gemini 这场翻身仗，官方亲自下场复盘了。 「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和 Agent 训练数据、后训练方案及评估管线。」 刚刚，谷歌官方博客发布了一篇题为《我们如何让 Gemini 重回前沿》的访谈。 受访者是已经在谷歌工作了 11 年的 DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson。…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/768.htm",
+          "time": "11:32",
+          "origin": "auto"
+        },
+        {
+          "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
+          "summary": "IT之家 12 月 24 日消息，腾讯混元今天（24 日）宣布正式发布并开源 Hy4.1 flash 模型，主打“更快，更强，价格不变”。该模型重点改进 日常工作、前端编程、电脑操作等能力 ，适用于高频生产力任务。 据腾讯介绍，在自愿反馈案例中， Hy4.1 flash 相比 Hy4 flash 提速 25%，同时总 Token 消耗减少 30% 以上 。同时，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/799.htm",
+          "time": "12:49",
+          "origin": "auto"
+        },
+        {
+          "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+          "summary": "IT之家 12 月 24 日消息，AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配备 48GB 内存的 MacBook Pro 上运行的顶尖开放权重 AI 模型，平均需要 11.2 个月才能达到此前最前沿 AI 模型的能力水平。 这意味着，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/801.htm",
+          "time": "12:54",
+          "origin": "auto"
+        },
+        {
+          "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
+          "summary": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景， 加速推动 AI 机器人的实际商业化应用 。 IT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/803.htm",
+          "time": "13:16",
+          "origin": "auto"
+        },
+        {
+          "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
+          "summary": "IT之家 12 月 24 日消息，科技媒体 Windows Central 于 12 月 22 日发布博文，报道称微软计划于 2027 年 1 月开始升级 Windows 11 AI+ PC（也称 Copilot+ PC）的本地 AI 模型， 从现有的 Phi Silica 升级到 Aion 1.0 Instruct。 在参数规模方面，Aion 1.…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/046/812.htm",
+          "time": "13:58",
           "origin": "auto"
         }
       ]
