@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-25 14:37:34",
+  "updatedAt": "2026-12-26 02:54:43",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1164,25 +1164,43 @@ window.AI_NEWS_DATA = {
     "9c0f1ac579f714c5",
     "6d958b61367fb40a",
     "7df229db3fa62eaa",
-    "0a0fe89333d13d20"
+    "0a0fe89333d13d20",
+    "a78b468008977a7c"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway"
+      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 16,
+    "newItems": 1,
     "skipped": {
       "old": 0,
-      "non_ai": 134,
-      "dup": 27
+      "non_ai": 135,
+      "dup": 32
     },
-    "durationSec": 5.9
+    "durationSec": 4.3
   },
   "days": [
+    {
+      "date": "2026-12-26",
+      "highlights": [
+        "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”"
+      ],
+      "items": [
+        {
+          "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+          "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their ini…",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8253796.html",
+          "time": "00:13",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "highlights": [
@@ -10652,97 +10670,6 @@ window.AI_NEWS_DATA = {
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
           "time": "21:15",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-27",
-      "highlights": [
-        "苹果回应 iPhone 折叠屏问题：可申请换机；传腾讯绿泡泡短剧月活过亿；；Anthropic或下月上市｜极客早知道",
-        "帮用户抢 iPhone 折叠屏的 Agent，正在塑造 AI 时代电商的形状",
-        "左手开源模型，右手创作 Agent，Hi3D 的 AI 3D 下半场"
-      ],
-      "items": [
-        {
-          "title": "Our newest AI Quest: Mapping the human brain",
-          "summary": "An illustration of a planet rotating to show various cartoon figures waving. At the top is the text \"AI Quests\"",
-          "category": "行业动态",
-          "source": "Google AI",
-          "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-          "time": "00:00",
-          "origin": "auto"
-        },
-        {
-          "title": "Introducing GPT-6.1 Terra",
-          "summary": "Delivering fast and capable computer use at scale",
-          "category": "算力硬件",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-          "time": "02:00",
-          "origin": "auto"
-        },
-        {
-          "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-          "summary": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/greptile-code-review-codex-astra",
-          "time": "06:00",
-          "origin": "auto"
-        },
-        {
-          "title": "苹果回应 iPhone 折叠屏问题：可申请换机；传腾讯绿泡泡短剧月活过亿；；Anthropic或下月上市｜极客早知道",
-          "summary": "Anthropic 公开递交纳斯达克 IPO 申请：目标 11 月 16 日当周上市 Anthropic 正式踏上上市之路。这家成立仅五年、身处生成式 AI 浪潮核心的企业，本次 IPO 有望创下历史纪录。 Anthropic 在提交给美国证券交易委员会（SEC）的文件中披露，计划登陆纳斯达克交易所，股票代码定为「ANT」，目标在 11 月 16 日当周进行 IPO。…",
-          "category": "融资并购",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/372952",
-          "time": "08:26",
-          "origin": "auto"
-        },
-        {
-          "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-          "summary": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-          "time": "15:00",
-          "origin": "auto"
-        },
-        {
-          "title": "左手开源模型，右手创作 Agent，Hi3D 的 AI 3D 下半场",
-          "summary": "作者｜Cynthia 编辑｜郑玄 2026 年的 AI 3D 赛道，正站在一个微妙的分水岭上。 一级市场的热度仍在攀升，新模型、新创业公司层出不穷，单图生 3D 的正面渲染效果几乎已经做到了以假乱真。 但剥开炫目的 Demo 外壳：绝大多数生成结果依然停留在「转台展示」阶段：一个精致的角色或机械模型，在灯光下缓缓旋转，…",
-          "category": "模型发布",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/372939",
-          "time": "15:59",
-          "origin": "auto"
-        },
-        {
-          "title": "帮用户抢 iPhone 折叠屏的 Agent，正在塑造 AI 时代电商的形状",
-          "summary": "Shopify AI 交易订单增长了 13 倍。 10 月 16 日清晨，苹果第一款折叠屏手机 iPhone Duo 开启预购。1999 美元起售，首批产能紧张，没过多久交付日期就排到了明年 1 月。 这一次抢首发的，不只是守在屏幕前的人。 今年 Agent 成为 iPhone Duo 黄牛最严厉的父亲｜图片来源：Apple 在 MacRumors 论坛上，…",
-          "category": "行业动态",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373002",
-          "time": "16:42",
-          "origin": "auto"
-        },
-        {
-          "title": "看了招股书，我终于知道为什么 Anthropic 不在乎用户了",
-          "summary": "大的，终于来了。 10 月 26 日，Anthropic 向美国证监会公开递交了 S-1 招股书，准备在纳斯达克全球精选市场挂牌上市，股票代码定为 ANT。媒体报道中， 这家公司的估值讨论区间已经来到了 1.5 万亿至 2 万亿美元 ，发行价区间尚未披露。 24 小时内，这本 300 多页的招股书已经被科技圈和金融圈翻了个底朝天，…",
-          "category": "行业动态",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373006",
-          "time": "16:55",
-          "origin": "auto"
-        },
-        {
-          "title": "Retell uses OpenAI models to help power 100M monthly calls",
-          "summary": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-          "category": "模型发布",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/retell-ai",
-          "time": "23:00",
           "origin": "auto"
         }
       ]
