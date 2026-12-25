@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-25 03:05:15",
+  "updatedAt": "2026-12-25 14:37:34",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1148,30 +1148,47 @@ window.AI_NEWS_DATA = {
     "b8382a35dcf5a1a4",
     "b9a36dddaf071aa9",
     "bddc5d6855d735d5",
-    "0dca4e84aa33d5e8"
+    "0dca4e84aa33d5e8",
+    "59694d1f0f2f8d01",
+    "8d1940e0fd56305d",
+    "37284f1984b79cc8",
+    "4053eb176a2f5c81",
+    "133e7aa993d1606c",
+    "d992d8941ad0404e",
+    "ee45d8309ab65c62",
+    "4e0a0c3bf55dccf8",
+    "7ab13655d84d8ab0",
+    "2a7d699be30b7c3b",
+    "8c86c627a1fc84e7",
+    "bd8b2417303a1a9d",
+    "9c0f1ac579f714c5",
+    "6d958b61367fb40a",
+    "7df229db3fa62eaa",
+    "0a0fe89333d13d20"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway"
     ],
-    "newItems": 2,
+    "newItems": 16,
     "skipped": {
       "old": 0,
-      "non_ai": 144,
+      "non_ai": 134,
       "dup": 27
     },
-    "durationSec": 4.3
+    "durationSec": 5.9
   },
   "days": [
     {
       "date": "2026-12-25",
       "highlights": [
         "Anthropic 新模型拒绝回答数学问题",
-        "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查"
+        "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+        "8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高"
       ],
       "items": [
         {
@@ -1190,6 +1207,150 @@ window.AI_NEWS_DATA = {
           "source": "Solidot",
           "url": "https://www.solidot.org/story?sid=86251",
           "time": "00:22",
+          "origin": "auto"
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and …",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "time": "06:32",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高",
+          "summary": "今日热点导览 曝字节跳动Seed吴永辉即将离职 追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实 百度、光环新网等入股芯展速 苹果OLED触控屏新款MacBook Pro销量低迷 软银与SpaceX就Starlink Mobile V2签署协议 TOP3大新闻 宏胜多部门降薪，娃哈哈新的董事会已在筹备 12月23日，从娃哈哈知情人士处独家了解到，娃哈哈下沙基地百余名员工，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4126886746905345?f=rss",
+          "time": "08:07",
+          "origin": "auto"
+        },
+        {
+          "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+          "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+          "category": "产品更新",
+          "source": "少数派",
+          "url": "https://sspai.com/post/121513",
+          "time": "08:49",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+          "summary": "17个Agent，自己把婚结了、娃养了",
+          "category": "研究突破",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519354.html",
+          "time": "09:13",
+          "origin": "auto"
+        },
+        {
+          "title": "最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌",
+          "summary": "图源/企业 本文约 1400 字，建议阅读 3 分钟 作者丨欧雪 编辑丨袁斯来 无线温度探针的行业座次正在重排。 硬氪获悉，AI烹饪品牌虎一科技（Typhur）已与美国纽交所上市公司Traeger, Inc.（NYSE: COOK）签署正式收购协议，将收购无线温度探针品类开创者MEATER。交易完成后，虎一科技将同时拥有Typhur与MEATER两大品牌。…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4127019412953858?f=rss",
+          "time": "10:22",
+          "origin": "auto"
+        },
+        {
+          "title": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+          "summary": "IT之家 12 月 25 日消息，国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示， 2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123% 。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/335.htm",
+          "time": "11:13",
+          "origin": "auto"
+        },
+        {
+          "title": "围棋世界冠军柯洁谈 AI 焦虑：技术能一日千里，生活还得一天天过",
+          "summary": "IT之家 12 月 25 日消息，@棋士柯洁 昨日（12 月 24 日）发布微博， 分享了 AI 时代的一些思考，并称“时代可以一日千里，生活还得一天天过”。 在长微博中，柯洁表示，近期不少人因 AI 发展速度而焦虑，自己作为较早经历 AI 冲击的人，对此十分理解。 柯洁回顾称，AlphaGo 出现后，职业棋手十几年甚至几十年积累的理论和经验，大部分在短时间内价值趋近于零，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/336.htm",
+          "time": "11:13",
+          "origin": "auto"
+        },
+        {
+          "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
+          "summary": "IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。 该产品型号为 \"AI 6000\"，采用半高 (HH) 单槽设计， 具备 240 TOPS 整数 AI 算力 ，配备 96GB 内存，采用单涡轮风扇散热。铭凡并未透露其芯片方案和功耗信息。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/337.htm",
+          "time": "11:21",
+          "origin": "auto"
+        },
+        {
+          "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+          "summary": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却没有与内容提供方分享收益 。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/376.htm",
+          "time": "11:40",
+          "origin": "auto"
+        },
+        {
+          "title": "Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”",
+          "summary": "IT之家 12 月 25 日消息，Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。 R1 于 2024 年发布时并未达到市场预期。The Verge 当时在评测中仅给出 3/10 分，称其性能不足、产品成熟度不够。如今，随着 AI 智能体技术逐渐成熟，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/403.htm",
+          "time": "12:43",
+          "origin": "auto"
+        },
+        {
+          "title": "CounterPoint：苹果正将 HomeView 作为 Siri AI 进入家庭场景的关键载体，产品兼容性仍为生态铺开主要障碍",
+          "summary": "IT之家 12 月 25 日消息，市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位进行分析。 CounterPoint 认为，随着谷歌将 Gemini 深度整合至手机、笔记本电脑和智能家居设备，以及亚马逊推动 Alexa 向 Alexa+ 等高级 AI 能力演进，Siri 正面临越来越大的竞争压力。当前，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/416.htm",
+          "time": "13:26",
+          "origin": "auto"
+        },
+        {
+          "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
+          "summary": "高盛最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅的贡献约为0.5个百分点，而明年，这一贡献将降至0.15个百分点，并在2028年转负，降至负0.05个百分点。这意味着AI对美国通胀的影响将由“推动因素”转为轻微拖累。高盛将AI向消费价格的传导分为四个渠道：计算机软件及配件；计算机及其他消费电子；电力；以及铜、铝等工业金属。其中，存储芯片是本轮价格压力的核心变量。…",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4127220394957569?f=rss",
+          "time": "13:45",
+          "origin": "auto"
+        },
+        {
+          "title": "GPT-6.3 Astra 新玩法：用 iPhone 摄像头“AI 唱出”黑胶唱片的声音",
+          "summary": "IT之家 12 月 25 日消息，开发者 Matt Beton 于 12 月 22 日在 X 平台发布推文，通过调用 OpenAI 的 GPT-6.3 Astra 编写核心软件， 仅用一台苹果 iPhone 17 Pro Max 就能还原黑胶唱片上的音频。 Beton 介绍，他用 iPhone 的微距功能反复拍摄唱片表面，再只利用这些图像中的像素信息，通过 GPT-6.…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/443.htm",
+          "time": "14:15",
+          "origin": "auto"
+        },
+        {
+          "title": "韩国海关旅客申报网站遭 AI 黑客攻击，约 86 万人个人信息疑似泄露",
+          "summary": "IT之家 12 月 25 日消息，据韩联社报道，韩国关税厅的旅客随身物品海关申报网站遭到黑客入侵，约 86 万人的个人信息疑似泄露。 IT之家获悉，此次攻击被发现存在 借助 AI 实施 的迹象，暴露的信息或包括 姓名、出生日期和部分护照号码 。目前，该国关税厅正在调查实际受影响人数。 韩国关税厅 25 日发布新闻稿披露，22 日发现旅客随身物品海关申报网站 出现异常访问 ，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/444.htm",
+          "time": "14:17",
+          "origin": "auto"
+        },
+        {
+          "title": "软银搁置AI数据中心子公司SB Energy上市计划",
+          "summary": "12月25日，知情人士透露，软银集团已搁置旗下人工智能（AI）数据中心子公司SB Energy的首次公开募股（IPO）计划。随着市场对美国AI基础设施建设融资前景的疑虑升温，这项原定以500亿至600亿美元估值募资50亿至70亿美元的上市方案被迫按下暂停键。受此消息影响，软银集团股价在12月25日东京股市下跌2.5%。（新浪财经）",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4127255587002884?f=rss",
+          "time": "14:21",
+          "origin": "auto"
+        },
+        {
+          "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+          "summary": "引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。 从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。…",
+          "category": "产品更新",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4121576025231369?f=rss",
+          "time": "14:29",
           "origin": "auto"
         }
       ]
