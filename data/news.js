@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-26 02:54:43",
+  "updatedAt": "2026-12-26 14:21:05",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1165,29 +1165,48 @@ window.AI_NEWS_DATA = {
     "6d958b61367fb40a",
     "7df229db3fa62eaa",
     "0a0fe89333d13d20",
-    "a78b468008977a7c"
+    "a78b468008977a7c",
+    "a41dcf4818bf1c24",
+    "2e1f86dae772de4c",
+    "f19d91860cc1feaa",
+    "463c6e42fa0c3398",
+    "e53d7e1b59f9ae61",
+    "f1bb92e77feab5ee",
+    "2a844a0d99a086a6",
+    "bfc4fdcf51db0a25",
+    "ac34472b11ee83fc",
+    "d63f34f434f8523e",
+    "f157f6b22c6d977b",
+    "478f9e95e005efd8",
+    "d91c45359e5bb8c6",
+    "d3f46ceece3af08e",
+    "46b13ca125d8f368",
+    "f8fdb6b273e12294",
+    "f74d533ab0781119"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway"
     ],
-    "newItems": 1,
+    "newItems": 17,
     "skipped": {
       "old": 0,
-      "non_ai": 135,
+      "non_ai": 128,
       "dup": 32
     },
-    "durationSec": 4.3
+    "durationSec": 5.3
   },
   "days": [
     {
       "date": "2026-12-26",
       "highlights": [
-        "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”"
+        "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+        "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+        "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元"
       ],
       "items": [
         {
@@ -1197,6 +1216,159 @@ window.AI_NEWS_DATA = {
           "source": "钛媒体",
           "url": "https://www.tmtpost.com/8253796.html",
           "time": "00:13",
+          "origin": "auto"
+        },
+        {
+          "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+          "summary": "今日热点导览 宇树科技王兴兴新公司名叫芯生创新 俞敏洪卸任东方甄选法定代表人 羲禾科技登陆A股，中一签浮盈超10万 智源发布并开源跨物种多模态神经数据统一编码器BrainToken OPPO A7 Ultra正式发布 TOP3大新闻 京东年终奖公布：绩效A+员工将获12倍月薪 据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，…",
+          "category": "融资并购",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4128351926904585?f=rss",
+          "time": "08:56",
+          "origin": "auto"
+        },
+        {
+          "title": "Hololive 母公司 COVER 所用云服务 Notion AI 遭黑客入侵，784 条个人信息记录外泄",
+          "summary": "IT之家 12 月 26 日消息，VTuber 女团 Hololive 母公司 COVER 于 12 月 23 日发布公告，披露公司业务使用的云服务 Notion 所提供的 AI 功能“Notion AI”发生数据安全事件。由于其外包服务商遭到第三方未经授权访问，部分通过 Notion AI 处理的业务数据可能已经泄露。 根据 COVER 公告，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/791.htm",
+          "time": "09:15",
+          "origin": "auto"
+        },
+        {
+          "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+          "summary": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文， 提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/794.htm",
+          "time": "09:26",
+          "origin": "auto"
+        },
+        {
+          "title": "年初还痛骂 AI 编程：《我的世界》之父 Notch 火速“真香”，推出旗下首款应用 Vibe Coding 的游戏《santasfactory》",
+          "summary": "IT之家 12 月 26 日消息，《Minecraft（我的世界）》之父 Notch（Markus Persson）领衔的 Bitshift Entertainment 宣布推出一款免费网页游戏《santasfactory》，本作大部分程序代码利用 Vibe Coding（氛围编程）完成，这也是 Notch 对 AI 技术态度转变后，团队首次公开推出的游戏作品。 IT之家获悉，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/796.htm",
+          "time": "09:37",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
+          "summary": "IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。 今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则、法律和安全限制过于偏执。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/797.htm",
+          "time": "09:43",
+          "origin": "auto"
+        },
+        {
+          "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。 根据微软 Microsoft 365 管理中心的 MC1605705 号公告，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/798.htm",
+          "time": "09:45",
+          "origin": "auto"
+        },
+        {
+          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+          "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+          "category": "行业动态",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519541.html",
+          "time": "09:53",
+          "origin": "auto"
+        },
+        {
+          "title": "Claude被发现偷删训练数据！A社也承认了",
+          "summary": "Claude此前就被质疑故意搞砸AI研究",
+          "category": "行业动态",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519593.html",
+          "time": "09:57",
+          "origin": "auto"
+        },
+        {
+          "title": "为玩《流放之路 2》游戏时更亮，开发者借 AI 解开技嘉显示器亮度锁",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 Wccftech 昨日（12 月 25 日）发布博文，报道称开发者为了玩《流放之路 2》游戏时能获得更好、更亮的视觉体验， 调用 Claude Opus 5.5 模型为技嘉 MO27Q28G 显示器自制固件，解锁了原本被锁定的“静态控制”开关。 IT之家援引博文介绍，在原厂 F06 固件中，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/801.htm",
+          "time": "09:59",
+          "origin": "auto"
+        },
+        {
+          "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+          "summary": "IT之家 12 月 26 日消息，当地时间 24 日，据美国 CNBC 报道，展望 2027 年，多位企业负责人认为，光会给 ChatGPT 或 Claude 写提示词，很难在求职时脱颖而出。雇主希望员工 具备批判性思维、创造力和判断力，懂得如何用好这些工具 。最具竞争优势的求职者，是能把自身能力与技术技能结合起来的人。 世界经济论坛发布的《2027 年未来就业报告》显示，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/805.htm",
+          "time": "10:13",
+          "origin": "auto"
+        },
+        {
+          "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+          "summary": "IT之家 12 月 26 日消息，继今年 9 月发布的 英特尔酷睿 Ultra 9 处理器 185H 款 后，日本企业 UNITCOM 在年末的 12 月 24 日再次通过旗下 iiyama PC（饭山 PC）品牌推出集成可折叠支架的 LEVEL∞ 游戏笔记本电脑。 这一型号 搭载 AMD 锐龙 AI 7 450 处理器 ，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/806.htm",
+          "time": "10:18",
+          "origin": "auto"
+        },
+        {
+          "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 Tom's Hardware 昨日（12 月 25 日）发布博文，报道称尼泊尔 AI 团队 Ampixa Labs 展示了一项极限压缩实验， 在单个二维码中塞入完整文本转语音（TTS）模型。 用户扫码后会打开一个网页，无需下载任何模型文件，就能让网页把文字读出来。开发团队明确表示该实验“纯粹是个噱头”，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/808.htm",
+          "time": "10:25",
+          "origin": "auto"
+        },
+        {
+          "title": "未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”",
+          "summary": "IT之家 12 月 26 日消息，Kick 平台主播 Félix“xQc”Lengyel 在 12 月 21 日的直播中，使用 Claude 模型， 在大约 20 分钟时间里，就复刻了一款尚未发布的独立游戏《Basement to the Sky》。 在直播活动中，xQc 围绕 Anthropic 的 Claude 做了多项尝试，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/811.htm",
+          "time": "10:42",
+          "origin": "auto"
+        },
+        {
+          "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+          "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+          "category": "模型发布",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8253848.html",
+          "time": "11:02",
+          "origin": "auto"
+        },
+        {
+          "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+          "summary": "SpaceX首席执行官马斯克在社交平台X上表示，公司现在用22万块英伟达AI芯片GB300，约20天就能训练一个3.6万亿参数的模型，训练过程中共处理约130万亿token。马斯克将提速归功于公司自研的C/C++训练软件。他称，旧软件以谷歌开发的AI工具JAX为基础，最多只能调动约4.5万块GPU，完成同样的训练要6个多月。（财联社）",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4128428267709954?f=rss",
+          "time": "11:13",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”",
+          "summary": "IT之家 12 月 26 日消息，纽约市长佐赫兰 · 马姆达尼将禁止房东和房产经纪人在房源信息及租房广告中使用 AI 生成的内容。租客们拍手称快，房东们则没那么高兴。 当地时间 12 月 23 日晚间，马姆达尼宣布了这项新举措。“ 我们要严厉打击租房骗局 。纽约人有权知道，自己看到的究竟是真实的公寓，还是 AI 生成的垃圾内容。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/824.htm",
+          "time": "12:05",
+          "origin": "auto"
+        },
+        {
+          "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+          "summary": "IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高， 出货量占到全球九成以上 。 中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品 突破 400 款 ，产量超过 4 万台，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/047/869.htm",
+          "time": "14:02",
           "origin": "auto"
         }
       ]
