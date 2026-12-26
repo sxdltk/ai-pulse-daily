@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-26 14:21:05",
+  "updatedAt": "2026-12-27 01:47:40",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1185,20 +1185,21 @@ window.AI_NEWS_DATA = {
     "f74d533ab0781119"
   ],
   "lastRun": {
-    "okSources": 12,
+    "okSources": 11,
     "totalSources": 15,
     "failedSources": [
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway"
+      "36氪 -> ValueError: XML 解析失败: not well-formed (invalid token): line 102, column 65"
     ],
-    "newItems": 17,
+    "newItems": 0,
     "skipped": {
       "old": 0,
-      "non_ai": 128,
-      "dup": 32
+      "non_ai": 117,
+      "dup": 30
     },
-    "durationSec": 5.3
+    "durationSec": 8.8
   },
   "days": [
     {
@@ -10787,61 +10788,6 @@ window.AI_NEWS_DATA = {
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/ropes-gray-ai-diligence",
           "time": "15:00",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-28",
-      "highlights": [
-        "斯坦福的研究，红海的珊瑚，与一个中国模型",
-        "Legora is building the agentic operating system for legal work",
-        "Anthropic IPO warns its AI could blackmail people, become sentient, end humanity"
-      ],
-      "items": [
-        {
-          "title": "Anthropic IPO warns its AI could blackmail people, become sentient, end humanity",
-          "summary": "Seven potential AI nightmares pulled from Anthropic's 93-page \"Risk Factor\" tome.",
-          "category": "融资并购",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity/",
-          "time": "05:31",
-          "origin": "auto"
-        },
-        {
-          "title": "\"No human at the helm\": Delaware plan would let AI agents run entire businesses",
-          "summary": "Owners of AI-run firms would evade liability for \"reckless\" AI, US Rep. Comer says.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/",
-          "time": "05:50",
-          "origin": "auto"
-        },
-        {
-          "title": "斯坦福的研究，红海的珊瑚，与一个中国模型",
-          "summary": "2026 年 9 月 4 日，又一年柏林国际消费电子展 IFA 大会开幕，会展中心的创新舞台座无虚席。 IFA 2026 的开幕主题演讲题目是《个人 AI 时代：想象力的未来》，主讲人是 AMD 高级副总裁、计算与图形事业部总经理 Jack Huynh。 作为消费电子圈每年最重要的场合之一，台下所有人都在等 AMD 拿出年度最重磅的内容。…",
-          "category": "算力硬件",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373059",
-          "time": "15:37",
-          "origin": "auto"
-        },
-        {
-          "title": "Legora is building the agentic operating system for legal work",
-          "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/legora",
-          "time": "17:30",
-          "origin": "auto"
-        },
-        {
-          "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-          "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-          "time": "21:15",
           "origin": "auto"
         }
       ]
