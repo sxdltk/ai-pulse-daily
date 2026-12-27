@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-27 01:47:40",
+  "updatedAt": "2026-12-27 14:10:44",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1182,26 +1182,156 @@ window.AI_NEWS_DATA = {
     "d3f46ceece3af08e",
     "46b13ca125d8f368",
     "f8fdb6b273e12294",
-    "f74d533ab0781119"
+    "f74d533ab0781119",
+    "8869827d9605f4ad",
+    "2ec6b486d7d86f42",
+    "932c45eb567dbfad",
+    "220bf4175c53e782",
+    "055004df3eefaf6a",
+    "53d14981cd1a08f9",
+    "d2cd39b514b9a8d8",
+    "c88ffdd2d76db65e",
+    "7443fcdd7bcc1bed",
+    "12393c45ca4f7600",
+    "ab7ec89a678eadd6",
+    "ed680f7d5c5c26bf"
   ],
   "lastRun": {
     "okSources": 11,
     "totalSources": 15,
     "failedSources": [
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "雷锋网 -> HTTPError: HTTP Error 502: Bad Gateway",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "36氪 -> ValueError: XML 解析失败: not well-formed (invalid token): line 102, column 65"
+      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "36氪 -> ValueError: XML 解析失败: not well-formed (invalid token): line 146, column 65"
     ],
-    "newItems": 0,
+    "newItems": 12,
     "skipped": {
       "old": 0,
-      "non_ai": 117,
-      "dup": 30
+      "non_ai": 116,
+      "dup": 26
     },
-    "durationSec": 8.8
+    "durationSec": 11.8
   },
   "days": [
+    {
+      "date": "2026-12-27",
+      "highlights": [
+        "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+        "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项"
+      ],
+      "items": [
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "category": "研究突破",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "time": "02:25",
+          "origin": "auto"
+        },
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at th…",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "time": "05:30",
+          "origin": "auto"
+        },
+        {
+          "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+          "summary": "IT之家 12 月 27 日消息，粉丝团队 OpenGOAL 宣布将索尼 PS2 时代经典赛车游戏《Jak X: Combat Racing（杰克 X：战斗赛车）》移植到了 PC 平台。团队表示，该版本的离线模式已经可以正常运行，本地分屏功能预计也能使用，但暂时不支持在线比赛。 与此同时，也有另一批团队 Project Reborn 借助 OpenGOAL 的成果，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/014.htm",
+          "time": "08:53",
+          "origin": "auto"
+        },
+        {
+          "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造",
+          "summary": "IT之家 12 月 27 日消息，微软设计副总裁 Diego Baca 发文，披露 微软 Windows XP 经典壁纸“Bliss”的现代化致敬版本 制作过程并没有使用 AI，完全是由团队成员利用业余时间手工制作。 团队希望在延续微软当前壁纸视觉风格的基础上，重新诠释这张 Windows XP 经典壁纸，作为年末送给预览体验成员的一份特别礼物。 据介绍，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/015.htm",
+          "time": "09:03",
+          "origin": "auto"
+        },
+        {
+          "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
+          "summary": "IT之家 12 月 27 日消息，索尼近日通过邮件通知用户更新 PlayStation 隐私政策，明确表示可能使用玩家个人信息训练 AI 和机器学习模型。 新规已经于今年 9 月生效 ， 但大部分玩家直到最近才收到通知 。 IT之家注意到，索尼 PlayStation 新隐私政策的版本号为 10（08.2026），已于 2026 年 9 月 29 日正式生效。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/017.htm",
+          "time": "09:07",
+          "origin": "auto"
+        },
+        {
+          "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+          "summary": "这道门拦的是风险，还是别人的进度？",
+          "category": "模型发布",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8254231.html",
+          "time": "09:07",
+          "origin": "auto"
+        },
+        {
+          "title": "沉迷AI的老板们，生意更好做了吗？",
+          "summary": "活干快了，钱没多赚。",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8254088.html",
+          "time": "09:17",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+          "summary": "IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7%，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/023.htm",
+          "time": "09:38",
+          "origin": "auto"
+        },
+        {
+          "title": "博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉",
+          "summary": "IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/027.htm",
+          "time": "10:09",
+          "origin": "auto"
+        },
+        {
+          "title": "曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元",
+          "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统。支付行业人士透露，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/031.htm",
+          "time": "10:28",
+          "origin": "auto"
+        },
+        {
+          "title": "吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量",
+          "summary": "IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。 综合外媒 The Verge 报道，当地时间 12 月 23 日，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/036.htm",
+          "time": "10:58",
+          "origin": "auto"
+        },
+        {
+          "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+          "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。 从第 1000 台到第 5000 台，恰好一年 。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/097.htm",
+          "time": "12:01",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "highlights": [
