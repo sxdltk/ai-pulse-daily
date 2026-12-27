@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-27 14:10:44",
+  "updatedAt": "2026-12-28 02:11:05",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1194,24 +1194,30 @@ window.AI_NEWS_DATA = {
     "7443fcdd7bcc1bed",
     "12393c45ca4f7600",
     "ab7ec89a678eadd6",
-    "ed680f7d5c5c26bf"
+    "ed680f7d5c5c26bf",
+    "e531f9529f1acf56",
+    "3ee1b6a3395fd14b",
+    "4841032eb21caaa4",
+    "c8db2fae9320c465",
+    "8e31391b3f023251",
+    "3feb1a8468bc5705"
   ],
   "lastRun": {
     "okSources": 11,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
+      "雷锋网 -> URLError: <urlopen error [Errno -2] Name or service not known>",
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
-      "36氪 -> ValueError: XML 解析失败: not well-formed (invalid token): line 146, column 65"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "36氪 -> ValueError: XML 解析失败: not well-formed (invalid token): line 250, column 65"
     ],
-    "newItems": 12,
+    "newItems": 6,
     "skipped": {
       "old": 0,
-      "non_ai": 116,
-      "dup": 26
+      "non_ai": 120,
+      "dup": 25
     },
-    "durationSec": 11.8
+    "durationSec": 5.1
   },
   "days": [
     {
@@ -1328,6 +1334,60 @@ window.AI_NEWS_DATA = {
           "source": "IT之家",
           "url": "https://www.ithome.com/1/048/097.htm",
           "time": "12:01",
+          "origin": "auto"
+        },
+        {
+          "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+          "summary": "神经网络只是通向AGI的「脚手架」吗？",
+          "category": "行业动态",
+          "source": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "time": "12:32",
+          "origin": "auto"
+        },
+        {
+          "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
+          "summary": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的应用使用模式而设计的 —— 即用户打开一个应用程序，由该程序完成特定任务。 然而，现在的 AI 智能体能够持续运行数小时，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/214.htm",
+          "time": "18:21",
+          "origin": "auto"
+        },
+        {
+          "title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
+          "summary": "OpenAI发布《献给另一台机器的十四行诗》。",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8253360.html",
+          "time": "18:52",
+          "origin": "auto"
+        },
+        {
+          "title": "欧盟拒绝在前沿 AI 竞赛中向中美认输，应用、模型双线发力",
+          "summary": "IT之家 12 月 27 日消息，据英国《金融时报》当地时间 12 月 27 日报道，在全球最先进人工智能模型的研发竞赛中，越来越多的欧洲政策制定者和科技企业不愿就此向美国和中国认输。 欧盟委员会负责技术主权事务的执行副主席亨娜 · 维尔库宁（Henna Virkkunen）今年 11 月接受《金融时报》采访时表示，欧洲参与这场竞争的紧迫性前所未有，必须加快自主模型的研发，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/220.htm",
+          "time": "19:08",
+          "origin": "auto"
+        },
+        {
+          "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+          "summary": "IT之家 12 月 27 日消息，据每日经济新闻今日报道，12 月 26 日，在 2026 首届未来太空产业大会上，百度智能云太空智能业务负责人张健男透露，百度方面正基于昆仑芯， 与多家太空算力创业公司联合开展芯片抗辐射改造等探索 ，预计 2027 年下半年与几家太空算力公司启动联合验证。 据现场信息，百度智能云以全栈 AI 参与商业航天全产业链，业务聚焦太空算力场景。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/254.htm",
+          "time": "22:07",
+          "origin": "auto"
+        },
+        {
+          "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+          "summary": "IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/262.htm",
+          "time": "23:05",
           "origin": "auto"
         }
       ]
@@ -10854,70 +10914,6 @@ window.AI_NEWS_DATA = {
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
           "time": "17:30",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-29",
-      "highlights": [
-        "苹果发触屏笔记本，最高 11 万元；DeepSeek V5 模型代码现身；宇树首发财报，净利增 270%",
-        "How Ropes & Gray is developing AI for transactional diligence",
-        "Evernote turns AI-driven discovery into paid subscriptions"
-      ],
-      "items": [
-        {
-          "title": "Google AI gets cagey when asked who won the 2020 elections",
-          "summary": "But the AI responses get more forthright when asked outside the US.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/",
-          "time": "01:46",
-          "origin": "auto"
-        },
-        {
-          "title": "Google announces Gemini 4 Carbon, its latest frontier AI model that you can't use",
-          "summary": "Gemini 4 Carbon is essentially a slightly better version of Argon.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/",
-          "time": "02:47",
-          "origin": "auto"
-        },
-        {
-          "title": "Evernote turns AI-driven discovery into paid subscriptions",
-          "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/ads/customers/evernote",
-          "time": "03:40",
-          "origin": "auto"
-        },
-        {
-          "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-          "summary": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/credit-saison",
-          "time": "08:00",
-          "origin": "auto"
-        },
-        {
-          "title": "苹果发触屏笔记本，最高 11 万元；DeepSeek V5 模型代码现身；宇树首发财报，净利增 270%",
-          "summary": "苹果发布首款触屏 MacBook Pro，顶配超 11 万 元 北京时间 10 月 29 日，苹果发布全新 MacBook Pro，首次为 Mac 引入屏幕触控和灵动岛，并采用双层串联 OLED 技术的 PROLED XDR 显示屏。 新机提供 14 英寸和 16 英寸两种版本，搭载 M5 Pro 或 M5 Max 芯片。根据苹果中国区发布信息，…",
-          "category": "融资并购",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373085",
-          "time": "08:05",
-          "origin": "auto"
-        },
-        {
-          "title": "How Ropes & Gray is developing AI for transactional diligence",
-          "summary": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/ropes-gray-ai-diligence",
-          "time": "15:00",
           "origin": "auto"
         }
       ]
