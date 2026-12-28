@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 15:05:53",
+  "updatedAt": "2026-12-29 06:51:02",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1216,25 +1216,75 @@
     "6e91ce1c5bb45fbc",
     "892c27f2eca35112",
     "0ad974e7cb15ed74",
-    "37a654675243857b"
+    "37a654675243857b",
+    "5cf9cade70cff462",
+    "c7bb4aa2f35f06c8",
+    "da2d8eb640a416b3",
+    "1e35316c69d6d3b9"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 18,
+    "newItems": 4,
     "skipped": {
       "old": 0,
-      "non_ai": 143,
-      "dup": 25
+      "non_ai": 145,
+      "dup": 22
     },
-    "durationSec": 5.1
+    "durationSec": 4.4
   },
   "days": [
+    {
+      "date": "2026-12-29",
+      "highlights": [
+        "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "AI’s gift to workers in 2027 could be more security holes to patch",
+        "Can a word-guessing game keep AI under control?"
+      ],
+      "items": [
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "time": "00:33",
+          "origin": "auto"
+        },
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "category": "产品更新",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "time": "04:33",
+          "origin": "auto"
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "time": "05:27",
+          "origin": "auto"
+        },
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "time": "06:30",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "highlights": [
@@ -11046,61 +11096,6 @@
           "source": "极客公园",
           "url": "http://www.geekpark.net/news/373220",
           "time": "08:03",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "highlights": [
-        "Google 母集团市值蒸发 5000 亿美元创纪录；苹果高管回应新 iPad mini 60Hz 刷新率；因电池问题，理想 MEGA 退一赔一｜极客早知道",
-        "TRAE 开发者个人助理，打响 AI Coding 的下半场",
-        "An updated Model Spec for more capable and beneficial AI"
-      ],
-      "items": [
-        {
-          "title": "Google admits AI search makes less money, but it's fixing that with more ads",
-          "summary": "Google's negative cash flow balloons to -$9.06 billion, and stock price tumbles following Q3 earnings.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/",
-          "time": "00:24",
-          "origin": "auto"
-        },
-        {
-          "title": "An updated Model Spec for more capable and beneficial AI",
-          "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-          "category": "产品更新",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/updated-model-spec",
-          "time": "01:00",
-          "origin": "auto"
-        },
-        {
-          "title": "Google 母集团市值蒸发 5000 亿美元创纪录；苹果高管回应新 iPad mini 60Hz 刷新率；因电池问题，理想 MEGA 退一赔一｜极客早知道",
-          "summary": "谷歌市值创纪录蒸发 5000 亿美元 AI 侵蚀营收 Alphabet Inc 股价一度下跌逾 13%，市值蒸发逾 5000 亿美元，单日市值缩水规模创公司纪录。此前公司公布的搜索和广告业务营收令人失望，加剧了投资者对人工智能（AI）威胁其核心业务的担忧。 这家谷歌母公司公布，第三季度不含合作伙伴分成的营收为 1112 亿美元，低于分析师预测。…",
-          "category": "行业动态",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373154",
-          "time": "08:15",
-          "origin": "auto"
-        },
-        {
-          "title": "TRAE 开发者个人助理，打响 AI Coding 的下半场",
-          "summary": "作者｜Cynthia 编辑｜郑玄 过去两年，AI Coding 最令人兴奋的时刻，大基本止步于代码生成的那一秒。 一句话生成页面，几分钟搭出原型，一个开发者用半天时间做完了过去需要一周才能完成的开发任务…… 但在这之后，即使某项单点开发任务获得五倍、十倍的提速，一个项目从需求提出到产品交付的速度，有时候未必能有两倍效率提升。…",
-          "category": "产品更新",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373190",
-          "time": "13:49",
-          "origin": "auto"
-        },
-        {
-          "title": "Making it easier for websites to express AI training preferences",
-          "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-          "time": "17:30",
           "origin": "auto"
         }
       ]
