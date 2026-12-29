@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-29 15:29:56",
+  "updatedAt": "2026-12-30 04:17:27",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1236,25 +1236,43 @@ window.AI_NEWS_DATA = {
     "c0e24e6d5966ce37",
     "2e629c342c2277ba",
     "9120c524c809b854",
-    "964efca0080a876f"
+    "964efca0080a876f",
+    "8020cdb096bdd986"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 14,
+    "newItems": 1,
     "skipped": {
       "old": 0,
-      "non_ai": 133,
-      "dup": 25
+      "non_ai": 145,
+      "dup": 23
     },
-    "durationSec": 7.6
+    "durationSec": 9.6
   },
   "days": [
+    {
+      "date": "2026-12-30",
+      "highlights": [
+        "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+      ],
+      "items": [
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "category": "算力硬件",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "time": "00:05",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "highlights": [
@@ -11156,88 +11174,6 @@ window.AI_NEWS_DATA = {
           "source": "极客公园",
           "url": "http://www.geekpark.net/news/373249",
           "time": "18:03",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-31",
-      "highlights": [
-        "国行 Apple 智能官网正式上线：千问接入，11 月推送",
-        "苹果官宣 Apple 智能接入阿里千问；DeepSeek 完成第二轮 1055 亿元融资，估值达 6155 亿元；英特尔股价开盘跌超 30%｜极客早知道",
-        "Supersonic airliner in doubt as company shifts to powering AI data centers"
-      ],
-      "items": [
-        {
-          "title": "Thousands of “ghost students” use AI to steal millions in student loans, DOJ says",
-          "summary": "Applying for FAFSA may get messy as DOJ “ghost student” crackdown ramps up.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/tech-policy/2026/10/doj-exposes-ghost-students-using-ai-to-complete-courses-steal-student-loans/",
-          "time": "00:53",
-          "origin": "auto"
-        },
-        {
-          "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
-          "summary": "Low costs and offline security mean magnetic tape still has a job.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/",
-          "time": "01:38",
-          "origin": "auto"
-        },
-        {
-          "title": "Basically no one is using AI agents for their DoorDash orders",
-          "summary": "But it's still early days for the relatively new e-commerce use case.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/",
-          "time": "03:30",
-          "origin": "auto"
-        },
-        {
-          "title": "Dartmouth's provost warned us about AI cheating—but his own AI use cost him his job",
-          "summary": "People who love AI don't always love telling others they used it.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/",
-          "time": "04:40",
-          "origin": "auto"
-        },
-        {
-          "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-          "summary": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-          "time": "05:09",
-          "origin": "auto"
-        },
-        {
-          "title": "Supersonic airliner in doubt as company shifts to powering AI data centers",
-          "summary": "Boom’s airliner may be delayed, and its data center power business lost a customer.",
-          "category": "算力硬件",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/",
-          "time": "05:41",
-          "origin": "auto"
-        },
-        {
-          "title": "国行 Apple 智能官网正式上线：千问接入，11 月推送",
-          "summary": "头图图片来源：Apple 10 月 31 日，苹果中国官网的 Newsroom 发布新闻稿《Apple 智能即将登陆中国》，给了一张具体的时间表：11 月 4 日起，首批 Apple 智能功能随最新的 iOS 开发者 Beta 版开放测试；12 月 iOS 27.3 正式发布时，面向中国用户推出。 苹果中国官网的 Apple 智能页面也改了口。…",
-          "category": "产品更新",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373238",
-          "time": "06:26",
-          "origin": "auto"
-        },
-        {
-          "title": "苹果官宣 Apple 智能接入阿里千问；DeepSeek 完成第二轮 1055 亿元融资，估值达 6155 亿元；英特尔股价开盘跌超 30%｜极客早知道",
-          "summary": "国行 Apple 智能确定上线时间：11 月开放测试，千问接入 Siri 10 月 31 日，苹果宣布，国行 Apple 智能首批功能将于 11 月 4 日随 iOS 开发者 Beta 版开放测试，12 月随 iOS 27.3 正式面向用户推出。首批功能包括实时翻译、写作工具、照片消除、智绘表情和通知摘要等，…",
-          "category": "融资并购",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373220",
-          "time": "08:03",
           "origin": "auto"
         }
       ]
