@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-29 06:51:02",
+  "updatedAt": "2026-12-29 15:29:56",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1222,23 +1222,37 @@ window.AI_NEWS_DATA = {
     "5cf9cade70cff462",
     "c7bb4aa2f35f06c8",
     "da2d8eb640a416b3",
-    "1e35316c69d6d3b9"
+    "1e35316c69d6d3b9",
+    "7992c505b8630d97",
+    "788ff6e6c74389af",
+    "8a00428412bd067a",
+    "7563f145521465dd",
+    "8006145f142b6aae",
+    "1aeb9e09c89f5b15",
+    "c8de7af283c501ac",
+    "3da139d7a9bc8060",
+    "b075ab10612f6289",
+    "19373dbd963a7b61",
+    "c0e24e6d5966ce37",
+    "2e629c342c2277ba",
+    "9120c524c809b854",
+    "964efca0080a876f"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
       "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 4,
+    "newItems": 14,
     "skipped": {
       "old": 0,
-      "non_ai": 145,
-      "dup": 22
+      "non_ai": 133,
+      "dup": 25
     },
-    "durationSec": 4.4
+    "durationSec": 7.6
   },
   "days": [
     {
@@ -1283,6 +1297,132 @@ window.AI_NEWS_DATA = {
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "time": "06:30",
+          "origin": "auto"
+        },
+        {
+          "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
+          "summary": "今日热点导览 大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金 从开源授权到内容访问，多家公司对Anthropic设限 谷歌Gemini加密码学护栏，禁止用Gemini破解密码系统 泄密、违规做求职辅导，字节跳动三季度辞退86名员工 OpenAI四季度营收增长放缓，表现落后内部预期 TOP3大新闻 中国境内发现针对人工智能开发环境的木马病毒 近日，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/p/4132535926433283?f=rss",
+          "time": "07:53",
+          "origin": "auto"
+        },
+        {
+          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+          "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+          "category": "行业动态",
+          "source": "少数派",
+          "url": "https://sspai.com/post/121835",
+          "time": "08:26",
+          "origin": "auto"
+        },
+        {
+          "title": "摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio",
+          "summary": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布“为玩家而生的发烧级 PC”MTT Gaming Monster 和超级智能工作站 MTT Token Studio。 根据介绍，MTT Gaming Monster 采用 3D 环绕高透 + 悬浮设计，采用全新散热架构，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/941.htm",
+          "time": "11:33",
+          "origin": "auto"
+        },
+        {
+          "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+          "summary": "IT之家 12 月 29 日消息，近日，多名用户发现 Anthropic 在 Claude Desktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。 如今 Anthropic 在官网承认，iOS 版和 Android 版 Claude 应用程序也存在过类似测试代码， 这些代码目前已关闭 ， 不再收集数据 ，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/048/978.htm",
+          "time": "11:58",
+          "origin": "auto"
+        },
+        {
+          "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+          "summary": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。 发布会现场，…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/001.htm",
+          "time": "12:13",
+          "origin": "auto"
+        },
+        {
+          "title": "普及率超全球水平两倍，今年 Q3 韩国每卖出 10 部智能机就有 9 部支持生成式 AI",
+          "summary": "IT之家 12 月 29 日消息，据韩媒《电子新闻》报道，今年第三季度，韩国每卖出 10 部智能手机，就有 9 部支持生成式 AI，普及率超过全球平均水平的两倍。 当地时间 29 日，市场研究机构 Counterpoint Research 公布的数据显示，今年第三季度， 生成式 AI 手机占韩国智能手机销量的 90% ，较去年同期的 75% 提高 15 个百分点。 同期，…",
+          "category": "模型发布",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/042.htm",
+          "time": "14:11",
+          "origin": "auto"
+        },
+        {
+          "title": "“最不对齐模型”：7 名 AI 研究员宣誓作证曝光 OpenAI、Anthropic 安全问题",
+          "summary": "IT之家 12 月 29 日消息，路透社昨日（12 月 28 日）发布博文，一批来自大型人工智能（AI）公司的研究人员，近日通过法庭文件首次较为具体地披露了公司内部的安全隐患。 他们指称，OpenAI、Anthropic 等公司为推进产品发布，存在简化安全审查、放宽内部标准的做法。两家公司对这些指控大体予以否认。 该诉讼由罗德岛、肯塔基、新罕布什尔和新墨西哥四州提起，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/045.htm",
+          "time": "14:14",
+          "origin": "auto"
+        },
+        {
+          "title": "马斯克否认 SpaceX 享英伟达芯片特殊折扣：我们和其他客户价格一样",
+          "summary": "IT之家 12 月 29 日消息，美国东部时间 12 月 29 日凌晨 0 时 33 分（北京时间今日 13 时 33 分），SpaceX 首席执行官埃隆 · 马斯克（Elon Musk）在 X 平台发文，回应有关英伟达向 SpaceX 提供特殊采购优惠的报道。 马斯克在回复雅虎财经的帖文时表示：“ 据我所知，我们支付的价格和其他客户一样。英伟达在保持定价一致性方面非常严格。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/067.htm",
+          "time": "14:22",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 时代越努力越吃亏？360 周鸿祎谈“大睡理论”",
+          "summary": "IT之家 12 月 29 日消息，360 集团创始人、董事长周鸿祎今天（12 月 29 日）发布微博， 谈到近期流行的“大睡理论”，指出 AI 越进化，越要避开“贬值的努力”。 IT之家注：“大睡理论”核心主张是与其现在熬夜硬扛难题，不如先好好休息，等更强的 AI 出来再解决。 硅谷一些 AI 工程师发现，今天熬三个通宵才能解决的问题，两个月后 AI 可能几分钟就能解决，…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/071.htm",
+          "time": "14:29",
+          "origin": "auto"
+        },
+        {
+          "title": "AI 讲段子拼不过人类：盲测 141 幅漫画配文，74% 回合惨败",
+          "summary": "IT之家 12 月 29 日消息，AI 懂幽默吗？AI 数据公司 Mercor 于 12 月 22 日发布最新研究报告，其答案是“目前还不太行”。 该研究让 GPT-6.2 Astra 与《纽约客》漫画配文大赛的真实获奖作品对决， 结果 AI 有 74% 的概率输给顶尖人类选手。 研究团队以 141 幅《纽约客》漫画为题，要求 Astra 以最高强度生成配文，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/087.htm",
+          "time": "14:40",
+          "origin": "auto"
+        },
+        {
+          "title": "马斯克回应英伟达芯片打折传闻：与其他客户同价",
+          "summary": "SpaceX首席执行官马斯克在社交平台称，“据我所知，我们支付的价格和其他所有人一样。英伟达在定价一致性方面非常严格。我们正在与英伟达合作开发基于Vera Rubin平台的Starmind版本，但这已是公开信息。（新浪财经）",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4132943535908608?f=rss",
+          "time": "14:47",
+          "origin": "auto"
+        },
+        {
+          "title": "刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位",
+          "summary": "京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。京东集团SEC副主席、京东集团CEO许冉现场表示，未来五年，京东将以JoyAI、具身智能、六大中心作为物理AI的“三驾马车”，完成超百亿次真实世界任务。 而AI时代，如何保住百万员工的就业岗位？许冉现场分享称，今年，…",
+          "category": "行业动态",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4132948742694405?f=rss",
+          "time": "14:52",
+          "origin": "auto"
+        },
+        {
+          "title": "三星电子设备体验部门引入办公 AI 智能体“角宿一”，旨在提高生产力",
+          "summary": "IT之家 12 月 29 日消息，据韩媒 Etnews 今天报道，三星电子近日为设备体验（DX）部门员工部署办公 AI 智能体“角宿一”（Spica）。 该智能体将自动处理员工的重复性劳动 ， 旨在提高生产力 。 与此前引入的编程 AI 不同，这是三星电子首次引入办公 AI 智能体。角宿一由两部分组成：包含处理 PC 本地文件的桌面应用程序，以及支持网页办公的浏览器扩展程序。…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/099.htm",
+          "time": "14:55",
+          "origin": "auto"
+        },
+        {
+          "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+          "summary": "IT之家 12 月 29 日消息，《日经中文网》今天（12 月 29 日）发布， 报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。 DeepSeek 于 12 月 14 日发布旗舰模型“V4.1 Flash”改进版，训练环节同时使用英伟达和华为芯片。此前，华为芯片主要用于该模型的推理环节。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/049/101.htm",
+          "time": "14:59",
           "origin": "auto"
         }
       ]
