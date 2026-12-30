@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 14:56:27",
+  "updatedAt": "2026-12-31 03:50:39",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1252,25 +1252,54 @@
     "78ac00bb29be65e0",
     "bd7928f44749b171",
     "11c4df97cbe82a31",
-    "ac75889d71cd7e24"
+    "ac75889d71cd7e24",
+    "ab90173bdac1a278",
+    "25b3fd87d5e5f77d"
   ],
   "lastRun": {
     "okSources": 12,
     "totalSources": 15,
     "failedSources": [
-      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
+      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden"
+      "钛媒体 -> TimeoutError: The read operation timed out"
     ],
-    "newItems": 17,
+    "newItems": 2,
     "skipped": {
       "old": 0,
-      "non_ai": 137,
+      "non_ai": 131,
       "dup": 23
     },
-    "durationSec": 5.9
+    "durationSec": 76.3
   },
   "days": [
+    {
+      "date": "2026-12-31",
+      "highlights": [
+        "Claude’s office suite is a logical step toward workplace slopification",
+        "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店"
+      ],
+      "items": [
+        {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents ri…",
+          "category": "行业动态",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "time": "00:07",
+          "origin": "auto"
+        },
+        {
+          "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+          "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是， AI 将根据每个人的需求，一句话帮你生成 App 。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，…",
+          "category": "产品更新",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/376182",
+          "time": "00:40",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "highlights": [
@@ -11307,43 +11336,6 @@
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/scaling-git-at-openai",
           "time": "23:30",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-01",
-      "highlights": [
-        "个人灵光 2.0 实测：个人 AI 助理的机会和门槛｜AI 上新",
-        "DeepSeek 公布 Super Agent 架构；苹果超越英伟达，重回市值第一；传 Meta 与傅利叶打造 Muse 机器人",
-        "DeepSeek，怎么就变成了一条「大肥鱼」"
-      ],
-      "items": [
-        {
-          "title": "DeepSeek 公布 Super Agent 架构；苹果超越英伟达，重回市值第一；传 Meta 与傅利叶打造 Muse 机器人",
-          "summary": "DeepSeek 发布全新 Agent 架构 10 月 31 日晚间，DeepSeek Harness 团队在官方公众号发表技术文章《Super-agent 设计探索：迈向更自主的 Agent 系统》。 DeepSeek 表示，模型能力提升催生了新的应用形态，个人助手（Personal Agent）开始集中涌现。然而，…",
-          "category": "算力硬件",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373243",
-          "time": "08:29",
-          "origin": "auto"
-        },
-        {
-          "title": "DeepSeek，怎么就变成了一条「大肥鱼」",
-          "summary": "作者｜Moonshot 编辑｜靖宇 最近，B 站评论区闹起了「鱼灾」。 先是有人开了个「Claude 大小姐在运营」的账号，让 AI 负责选题、制作和运营。第二天，「DeepSeek 鲸鱼娘在运营」跟着上线，第一条视频播放量就超过了 200 万。 由于目前 DeepSeek 暂无生图功能，该账号形象还是由 GPT 绘制的。｜图源：Bilibili 网友纷纷效仿，…",
-          "category": "产品更新",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373248",
-          "time": "17:57",
-          "origin": "auto"
-        },
-        {
-          "title": "个人灵光 2.0 实测：个人 AI 助理的机会和门槛｜AI 上新",
-          "summary": "作者｜汤一涛 编辑｜靖宇 10 月 21 日的 Meta 财报会上，扎克伯格披露了一组关于个人智能体 Muse 的关键数据：超过 1000 万人设置了 Muse， 购物 是 Muse 最常见的用途，超过 四分之一 的用户在用它买东西，平均客单价超过 200 美元 ；上线第一周，Muse 交易量便超出了预期，Meta 不得不与支付合作伙伴 Stripe 一起临时上调了信用额度。…",
-          "category": "产品更新",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373249",
-          "time": "18:03",
           "origin": "auto"
         }
       ]
