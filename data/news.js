@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-31 14:58:13",
+  "updatedAt": "2027-01-01 04:04:11",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1272,24 +1272,42 @@ window.AI_NEWS_DATA = {
     "f112778de1065a4d",
     "edab92efbcbb9f93",
     "4c3e6afd1d3a51f2",
-    "1d990d428e8f70ec"
+    "1d990d428e8f70ec",
+    "a2e9f2982d7cc7fc"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden"
+      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 16,
+    "newItems": 1,
     "skipped": {
       "old": 0,
-      "non_ai": 139,
-      "dup": 23
+      "non_ai": 146,
+      "dup": 25
     },
-    "durationSec": 9.0
+    "durationSec": 5.8
   },
   "days": [
+    {
+      "date": "2027-01-01",
+      "highlights": [
+        "AI is coming up with math that even experts find strange"
+      ],
+      "items": [
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "time": "03:27",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "highlights": [
@@ -11451,52 +11469,6 @@ window.AI_NEWS_DATA = {
           "source": "极客公园",
           "url": "http://www.geekpark.net/news/373424",
           "time": "19:54",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "highlights": [
-        "传苹果逐步淘汰非触控 MacBook Pro；谷歌 AI 被指正切断互联网流量；赛力斯：问界全面进入欧洲市场",
-        "Qodo builds context into AI code review with Codex",
-        "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization"
-      ],
-      "items": [
-        {
-          "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-          "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/dan-driscoll-joins-openai",
-          "time": "08:00",
-          "origin": "auto"
-        },
-        {
-          "title": "Qodo builds context into AI code review with Codex",
-          "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/qodo-codex-plugin",
-          "time": "08:00",
-          "origin": "auto"
-        },
-        {
-          "title": "传苹果逐步淘汰非触控 MacBook Pro；谷歌 AI 被指正切断互联网流量；赛力斯：问界全面进入欧洲市场",
-          "summary": "苹果 CEO：不会为了做 AI 而做产品 苹果 CEO 约翰·特努斯近日接受采访时，为苹果当前在人工智能领域的布局进行辩护。过去几年，外界常认为苹果在 AI 赛道落后，尤其是苹果推迟推出更强版本的 Siri，该功能直到今年夏天才正式上线。 特努斯是苹果资深高管，9 月初正式出任 CEO。他承认「每个人都有自己的看法」，但坚称：「我对我们现在所处的阶段很满意。」 特努斯补充，…",
-          "category": "行业动态",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373252",
-          "time": "08:27",
-          "origin": "auto"
-        },
-        {
-          "title": "Scaling Git at OpenAI",
-          "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/scaling-git-at-openai",
-          "time": "23:30",
           "origin": "auto"
         }
       ]
