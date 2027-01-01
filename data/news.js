@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2027-01-01 15:22:53",
+  "updatedAt": "2027-01-02 04:15:17",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1290,24 +1290,43 @@ window.AI_NEWS_DATA = {
     "1cb05dd4a19be344",
     "201ce533c9a19f9e",
     "13b8bfa8ae4e1f4c",
-    "065fffd0f6b6a6a9"
+    "065fffd0f6b6a6a9",
+    "8149e409d55b7104"
   ],
   "lastRun": {
-    "okSources": 13,
+    "okSources": 12,
     "totalSources": 15,
     "failedSources": [
+      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
-      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden"
+      "钛媒体 -> TimeoutError: The read operation timed out"
     ],
-    "newItems": 17,
+    "newItems": 1,
     "skipped": {
       "old": 0,
-      "non_ai": 142,
-      "dup": 26
+      "non_ai": 138,
+      "dup": 27
     },
-    "durationSec": 7.6
+    "durationSec": 39.9
   },
   "days": [
+    {
+      "date": "2027-01-02",
+      "highlights": [
+        "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+      ],
+      "items": [
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.…",
+          "category": "产品更新",
+          "source": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "time": "00:56",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "highlights": [
@@ -11487,160 +11506,6 @@ window.AI_NEWS_DATA = {
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/openai-to-acquire-pierre",
           "time": "22:30",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "highlights": [
-        "Anthropic S-1 揭示算力承诺与营收同步膨胀，前沿实验室转向盈利叙事",
-        "DeepMind Genie 4 实现实时世界模拟，具身 AI 成为基础设施层",
-        "OpenAI 融资目标下调，资本纪律取代投机扩张"
-      ],
-      "items": [
-        {
-          "title": "Anthropic 修订版 S-1 披露约 8954 亿美元算力承诺",
-          "summary": "截至 9 月底各项承诺支出总额达 8950 亿美元，其中约 4480 亿美元预计 2030 年底前发生；三季度营业利润由盈转亏。黑石提示上市后未必立即获得投资级信用评级。",
-          "category": "融资并购",
-          "source": "S-1 / 界面新闻",
-          "url": "https://www.jiemian.com/article/15288958.html",
-          "time": "09:20",
-          "origin": "seed"
-        },
-        {
-          "title": "DeepMind Genie 4 实现大规模实时世界模拟",
-          "summary": "视觉保真度显著提升并达到实时性能，移除机器人训练与游戏开发的关键瓶颈，被视为具身 AI 与合成训练数据管线的基础设施进展。",
-          "category": "研究突破",
-          "source": "Google DeepMind",
-          "url": "https://themodelwire.com/",
-          "time": "09:40",
-          "origin": "seed"
-        },
-        {
-          "title": "OpenAI 将最新一轮融资目标下调至约 200 亿美元、估值 1.25 万亿美元",
-          "summary": "较原计划减少约 100 亿美元，并加紧筹资以赶在 Anthropic 预计 11 月中旬上市前获得投资者承诺。行业竞争焦点从模型能力转向安全可控与资金保障。",
-          "category": "融资并购",
-          "source": "金融时报",
-          "url": "https://www.toutiao.com/a7703883059736691215",
-          "time": "10:00",
-          "origin": "seed"
-        },
-        {
-          "title": "GPT-6.1 Terra 强调视觉推理与计算机使用",
-          "summary": "面向知识工作自动化：从文档起草、表单填写到视频编辑，反映行业从纯语言性能转向多模态任务执行。",
-          "category": "模型发布",
-          "source": "Simon Willison",
-          "url": "https://themodelwire.com/",
-          "time": "10:20",
-          "origin": "seed"
-        },
-        {
-          "title": "小米披露机器人业务两项落地进展",
-          "summary": "人形机器人在中控台侧盖板排序工站首次挑战 8 小时作业，满足全天生产需求，实现异常自主纠偏与产线系统级协同；同期获世界互联网大会领先科技奖。",
-          "category": "行业动态",
-          "source": "界面新闻",
-          "url": "https://www.jiemian.com/article/15288958.html",
-          "time": "10:40",
-          "origin": "seed"
-        },
-        {
-          "title": "Cohere 宣布 Series E，目标 C$70 亿创加拿大私募融资纪录",
-          "summary": "估值 C$357 亿，资金用于前沿模型路线、算力基础设施与面向受监管行业及政府的垂直 AI 方案。",
-          "category": "融资并购",
-          "source": "Cohere",
-          "url": "https://headsupai.io/ai-news-and-updates/this-month",
-          "time": "11:00",
-          "origin": "seed"
-        },
-        {
-          "title": "NVIDIA 与 Meta 扩大 Muse 合作，拟投资 30 亿美元",
-          "summary": "双方改进 Muse 模型家族的推理与训练性能，探索用 NVIDIA OpenShell 安全部署智能体、Sentry 做行为监控；Meta 计划更广泛部署 Vera Rubin 与 Vera CPU。",
-          "category": "算力硬件",
-          "source": "NVIDIA / Meta",
-          "url": "https://headsupai.io/ai-news-and-updates/this-month",
-          "time": "11:20",
-          "origin": "seed"
-        },
-        {
-          "title": "本周行业研判：前沿实验室转向可盈利运营",
-          "summary": "Modelwire 追踪 441 条报道后指出，Anthropic 的 IPO 文件与 OpenAI 的融资缺口共同标志投机性巨额融资阶段结束，前沿实验室开始以商业回报而非单纯能力竞争；同时安全监控能力明显落后于部署速度。",
-          "category": "行业动态",
-          "source": "The Model Wire",
-          "url": "https://themodelwire.com/",
-          "time": "11:40",
-          "origin": "seed"
-        },
-        {
-          "title": "The latest AI news we announced in October 2026",
-          "summary": "Animated carousel of images from AI posts in October",
-          "category": "行业动态",
-          "source": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-          "time": "01:45",
-          "origin": "auto"
-        },
-        {
-          "title": "Preparing our next security sprint to harden OpenAI",
-          "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-          "time": "02:00",
-          "origin": "auto"
-        },
-        {
-          "title": "Claude’s new rules against game cloning won’t stop the AI copying boom",
-          "summary": "The tsunami of imitators is way bigger than any one model maker can stem.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/",
-          "time": "02:05",
-          "origin": "auto"
-        },
-        {
-          "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-          "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-          "time": "08:00",
-          "origin": "auto"
-        },
-        {
-          "title": "马斯克回应 Grok Bot 额度消耗过快：服务成本高到难以为继；Altman 称个人内存浪费遭全网声讨；《影之刃零》销量破 400 万份",
-          "summary": "Anthropic 更新 IPO 招股书：第三季度营收近 170 亿美元，算力承诺达 8954 亿美元 11 月 2 日，Anthropic 向美国证券交易委员会提交更新后的 S-1 招股文件，首次补充截至今年 9 月底的第三季度财务数据。 Anthropic 第三季度营收达到 169.6 亿美元，较第二季度增长 47%，但增速低于第二季度的 144%。…",
-          "category": "融资并购",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373358",
-          "time": "08:40",
-          "origin": "auto"
-        },
-        {
-          "title": "Heimstaden is changing residential real estate management with AI",
-          "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/heimstaden",
-          "time": "16:00",
-          "origin": "auto"
-        },
-        {
-          "title": "How Cisco defends at machine speed with OpenAI",
-          "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
-          "category": "行业动态",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/cisco-cyber",
-          "time": "16:00",
-          "origin": "auto"
-        },
-        {
-          "title": "拿下近亿美元融资后，他们造了个开放动态真实世界的「行动伙伴」",
-          "summary": "作者｜苏子华 编辑｜郑玄 博尔赫斯 写过一则著名的寓言。一个帝国的制图师们绘制了一张与领土等大的地图，精确到每一寸土地、每一条河流。后代人发现这张地图毫无用处，把它弃置在荒野中，任其腐烂。 真正在一个地方走路的人，靠的从来不是一张一比一的图纸，而是脚底的感觉、眼睛的判断，以及走错了再调整的能力。 具身智能行业正在上演这则寓言的现实版。 过去两年，…",
-          "category": "融资并购",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373424",
-          "time": "19:54",
           "origin": "auto"
         }
       ]
