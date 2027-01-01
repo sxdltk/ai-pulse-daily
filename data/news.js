@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2027-01-01 04:04:11",
+  "updatedAt": "2027-01-01 15:22:53",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1273,28 +1273,47 @@ window.AI_NEWS_DATA = {
     "edab92efbcbb9f93",
     "4c3e6afd1d3a51f2",
     "1d990d428e8f70ec",
-    "a2e9f2982d7cc7fc"
+    "a2e9f2982d7cc7fc",
+    "6a14696b7cf100f3",
+    "4b8b52abf079f9a4",
+    "fd1173e89675748b",
+    "de9556dbf23c317b",
+    "36b60a457137e9e4",
+    "ce934033332181ce",
+    "2d5591f4bd486d14",
+    "8c22cdc3f5209bfa",
+    "6659211d5f470c5e",
+    "cf29667d146869f3",
+    "fb705063bcab78a9",
+    "c0e56975832bd864",
+    "a5e0f1df8803af84",
+    "1cb05dd4a19be344",
+    "201ce533c9a19f9e",
+    "13b8bfa8ae4e1f4c",
+    "065fffd0f6b6a6a9"
   ],
   "lastRun": {
     "okSources": 13,
     "totalSources": 15,
     "failedSources": [
-      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
-      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
+      "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found",
+      "雷锋网 -> HTTPError: HTTP Error 403: Forbidden"
     ],
-    "newItems": 1,
+    "newItems": 17,
     "skipped": {
       "old": 0,
-      "non_ai": 146,
-      "dup": 25
+      "non_ai": 142,
+      "dup": 26
     },
-    "durationSec": 5.8
+    "durationSec": 7.6
   },
   "days": [
     {
       "date": "2027-01-01",
       "highlights": [
-        "AI is coming up with math that even experts find strange"
+        "AI is coming up with math that even experts find strange",
+        "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+        "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系"
       ],
       "items": [
         {
@@ -1304,6 +1323,159 @@ window.AI_NEWS_DATA = {
           "source": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
           "time": "03:27",
+          "origin": "auto"
+        },
+        {
+          "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+          "summary": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，…",
+          "category": "行业动态",
+          "source": "极客公园",
+          "url": "http://www.geekpark.net/news/376244",
+          "time": "08:44",
+          "origin": "auto"
+        },
+        {
+          "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+          "summary": "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。",
+          "category": "融资并购",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8259641.html",
+          "time": "10:06",
+          "origin": "auto"
+        },
+        {
+          "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+          "summary": "22万卡狂飙11天，更大的还在路上。",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8259885.html",
+          "time": "10:34",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+          "summary": "IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。 北京时间今天（1 日）上午，Anthropic 通过官方 X 账号发布了这份道歉声明。此时距离有关事件曝光已过去约一周。帕蒂尔承认，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/716.htm",
+          "time": "11:03",
+          "origin": "auto"
+        },
+        {
+          "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+          "summary": "IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。 这批手稿分为四组：39 篇数论、6 篇广义相对论、5 篇流体力学和 5 篇牛顿多体引力。其中最受关注的，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/719.htm",
+          "time": "11:09",
+          "origin": "auto"
+        },
+        {
+          "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
+          "summary": "IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心， 最多运营 8.8 万颗算力卫星。 IT之家查询公开资料，Starcloud 是 FCC 批准的第二个太空数据中心网络，首个获批企业为 SpaceX，于 2026 年 11 月获批。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/721.htm",
+          "time": "11:28",
+          "origin": "auto"
+        },
+        {
+          "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
+          "summary": "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，…",
+          "category": "政策监管",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
+          "time": "11:47",
+          "origin": "auto"
+        },
+        {
+          "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+          "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。 瓦格纳指出，…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/727.htm",
+          "time": "11:48",
+          "origin": "auto"
+        },
+        {
+          "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
+          "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文， Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。 IT之家今天报道， SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型 ，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/731.htm",
+          "time": "12:02",
+          "origin": "auto"
+        },
+        {
+          "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
+          "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 元。 NEX S 三维 195×150×85 (mm)， 体积约 2.…",
+          "category": "融资并购",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/732.htm",
+          "time": "12:15",
+          "origin": "auto"
+        },
+        {
+          "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+          "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今约两年半。 Anthropic 表示其正为所有用户修复这一问题。用户需将 Claude 移动端应用程序更新至 1.…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/742.htm",
+          "time": "13:17",
+          "origin": "auto"
+        },
+        {
+          "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+          "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。 用户即便关闭了模型训练权限和本地分析功能，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/743.htm",
+          "time": "13:19",
+          "origin": "auto"
+        },
+        {
+          "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+          "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive.…",
+          "category": "行业动态",
+          "source": "钛媒体",
+          "url": "https://www.tmtpost.com/8259994.html",
+          "time": "13:24",
+          "origin": "auto"
+        },
+        {
+          "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+          "summary": "IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析， 认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。…",
+          "category": "算力硬件",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/761.htm",
+          "time": "14:02",
+          "origin": "auto"
+        },
+        {
+          "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”",
+          "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。 在官方演示中， 团队制作了一款浏览器竞速游戏 ，把整座旧金山做成了赛道，马斯克随后评论称： “这是一款很有潜力成为爆款游戏的作品”。 根据官方博文介绍，Grok 5 构建了整座旧金山，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/764.htm",
+          "time": "14:32",
+          "origin": "auto"
+        },
+        {
+          "title": "美国再次批准太空数据中心项目",
+          "summary": "美国联邦通信委员会2026年12月31日宣布，批准美国初创企业星云公司在低地球轨道建设由8.8万颗卫星组成的太空数据中心。此前，该委员会已批准美国太空探索技术公司建设太空数据中心。据美国媒体报道，美国联邦通信委员会要求星云公司在2033年12月30日前发射该项目的首颗卫星，并在2040年12月30日前完成全部卫星部署。（新华社）",
+          "category": "算力硬件",
+          "source": "36氪",
+          "url": "https://36kr.com/newsflashes/4137175300122120?f=rss",
+          "time": "14:32",
+          "origin": "auto"
+        },
+        {
+          "title": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+          "summary": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。 据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由 爱奇艺制作 ，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。 社交平台上，…",
+          "category": "行业动态",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/766.htm",
+          "time": "14:37",
           "origin": "auto"
         }
       ]
