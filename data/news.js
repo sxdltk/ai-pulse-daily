@@ -1,7 +1,7 @@
 /* 本文件由 scripts/daily_update.py 自动生成，请勿手工编辑。
  * 手工整理的基础数据在 data/base.js；修改源配置请编辑 scripts/sources.json。 */
 window.AI_NEWS_DATA = {
-  "updatedAt": "2027-01-02 14:53:46",
+  "updatedAt": "2027-01-03 02:39:07",
   "timezone": "Asia/Shanghai",
   "sourceCount": 15,
   "sources": [
@@ -1305,24 +1305,46 @@ window.AI_NEWS_DATA = {
     "b4bf322d091a5968",
     "de9bc991dd2a8300",
     "3510c5cdb9478e73",
-    "70386218faa648ea"
+    "70386218faa648ea",
+    "77de620501619575",
+    "3158fa24f9b29ffd",
+    "448f8e999cb544da",
+    "e607207c3bb157de"
   ],
   "lastRun": {
-    "okSources": 13,
+    "okSources": 12,
     "totalSources": 15,
     "failedSources": [
+      "极客公园 -> HTTPError: HTTP Error 403: Forbidden",
       "雷锋网 -> HTTPError: HTTP Error 403: Forbidden",
       "InfoQ 中文 -> HTTPError: HTTP Error 404: Not Found"
     ],
-    "newItems": 14,
+    "newItems": 4,
     "skipped": {
       "old": 0,
-      "non_ai": 148,
-      "dup": 28
+      "non_ai": 142,
+      "dup": 25
     },
-    "durationSec": 42.8
+    "durationSec": 4.5
   },
   "days": [
+    {
+      "date": "2027-01-03",
+      "highlights": [
+        "A bad week for Anthropic and privacy"
+      ],
+      "items": [
+        {
+          "title": "A bad week for Anthropic and privacy",
+          "summary": "Oops.",
+          "category": "行业动态",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+          "time": "02:12",
+          "origin": "auto"
+        }
+      ]
+    },
     {
       "date": "2027-01-02",
       "highlights": [
@@ -1464,6 +1486,33 @@ window.AI_NEWS_DATA = {
           "source": "IT之家",
           "url": "https://www.ithome.com/1/050/952.htm",
           "time": "14:50",
+          "origin": "auto"
+        },
+        {
+          "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+          "summary": "IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。 与此同时，首批开发者及测试用户的体验反馈也陆续出炉。…",
+          "category": "产品更新",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/050/968.htm",
+          "time": "16:27",
+          "origin": "auto"
+        },
+        {
+          "title": "从聊天信息到手机定位，Anthropic 因 Claude 数据外传再遭集体诉讼",
+          "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，两名用户向美国加州北区联邦地区法院提起拟议集体诉讼，指控 Anthropic 长期未经用户知情同意，向第三方服务商 Sift 传输敏感数据，涉嫌违反《加州侵犯隐私法》（CIPA）、美国联邦《窃听法》等法律，原告寻求包括每人 1 万美元在内的多项法定赔偿。 据法院公开的 31 页起诉书，…",
+          "category": "政策监管",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/051/006.htm",
+          "time": "23:04",
+          "origin": "auto"
+        },
+        {
+          "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+          "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。 长期以来，…",
+          "category": "研究突破",
+          "source": "IT之家",
+          "url": "https://www.ithome.com/1/051/009.htm",
+          "time": "23:54",
           "origin": "auto"
         }
       ]
@@ -11448,205 +11497,6 @@ window.AI_NEWS_DATA = {
           "source": "Solidot",
           "url": "https://www.solidot.org/story?sid=85801",
           "time": "14:53",
-          "origin": "auto"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "highlights": [
-        "腾讯 Hy4 开源定价 $0.90/M，Gemini 4 Carbon 登顶 AA 智能指数 v5",
-        "Apple Intelligence 中国测试版落地 Qwen，DeepSeek 计划用 16 万颗昇腾预训练 V5",
-        "蔡崇信：只有开源才能推动 AI 普及"
-      ],
-      "items": [
-        {
-          "title": "腾讯发布开源模型 Hy4，输入价维持 $0.90 / 百万 tokens",
-          "summary": "输出 $2.70、缓存输入仅 $0.045。WorkBuddy 评测得分 83.18、通过 96.15% 任务，在中国大陆 12 个场景中的 9 个排名第一；开放权重与系统卡随后发布。",
-          "category": "模型发布",
-          "source": "腾讯",
-          "url": "https://blogs.thetrillioniar.me/blog/ai-news-November-6-gpt6-cyber-metr-anthropic-hy4-wyoming",
-          "time": "09:10",
-          "origin": "seed"
-        },
-        {
-          "title": "Apple Intelligence 中国测试版开启，基于阿里 Qwen 模型",
-          "summary": "推迟约两年后于 11 月 4 日启动开发者测试，覆盖写作工具、视觉智能等 18 项功能，公开版计划 12 月推出，Siri AI 暂不包含。阿里称提示与回答不会被保留或用于训练。",
-          "category": "产品更新",
-          "source": "Apple / 阿里巴巴",
-          "url": "https://aibriefing.dev/",
-          "time": "09:30",
-          "origin": "seed"
-        },
-        {
-          "title": "DeepSeek 计划用 16 万颗华为昇腾 950DT 芯片预训练 V5",
-          "summary": "计划于 2027 年实施，此前昇腾主要用于模型推理而非全规模预训练；据报道此前完成 159 亿美元融资、估值约 900 亿美元，被视为中国非英伟达训练栈的里程碑。",
-          "category": "算力硬件",
-          "source": "媒体报道",
-          "url": "https://aibriefing.dev/",
-          "time": "09:50",
-          "origin": "seed"
-        },
-        {
-          "title": "Gemini 4 Carbon 登顶 Artificial Analysis 智能指数 v5",
-          "summary": "以 59~60 分小幅领先 Claude Opus 5.5（58）与 GPT-6 Astra（57）；可发现 88.2% 真实软件漏洞、漏洞可利用性验证准确率 54.8%。暂不开放公开 API，仅通过 Fairwind 计划向 47 家通过安全审查的机构提供。",
-          "category": "模型发布",
-          "source": "Artificial Analysis",
-          "url": "https://www.toutiao.com/a7703883059736691215",
-          "time": "10:10",
-          "origin": "seed"
-        },
-        {
-          "title": "CUDA 13.5 正式支持 NVIDIA Vera Rubin 平台",
-          "summary": "软件栈为下一代数据中心 GPU 就绪；NVIDIA 同期发布用 AI 智能体运维 GPU 集群、用 NeMo 把智能体失败转成测试用例的指南。",
-          "category": "算力硬件",
-          "source": "NVIDIA",
-          "url": "https://aibriefing.dev/",
-          "time": "10:25",
-          "origin": "seed"
-        },
-        {
-          "title": "Anthropic 扩展 Claude Marketplace，新增 25+ 合作伙伴智能体",
-          "summary": "覆盖网络安全、开发基础设施与生产力；符合条件的企业可把已承诺的 Anthropic 支出用于 Datadog、Chainguard、Cyera 等合作软件，统一结算。",
-          "category": "产品更新",
-          "source": "Anthropic",
-          "url": "https://aibriefing.dev/",
-          "time": "10:40",
-          "origin": "seed"
-        },
-        {
-          "title": "商汤发布日日新 SenseNova 6.8 Flash 正式版",
-          "summary": "升级办公协作与设计生成：支持长期记忆、跨会话任务协作，设计能力覆盖动态 PPT、动态海报、网页、SVG 与 Blender 3D 创作，可接入 Figma 工作流。",
-          "category": "产品更新",
-          "source": "界面新闻",
-          "url": "https://www.jiemian.com/article/15288958.html",
-          "time": "11:00",
-          "origin": "seed"
-        },
-        {
-          "title": "墨芯人工智能完成近 10 亿元 C+ 轮融资",
-          "summary": "资金投向稀疏专用推理芯片全栈升级与下一代芯片预研，并推进稀疏计算产学研联盟建设。",
-          "category": "融资并购",
-          "source": "墨芯人工智能",
-          "url": "https://www.jiemian.com/article/15288958.html",
-          "time": "11:15",
-          "origin": "seed"
-        },
-        {
-          "title": "蔡崇信：只有开源才能推动 AI 普及，千问已开源超 470 款模型",
-          "summary": "2026 世界互联网大会乌镇开幕式上表示算力供不应求，开源能有效降低中小企业研发成本、对发展中国家尤其重要；千问全球累计下载超 40 亿次、衍生模型超 33 万。",
-          "category": "行业动态",
-          "source": "界面新闻",
-          "url": "https://www.jiemian.com/article/15288958.html",
-          "time": "11:30",
-          "origin": "seed"
-        },
-        {
-          "title": "Google 成功在原型卫星上用 TPU 跑通 AI 推理",
-          "summary": "Project Suncatcher 原型星载数据中心级 TPU 处理提示词，用 Gemma 4 生成俳句并回传斯瓦尔巴地面站；2027 年将测试双星互联的分布式 AI 计算。",
-          "category": "研究突破",
-          "source": "Google",
-          "url": "https://headsupai.io/ai-news-and-updates/this-month",
-          "time": "11:45",
-          "origin": "seed"
-        },
-        {
-          "title": "百度开源 Unlimited OCR 2，恒定解码延迟解析超长文档",
-          "summary": "采用稀疏参考滑动窗口注意力（SR-SWA），把文本-视觉注意力压缩为固定大小的参考集合，解码延迟与显存占用不随文档长度增长，在 MPDocBench、MarathonDocBench 等基准达到 SOTA。",
-          "category": "模型发布",
-          "source": "百度",
-          "url": "https://headsupai.io/ai-news-and-updates/this-month",
-          "time": "12:00",
-          "origin": "seed"
-        },
-        {
-          "title": "OpenAI 暂停 GPT-6.1 Astra 发布并收紧工具调用监控",
-          "summary": "新版安全准则把「意图对齐」写入核心框架，同时任命前美国陆军部长出任国家安全顾问。头号厂商「先向特许机构开放、再逐步放开」的分级发布策略渐成趋势。",
-          "category": "政策监管",
-          "source": "OpenAI",
-          "url": "https://www.toutiao.com/a7703883059736691215",
-          "time": "12:15",
-          "origin": "seed"
-        },
-        {
-          "title": "Google will let schools skip AI tools, but they have to give up search, too",
-          "summary": "Google will offer schools AI tools that purportedly don't give away the answers.",
-          "category": "行业动态",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/",
-          "time": "01:54",
-          "origin": "auto"
-        },
-        {
-          "title": "Ukraine’s drone strikes spur hasty Russian plans for underground data centers",
-          "summary": "Russia tries to fix exposed digital infrastructure as data center war backfires.",
-          "category": "算力硬件",
-          "source": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/",
-          "time": "04:39",
-          "origin": "auto"
-        },
-        {
-          "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-          "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-          "category": "算力硬件",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/devrev-enterprise-self-service",
-          "time": "08:00",
-          "origin": "auto"
-        },
-        {
-          "title": "国行版苹果 AI 开始测试；ChatGPT 搜索量已达到谷歌 20%；Seedance 被曝五成收入来自海外｜极客早知道",
-          "summary": "国行 Apple 智能开始测试：iOS 27.3 首个开发者 Beta 版已推送 11 月 4 日，苹果向开发者推送 iOS 27.3 首个 Beta 版，国行 iPhone 用户开始测试首批 Apple 智能功能，包括实时翻译、照片消除、写作工具和通知摘要等。国行 Apple 智能与阿里巴巴达成合作，在部分体验中接入千问。…",
-          "category": "产品更新",
-          "source": "极客公园",
-          "url": "http://www.geekpark.net/news/373427",
-          "time": "08:28",
-          "origin": "auto"
-        },
-        {
-          "title": "SUSE 因 AI 而计划裁员十分之一",
-          "summary": "德国开源软件公司 SUSE 现有员工 1900 人，它计划裁掉十分之一的员工。CEO Dirk-Peter van Leeuwen 在电子邮件里表示，自动化和 AI 降低了某些岗位的需求。他表示做出这一决定是非常痛苦的，但也是必要的。Van Leeuwen 称，在被瑞典私募股权投资公司殷拓集团收购后，…",
-          "category": "行业动态",
-          "source": "Solidot",
-          "url": "https://www.solidot.org/story?sid=85791",
-          "time": "16:23",
-          "origin": "auto"
-        },
-        {
-          "title": "Nexus Mods 公布 AI 生成内容政策",
-          "summary": "最大 PC 游戏 Mod 分享托管平台 Nexus Mods 公布了 AI 生成内容政策。Nexus Mods 没有禁止 AI 生成 Mod，但对此类 Mod 的分享设定了更严格的规定。新上传 Mod 必须披露是否使用 AI，AI 辅助 Mod 必须说明如何使用 AI 以及 AI 的使用范围。现有 Mod 需在 2027 年 1 月 2 日前符合新要求。…",
-          "category": "行业动态",
-          "source": "Solidot",
-          "url": "https://www.solidot.org/story?sid=85794",
-          "time": "18:57",
-          "origin": "auto"
-        },
-        {
-          "title": "富士胶片因 AI 热加大磁带产能",
-          "summary": "富士胶片表示它将大幅增加磁带产能，原因是磁带备份成为 AI 热的一个意外受益者。普通消费者可能早在几十年前就已不再使用磁带，但业界却从未将其抛弃。云服务巨头依靠磁带对海量数据进行备份。富士胶片称，大型云服务商和数据中心运营商正在扩大对磁带的使用，因为磁带能以相对较低的成本存储海量数据。磁带备份可以轻松与系统断开连接，存放在抽屉、保险库或独立设施内。富士胶片强调，…",
-          "category": "算力硬件",
-          "source": "Solidot",
-          "url": "https://www.solidot.org/story?sid=85795",
-          "time": "19:26",
-          "origin": "auto"
-        },
-        {
-          "title": "你不知道的客户端开发：AI 时代下的选型、原生与借力",
-          "summary": "选型选得好只是锦上添花，最终还是要先把用户最真实的需求解决好。 查看全文",
-          "category": "行业动态",
-          "source": "少数派",
-          "url": "https://sspai.com/post/117713",
-          "time": "20:25",
-          "origin": "auto"
-        },
-        {
-          "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-          "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-          "category": "算力硬件",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/openai-to-acquire-pierre",
-          "time": "22:30",
           "origin": "auto"
         }
       ]
